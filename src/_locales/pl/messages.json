@@ -434,6 +434,48 @@
   "my": {
     "message": "Malezja"
   },
+  "co": {
+    "message": "Kolumbia"
+  },
+  "hr": {
+    "message": "Chorwacja"
+  },
+  "cy": {
+    "message": "Cypr"
+  },
+  "dk": {
+    "message": "Dania"
+  },
+  "hu": {
+    "message": "Węgry"
+  },
+  "is": {
+    "message": "Islandia"
+  },
+  "lv": {
+    "message": "Łotwa"
+  },
+  "lt": {
+    "message": "Litwa"
+  },
+  "md": {
+    "message": "Mołdawia"
+  },
+  "mk": {
+    "message": "Macedonia Północna"
+  },
+  "no": {
+    "message": "Norwegia"
+  },
+  "rs": {
+    "message": "Serbia"
+  },
+  "sk": {
+    "message": "Słowacja"
+  },
+  "si": {
+    "message": "Słowenia"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -598,6 +640,51 @@
   },
   "jhb": {
     "message": "Johor Bahru"
+  },
+  "zag": {
+    "message": "Zagrzeb"
+  },
+  "bog": {
+    "message": "Bogota"
+  },
+  "qli": {
+    "message": "Limassol"
+  },
+  "cph": {
+    "message": "Kopenhaga"
+  },
+  "bud": {
+    "message": "Budapeszt"
+  },
+  "rek": {
+    "message": "Reykjavík"
+  },
+  "rmo": {
+    "message": "Kiszyniów"
+  },
+  "vno": {
+    "message": "Wilno"
+  },
+  "osl": {
+    "message": "Oslo"
+  },
+  "mow": {
+    "message": "Moskwa"
+  },
+  "beg": {
+    "message": "Belgrad"
+  },
+  "rix": {
+    "message": "Ryga"
+  },
+  "skp": {
+    "message": "Skopje"
+  },
+  "lju": {
+    "message": "Lublana"
+  },
+  "bts": {
+    "message": "Bratysława"
   },
   "loginEnterEmailAndPassword": {
     "message": "Wprowadź adres e-mail i hasło"

@@ -440,6 +440,48 @@
   "my": {
     "message": "Malasia"
   },
+  "co": {
+    "message": "Colombia"
+  },
+  "hr": {
+    "message": "Croacia"
+  },
+  "cy": {
+    "message": "Chipre"
+  },
+  "dk": {
+    "message": "Dinamarca"
+  },
+  "hu": {
+    "message": "Hungría"
+  },
+  "is": {
+    "message": "Islandia"
+  },
+  "lv": {
+    "message": "Letonia"
+  },
+  "lt": {
+    "message": "Lituania"
+  },
+  "md": {
+    "message": "Moldavia"
+  },
+  "mk": {
+    "message": "Macedonia del Norte"
+  },
+  "no": {
+    "message": "Noruega"
+  },
+  "rs": {
+    "message": "Serbia"
+  },
+  "sk": {
+    "message": "Eslovaquia"
+  },
+  "si": {
+    "message": "Eslovenia"
+  },
   "syd": {
     "message": "Sídney"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "Johor Bahru"
+  },
+  "zag": {
+    "message": "Zagreb"
+  },
+  "bog": {
+    "message": "Bogotá"
+  },
+  "qli": {
+    "message": "Limasol"
+  },
+  "cph": {
+    "message": "Copenhague"
+  },
+  "bud": {
+    "message": "Budapest"
+  },
+  "rek": {
+    "message": "Reikiavik"
+  },
+  "rmo": {
+    "message": "Chisináu"
+  },
+  "vno": {
+    "message": "Vilna"
+  },
+  "osl": {
+    "message": "Oslo"
+  },
+  "mow": {
+    "message": "Moscú"
+  },
+  "beg": {
+    "message": "Belgrado"
+  },
+  "rix": {
+    "message": "Riga"
+  },
+  "skp": {
+    "message": "Skopie"
+  },
+  "lju": {
+    "message": "Liubliana"
+  },
+  "bts": {
+    "message": "Bratislava"
   },
   "loginEnterEmailAndPassword": {
     "message": "Introduce tu correo electrónico y contraseña"

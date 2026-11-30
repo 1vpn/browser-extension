@@ -437,6 +437,48 @@
   "my": {
     "message": "Malayziya"
   },
+  "co": {
+    "message": "Kolumbiya"
+  },
+  "hr": {
+    "message": "Xorvatiya"
+  },
+  "cy": {
+    "message": "Kipr"
+  },
+  "dk": {
+    "message": "Danimarka"
+  },
+  "hu": {
+    "message": "Macarıstan"
+  },
+  "is": {
+    "message": "İslandiya"
+  },
+  "lv": {
+    "message": "Latviya"
+  },
+  "lt": {
+    "message": "Litva"
+  },
+  "md": {
+    "message": "Moldova"
+  },
+  "mk": {
+    "message": "Şimali Makedoniya"
+  },
+  "no": {
+    "message": "Norveç"
+  },
+  "rs": {
+    "message": "Serbiya"
+  },
+  "sk": {
+    "message": "Slovakiya"
+  },
+  "si": {
+    "message": "Sloveniya"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -601,6 +643,51 @@
   },
   "jhb": {
     "message": "Cohor-Baru"
+  },
+  "zag": {
+    "message": "Zaqreb"
+  },
+  "bog": {
+    "message": "Boqota"
+  },
+  "qli": {
+    "message": "Limasol"
+  },
+  "cph": {
+    "message": "Kopenhagen"
+  },
+  "bud": {
+    "message": "Budapeşt"
+  },
+  "rek": {
+    "message": "Reykyavik"
+  },
+  "rmo": {
+    "message": "Kişinyov"
+  },
+  "vno": {
+    "message": "Vilnüs"
+  },
+  "osl": {
+    "message": "Oslo"
+  },
+  "mow": {
+    "message": "Moskva"
+  },
+  "beg": {
+    "message": "Belqrad"
+  },
+  "rix": {
+    "message": "Riqa"
+  },
+  "skp": {
+    "message": "Skopye"
+  },
+  "lju": {
+    "message": "Lyublyana"
+  },
+  "bts": {
+    "message": "Bratislava"
   },
   "loginEnterEmailAndPassword": {
     "message": "Zəhmət olmasa e-poçt və şifrəni daxil edin"

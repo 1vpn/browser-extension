@@ -440,6 +440,48 @@
   "my": {
     "message": "馬來西亞"
   },
+  "co": {
+    "message": "哥倫比亞"
+  },
+  "hr": {
+    "message": "克羅埃西亞"
+  },
+  "cy": {
+    "message": "賽普勒斯"
+  },
+  "dk": {
+    "message": "丹麥"
+  },
+  "hu": {
+    "message": "匈牙利"
+  },
+  "is": {
+    "message": "冰島"
+  },
+  "lv": {
+    "message": "拉脫維亞"
+  },
+  "lt": {
+    "message": "立陶宛"
+  },
+  "md": {
+    "message": "摩爾多瓦"
+  },
+  "mk": {
+    "message": "北馬其頓"
+  },
+  "no": {
+    "message": "挪威"
+  },
+  "rs": {
+    "message": "塞爾維亞"
+  },
+  "sk": {
+    "message": "斯洛伐克"
+  },
+  "si": {
+    "message": "斯洛維尼亞"
+  },
   "syd": {
     "message": "雪梨"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "新山"
+  },
+  "zag": {
+    "message": "札格雷布"
+  },
+  "bog": {
+    "message": "波哥大"
+  },
+  "qli": {
+    "message": "利馬索"
+  },
+  "cph": {
+    "message": "哥本哈根"
+  },
+  "bud": {
+    "message": "布達佩斯"
+  },
+  "rek": {
+    "message": "雷克雅維克"
+  },
+  "rmo": {
+    "message": "奇西瑙"
+  },
+  "vno": {
+    "message": "維爾紐斯"
+  },
+  "osl": {
+    "message": "奧斯陸"
+  },
+  "mow": {
+    "message": "莫斯科"
+  },
+  "beg": {
+    "message": "貝爾格勒"
+  },
+  "rix": {
+    "message": "里加"
+  },
+  "skp": {
+    "message": "史高比耶"
+  },
+  "lju": {
+    "message": "盧比安納"
+  },
+  "bts": {
+    "message": "布拉提斯拉瓦"
   },
   "loginEnterEmailAndPassword": {
     "message": "請輸入電子郵件和密碼"

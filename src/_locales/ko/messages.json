@@ -440,6 +440,48 @@
   "my": {
     "message": "말레이시아"
   },
+  "co": {
+    "message": "콜롬비아"
+  },
+  "hr": {
+    "message": "크로아티아"
+  },
+  "cy": {
+    "message": "키프로스"
+  },
+  "dk": {
+    "message": "덴마크"
+  },
+  "hu": {
+    "message": "헝가리"
+  },
+  "is": {
+    "message": "아이슬란드"
+  },
+  "lv": {
+    "message": "라트비아"
+  },
+  "lt": {
+    "message": "리투아니아"
+  },
+  "md": {
+    "message": "몰도바"
+  },
+  "mk": {
+    "message": "북마케도니아"
+  },
+  "no": {
+    "message": "노르웨이"
+  },
+  "rs": {
+    "message": "세르비아"
+  },
+  "sk": {
+    "message": "슬로바키아"
+  },
+  "si": {
+    "message": "슬로베니아"
+  },
   "syd": {
     "message": "시드니"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "조호르바루"
+  },
+  "zag": {
+    "message": "자그레브"
+  },
+  "bog": {
+    "message": "보고타"
+  },
+  "qli": {
+    "message": "리마솔"
+  },
+  "cph": {
+    "message": "코펜하겐"
+  },
+  "bud": {
+    "message": "부다페스트"
+  },
+  "rek": {
+    "message": "레이캬비크"
+  },
+  "rmo": {
+    "message": "키시너우"
+  },
+  "vno": {
+    "message": "빌뉴스"
+  },
+  "osl": {
+    "message": "오슬로"
+  },
+  "mow": {
+    "message": "모스크바"
+  },
+  "beg": {
+    "message": "베오그라드"
+  },
+  "rix": {
+    "message": "리가"
+  },
+  "skp": {
+    "message": "스코페"
+  },
+  "lju": {
+    "message": "류블랴나"
+  },
+  "bts": {
+    "message": "브라티슬라바"
   },
   "loginEnterEmailAndPassword": {
     "message": "이메일과 비밀번호를 입력하세요"

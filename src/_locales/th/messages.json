@@ -434,6 +434,48 @@
   "my": {
     "message": "มาเลเซีย"
   },
+  "co": {
+    "message": "โคลอมเบีย"
+  },
+  "hr": {
+    "message": "โครเอเชีย"
+  },
+  "cy": {
+    "message": "ไซปรัส"
+  },
+  "dk": {
+    "message": "เดนมาร์ก"
+  },
+  "hu": {
+    "message": "ฮังการี"
+  },
+  "is": {
+    "message": "ไอซ์แลนด์"
+  },
+  "lv": {
+    "message": "ลัตเวีย"
+  },
+  "lt": {
+    "message": "ลิทัวเนีย"
+  },
+  "md": {
+    "message": "มอลโดวา"
+  },
+  "mk": {
+    "message": "มาซิโดเนียเหนือ"
+  },
+  "no": {
+    "message": "นอร์เวย์"
+  },
+  "rs": {
+    "message": "เซอร์เบีย"
+  },
+  "sk": {
+    "message": "สโลวะเกีย"
+  },
+  "si": {
+    "message": "สโลวีเนีย"
+  },
   "syd": {
     "message": "ซิดนีย์"
   },
@@ -598,6 +640,51 @@
   },
   "jhb": {
     "message": "ยะโฮร์บาห์รู"
+  },
+  "zag": {
+    "message": "ซาเกร็บ"
+  },
+  "bog": {
+    "message": "โบโกตา"
+  },
+  "qli": {
+    "message": "ลีมาซอล"
+  },
+  "cph": {
+    "message": "โคเปนเฮเกน"
+  },
+  "bud": {
+    "message": "บูดาเปสต์"
+  },
+  "rek": {
+    "message": "เรคยาวิก"
+  },
+  "rmo": {
+    "message": "คีชีเนา"
+  },
+  "vno": {
+    "message": "วิลนีอุส"
+  },
+  "osl": {
+    "message": "ออสโล"
+  },
+  "mow": {
+    "message": "มอสโก"
+  },
+  "beg": {
+    "message": "เบลเกรด"
+  },
+  "rix": {
+    "message": "ริกา"
+  },
+  "skp": {
+    "message": "สโกเปีย"
+  },
+  "lju": {
+    "message": "ลูบลิยานา"
+  },
+  "bts": {
+    "message": "บราติสลาวา"
   },
   "loginEnterEmailAndPassword": {
     "message": "กรุณาใส่อีเมลและรหัสผ่าน"

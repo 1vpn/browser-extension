@@ -440,6 +440,48 @@
   "my": {
     "message": "マレーシア"
   },
+  "co": {
+    "message": "コロンビア"
+  },
+  "hr": {
+    "message": "クロアチア"
+  },
+  "cy": {
+    "message": "キプロス"
+  },
+  "dk": {
+    "message": "デンマーク"
+  },
+  "hu": {
+    "message": "ハンガリー"
+  },
+  "is": {
+    "message": "アイスランド"
+  },
+  "lv": {
+    "message": "ラトビア"
+  },
+  "lt": {
+    "message": "リトアニア"
+  },
+  "md": {
+    "message": "モルドバ"
+  },
+  "mk": {
+    "message": "北マケドニア"
+  },
+  "no": {
+    "message": "ノルウェー"
+  },
+  "rs": {
+    "message": "セルビア"
+  },
+  "sk": {
+    "message": "スロバキア"
+  },
+  "si": {
+    "message": "スロベニア"
+  },
   "syd": {
     "message": "シドニー"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "ジョホールバル"
+  },
+  "zag": {
+    "message": "ザグレブ"
+  },
+  "bog": {
+    "message": "ボゴタ"
+  },
+  "qli": {
+    "message": "リマソール"
+  },
+  "cph": {
+    "message": "コペンハーゲン"
+  },
+  "bud": {
+    "message": "ブダペスト"
+  },
+  "rek": {
+    "message": "レイキャビク"
+  },
+  "rmo": {
+    "message": "キシナウ"
+  },
+  "vno": {
+    "message": "ビリニュス"
+  },
+  "osl": {
+    "message": "オスロ"
+  },
+  "mow": {
+    "message": "モスクワ"
+  },
+  "beg": {
+    "message": "ベオグラード"
+  },
+  "rix": {
+    "message": "リガ"
+  },
+  "skp": {
+    "message": "スコピエ"
+  },
+  "lju": {
+    "message": "リュブリャナ"
+  },
+  "bts": {
+    "message": "ブラチスラバ"
   },
   "loginEnterEmailAndPassword": {
     "message": "メールアドレスとパスワードを入力してください"

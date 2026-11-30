@@ -434,6 +434,48 @@
   "my": {
     "message": "Malaysia"
   },
+  "co": {
+    "message": "Colombia"
+  },
+  "hr": {
+    "message": "Croazia"
+  },
+  "cy": {
+    "message": "Cipro"
+  },
+  "dk": {
+    "message": "Danimarca"
+  },
+  "hu": {
+    "message": "Ungheria"
+  },
+  "is": {
+    "message": "Islanda"
+  },
+  "lv": {
+    "message": "Lettonia"
+  },
+  "lt": {
+    "message": "Lituania"
+  },
+  "md": {
+    "message": "Moldavia"
+  },
+  "mk": {
+    "message": "Macedonia del Nord"
+  },
+  "no": {
+    "message": "Norvegia"
+  },
+  "rs": {
+    "message": "Serbia"
+  },
+  "sk": {
+    "message": "Slovacchia"
+  },
+  "si": {
+    "message": "Slovenia"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -598,6 +640,51 @@
   },
   "jhb": {
     "message": "Johor Bahru"
+  },
+  "zag": {
+    "message": "Zagabria"
+  },
+  "bog": {
+    "message": "Bogotà"
+  },
+  "qli": {
+    "message": "Limassol"
+  },
+  "cph": {
+    "message": "Copenaghen"
+  },
+  "bud": {
+    "message": "Budapest"
+  },
+  "rek": {
+    "message": "Reykjavík"
+  },
+  "rmo": {
+    "message": "Chișinău"
+  },
+  "vno": {
+    "message": "Vilnius"
+  },
+  "osl": {
+    "message": "Oslo"
+  },
+  "mow": {
+    "message": "Mosca"
+  },
+  "beg": {
+    "message": "Belgrado"
+  },
+  "rix": {
+    "message": "Riga"
+  },
+  "skp": {
+    "message": "Skopje"
+  },
+  "lju": {
+    "message": "Lubiana"
+  },
+  "bts": {
+    "message": "Bratislava"
   },
   "loginEnterEmailAndPassword": {
     "message": "Inserisci email e password"

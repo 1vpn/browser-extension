@@ -440,6 +440,48 @@
   "my": {
     "message": "ماليزيا"
   },
+  "co": {
+    "message": "كولومبيا"
+  },
+  "hr": {
+    "message": "كرواتيا"
+  },
+  "cy": {
+    "message": "قبرص"
+  },
+  "dk": {
+    "message": "الدنمارك"
+  },
+  "hu": {
+    "message": "المجر"
+  },
+  "is": {
+    "message": "آيسلندا"
+  },
+  "lv": {
+    "message": "لاتفيا"
+  },
+  "lt": {
+    "message": "ليتوانيا"
+  },
+  "md": {
+    "message": "مولدوفا"
+  },
+  "mk": {
+    "message": "مقدونيا الشمالية"
+  },
+  "no": {
+    "message": "النرويج"
+  },
+  "rs": {
+    "message": "صربيا"
+  },
+  "sk": {
+    "message": "سلوفاكيا"
+  },
+  "si": {
+    "message": "سلوفينيا"
+  },
   "syd": {
     "message": "سيدني"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "جوهور بهرو"
+  },
+  "zag": {
+    "message": "زغرب"
+  },
+  "bog": {
+    "message": "بوغوتا"
+  },
+  "qli": {
+    "message": "ليماسول"
+  },
+  "cph": {
+    "message": "كوبنهاغن"
+  },
+  "bud": {
+    "message": "بودابست"
+  },
+  "rek": {
+    "message": "ريكيافيك"
+  },
+  "rmo": {
+    "message": "كيشيناو"
+  },
+  "vno": {
+    "message": "فيلنيوس"
+  },
+  "osl": {
+    "message": "أوسلو"
+  },
+  "mow": {
+    "message": "موسكو"
+  },
+  "beg": {
+    "message": "بلغراد"
+  },
+  "rix": {
+    "message": "ريغا"
+  },
+  "skp": {
+    "message": "سكوبيه"
+  },
+  "lju": {
+    "message": "ليوبليانا"
+  },
+  "bts": {
+    "message": "براتيسلافا"
   },
   "loginEnterEmailAndPassword": {
     "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"

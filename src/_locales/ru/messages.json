@@ -440,6 +440,48 @@
   "my": {
     "message": "Малайзия"
   },
+  "co": {
+    "message": "Колумбия"
+  },
+  "hr": {
+    "message": "Хорватия"
+  },
+  "cy": {
+    "message": "Кипр"
+  },
+  "dk": {
+    "message": "Дания"
+  },
+  "hu": {
+    "message": "Венгрия"
+  },
+  "is": {
+    "message": "Исландия"
+  },
+  "lv": {
+    "message": "Латвия"
+  },
+  "lt": {
+    "message": "Литва"
+  },
+  "md": {
+    "message": "Молдова"
+  },
+  "mk": {
+    "message": "Северная Македония"
+  },
+  "no": {
+    "message": "Норвегия"
+  },
+  "rs": {
+    "message": "Сербия"
+  },
+  "sk": {
+    "message": "Словакия"
+  },
+  "si": {
+    "message": "Словения"
+  },
   "syd": {
     "message": "Сидней"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "Джохор-Бару"
+  },
+  "zag": {
+    "message": "Загреб"
+  },
+  "bog": {
+    "message": "Богота"
+  },
+  "qli": {
+    "message": "Лимасол"
+  },
+  "cph": {
+    "message": "Копенгаген"
+  },
+  "bud": {
+    "message": "Будапешт"
+  },
+  "rek": {
+    "message": "Рейкьявик"
+  },
+  "rmo": {
+    "message": "Кишинёв"
+  },
+  "vno": {
+    "message": "Вильнюс"
+  },
+  "osl": {
+    "message": "Осло"
+  },
+  "mow": {
+    "message": "Москва"
+  },
+  "beg": {
+    "message": "Белград"
+  },
+  "rix": {
+    "message": "Рига"
+  },
+  "skp": {
+    "message": "Скопье"
+  },
+  "lju": {
+    "message": "Любляна"
+  },
+  "bts": {
+    "message": "Братислава"
   },
   "loginEnterEmailAndPassword": {
     "message": "Пожалуйста, введите адрес электронной почты и пароль"

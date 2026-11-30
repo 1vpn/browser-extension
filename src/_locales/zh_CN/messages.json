@@ -440,6 +440,48 @@
   "my": {
     "message": "马来西亚"
   },
+  "co": {
+    "message": "哥伦比亚"
+  },
+  "hr": {
+    "message": "克罗地亚"
+  },
+  "cy": {
+    "message": "塞浦路斯"
+  },
+  "dk": {
+    "message": "丹麦"
+  },
+  "hu": {
+    "message": "匈牙利"
+  },
+  "is": {
+    "message": "冰岛"
+  },
+  "lv": {
+    "message": "拉脱维亚"
+  },
+  "lt": {
+    "message": "立陶宛"
+  },
+  "md": {
+    "message": "摩尔多瓦"
+  },
+  "mk": {
+    "message": "北马其顿"
+  },
+  "no": {
+    "message": "挪威"
+  },
+  "rs": {
+    "message": "塞尔维亚"
+  },
+  "sk": {
+    "message": "斯洛伐克"
+  },
+  "si": {
+    "message": "斯洛文尼亚"
+  },
   "syd": {
     "message": "悉尼"
   },
@@ -604,6 +646,51 @@
   },
   "jhb": {
     "message": "新山"
+  },
+  "zag": {
+    "message": "萨格勒布"
+  },
+  "bog": {
+    "message": "波哥大"
+  },
+  "qli": {
+    "message": "利马索尔"
+  },
+  "cph": {
+    "message": "哥本哈根"
+  },
+  "bud": {
+    "message": "布达佩斯"
+  },
+  "rek": {
+    "message": "雷克雅未克"
+  },
+  "rmo": {
+    "message": "基希讷乌"
+  },
+  "vno": {
+    "message": "维尔纽斯"
+  },
+  "osl": {
+    "message": "奥斯陆"
+  },
+  "mow": {
+    "message": "莫斯科"
+  },
+  "beg": {
+    "message": "贝尔格莱德"
+  },
+  "rix": {
+    "message": "里加"
+  },
+  "skp": {
+    "message": "斯科普里"
+  },
+  "lju": {
+    "message": "卢布尔雅那"
+  },
+  "bts": {
+    "message": "布拉迪斯拉发"
   },
   "loginEnterEmailAndPassword": {
     "message": "请输入邮箱和密码"

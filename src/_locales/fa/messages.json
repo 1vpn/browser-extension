@@ -434,6 +434,48 @@
   "my": {
     "message": "مالزی"
   },
+  "co": {
+    "message": "کلمبیا"
+  },
+  "hr": {
+    "message": "کرواسی"
+  },
+  "cy": {
+    "message": "قبرس"
+  },
+  "dk": {
+    "message": "دانمارک"
+  },
+  "hu": {
+    "message": "مجارستان"
+  },
+  "is": {
+    "message": "ایسلند"
+  },
+  "lv": {
+    "message": "لتونی"
+  },
+  "lt": {
+    "message": "لیتوانی"
+  },
+  "md": {
+    "message": "مولداوی"
+  },
+  "mk": {
+    "message": "مقدونیه شمالی"
+  },
+  "no": {
+    "message": "نروژ"
+  },
+  "rs": {
+    "message": "صربستان"
+  },
+  "sk": {
+    "message": "اسلواکی"
+  },
+  "si": {
+    "message": "اسلوونی"
+  },
   "syd": {
     "message": "سیدنی"
   },
@@ -598,6 +640,51 @@
   },
   "jhb": {
     "message": "جوهور بهرو"
+  },
+  "zag": {
+    "message": "زاگرب"
+  },
+  "bog": {
+    "message": "بوگوتا"
+  },
+  "qli": {
+    "message": "لیماسول"
+  },
+  "cph": {
+    "message": "کپنهاگ"
+  },
+  "bud": {
+    "message": "بوداپست"
+  },
+  "rek": {
+    "message": "ریکیاویک"
+  },
+  "rmo": {
+    "message": "کیشیناو"
+  },
+  "vno": {
+    "message": "ویلنیوس"
+  },
+  "osl": {
+    "message": "اسلو"
+  },
+  "mow": {
+    "message": "مسکو"
+  },
+  "beg": {
+    "message": "بلگراد"
+  },
+  "rix": {
+    "message": "ریگا"
+  },
+  "skp": {
+    "message": "اسکوپیه"
+  },
+  "lju": {
+    "message": "لیوبلیانا"
+  },
+  "bts": {
+    "message": "براتیسلاوا"
   },
   "loginEnterEmailAndPassword": {
     "message": "لطفا ایمیل و رمز عبور را وارد کنید"
