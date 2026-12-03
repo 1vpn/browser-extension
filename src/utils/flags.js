@@ -42,6 +42,7 @@ import UzFlag from 'assets/flags/uz.svg'
 import CoFlag from 'assets/flags/co.svg'
 import HrFlag from 'assets/flags/hr.svg'
 import CyFlag from 'assets/flags/cy.svg'
+import CzFlag from 'assets/flags/cz.svg'
 import DkFlag from 'assets/flags/dk.svg'
 import HuFlag from 'assets/flags/hu.svg'
 import IsFlag from 'assets/flags/is.svg'
@@ -113,6 +114,7 @@ const flags = {
   zag: HrFlag,
   bog: CoFlag,
   qli: CyFlag,
+  prg: CzFlag,
   cph: DkFlag,
   bud: HuFlag,
   rek: IsFlag,

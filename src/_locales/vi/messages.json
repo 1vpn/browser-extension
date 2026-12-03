@@ -449,6 +449,9 @@
   "cy": {
     "message": "Síp"
   },
+  "cz": {
+    "message": "Séc"
+  },
   "dk": {
     "message": "Đan Mạch"
   },
@@ -655,6 +658,9 @@
   },
   "qli": {
     "message": "Limassol"
+  },
+  "prg": {
+    "message": "Praha"
   },
   "cph": {
     "message": "Copenhagen"

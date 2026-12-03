@@ -449,6 +449,9 @@
   "cy": {
     "message": "賽普勒斯"
   },
+  "cz": {
+    "message": "捷克"
+  },
   "dk": {
     "message": "丹麥"
   },
@@ -655,6 +658,9 @@
   },
   "qli": {
     "message": "利馬索"
+  },
+  "prg": {
+    "message": "布拉格"
   },
   "cph": {
     "message": "哥本哈根"

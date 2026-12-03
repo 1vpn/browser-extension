@@ -449,6 +449,9 @@
   "cy": {
     "message": "키프로스"
   },
+  "cz": {
+    "message": "체코"
+  },
   "dk": {
     "message": "덴마크"
   },
@@ -655,6 +658,9 @@
   },
   "qli": {
     "message": "리마솔"
+  },
+  "prg": {
+    "message": "프라하"
   },
   "cph": {
     "message": "코펜하겐"

@@ -449,6 +449,9 @@
   "cy": {
     "message": "Zypern"
   },
+  "cz": {
+    "message": "Tschechien"
+  },
   "dk": {
     "message": "Dänemark"
   },
@@ -655,6 +658,9 @@
   },
   "qli": {
     "message": "Limassol"
+  },
+  "prg": {
+    "message": "Prag"
   },
   "cph": {
     "message": "Kopenhagen"
