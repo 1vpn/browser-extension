@@ -479,6 +479,33 @@
   "si": {
     "message": "Словенія"
   },
+  "nz": {
+    "message": "Нова Зеландія"
+  },
+  "th": {
+    "message": "Таїланд"
+  },
+  "id": {
+    "message": "Індонезія"
+  },
+  "ua": {
+    "message": "Україна"
+  },
+  "ar": {
+    "message": "Аргентина"
+  },
+  "pt": {
+    "message": "Португалія"
+  },
+  "ng": {
+    "message": "Нігерія"
+  },
+  "pa": {
+    "message": "Панама"
+  },
+  "ge": {
+    "message": "Грузія"
+  },
   "syd": {
     "message": "Сідней"
   },
@@ -691,6 +718,66 @@
   },
   "bts": {
     "message": "Братислава"
+  },
+  "akl": {
+    "message": "Окленд"
+  },
+  "ber": {
+    "message": "Берлін"
+  },
+  "bkk": {
+    "message": "Бангкок"
+  },
+  "bos": {
+    "message": "Бостон"
+  },
+  "cgk": {
+    "message": "Джакарта"
+  },
+  "den": {
+    "message": "Денвер"
+  },
+  "edi": {
+    "message": "Единбург"
+  },
+  "eze": {
+    "message": "Буенос-Айрес"
+  },
+  "gva": {
+    "message": "Женева"
+  },
+  "iad": {
+    "message": "Вашингтон"
+  },
+  "kbp": {
+    "message": "Київ"
+  },
+  "kef": {
+    "message": "Рейк'явік"
+  },
+  "kul": {
+    "message": "Куала-Лумпур"
+  },
+  "lis": {
+    "message": "Лісабон"
+  },
+  "los": {
+    "message": "Лагос"
+  },
+  "phx": {
+    "message": "Фінікс"
+  },
+  "pty": {
+    "message": "Панама"
+  },
+  "svo": {
+    "message": "Москва"
+  },
+  "tbs": {
+    "message": "Тбілісі"
+  },
+  "yvr": {
+    "message": "Ванкувер"
   },
   "loginEnterEmailAndPassword": {
     "message": "Введіть адресу електронної пошти та пароль"

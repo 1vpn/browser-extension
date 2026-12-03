@@ -479,6 +479,33 @@
   "si": {
     "message": "สโลวีเนีย"
   },
+  "nz": {
+    "message": "นิวซีแลนด์"
+  },
+  "th": {
+    "message": "ไทย"
+  },
+  "id": {
+    "message": "อินโดนีเซีย"
+  },
+  "ua": {
+    "message": "ยูเครน"
+  },
+  "ar": {
+    "message": "อาร์เจนตินา"
+  },
+  "pt": {
+    "message": "โปรตุเกส"
+  },
+  "ng": {
+    "message": "ไนจีเรีย"
+  },
+  "pa": {
+    "message": "ปานามา"
+  },
+  "ge": {
+    "message": "จอร์เจีย"
+  },
   "syd": {
     "message": "ซิดนีย์"
   },
@@ -691,6 +718,66 @@
   },
   "bts": {
     "message": "บราติสลาวา"
+  },
+  "akl": {
+    "message": "โอ๊กแลนด์"
+  },
+  "ber": {
+    "message": "เบอร์ลิน"
+  },
+  "bkk": {
+    "message": "กรุงเทพฯ"
+  },
+  "bos": {
+    "message": "บอสตัน"
+  },
+  "cgk": {
+    "message": "จาการ์ตา"
+  },
+  "den": {
+    "message": "เดนเวอร์"
+  },
+  "edi": {
+    "message": "เอดินบะระ"
+  },
+  "eze": {
+    "message": "บัวโนสไอเรส"
+  },
+  "gva": {
+    "message": "เจนีวา"
+  },
+  "iad": {
+    "message": "วอชิงตัน ดี.ซี."
+  },
+  "kbp": {
+    "message": "เคียฟ"
+  },
+  "kef": {
+    "message": "เรคยาวิก"
+  },
+  "kul": {
+    "message": "กัวลาลัมเปอร์"
+  },
+  "lis": {
+    "message": "ลิสบอน"
+  },
+  "los": {
+    "message": "ลากอส"
+  },
+  "phx": {
+    "message": "ฟีนิกซ์"
+  },
+  "pty": {
+    "message": "ปานามาซิตี"
+  },
+  "svo": {
+    "message": "มอสโก"
+  },
+  "tbs": {
+    "message": "ทบิลิซี"
+  },
+  "yvr": {
+    "message": "แวนคูเวอร์"
   },
   "loginEnterEmailAndPassword": {
     "message": "กรุณาใส่อีเมลและรหัสผ่าน"

@@ -479,6 +479,33 @@
   "si": {
     "message": "اسلوونی"
   },
+  "nz": {
+    "message": "نیوزیلند"
+  },
+  "th": {
+    "message": "تایلند"
+  },
+  "id": {
+    "message": "اندونزی"
+  },
+  "ua": {
+    "message": "اوکراین"
+  },
+  "ar": {
+    "message": "آرژانتین"
+  },
+  "pt": {
+    "message": "پرتغال"
+  },
+  "ng": {
+    "message": "نیجریه"
+  },
+  "pa": {
+    "message": "پاناما"
+  },
+  "ge": {
+    "message": "گرجستان"
+  },
   "syd": {
     "message": "سیدنی"
   },
@@ -691,6 +718,66 @@
   },
   "bts": {
     "message": "براتیسلاوا"
+  },
+  "akl": {
+    "message": "اوکلند"
+  },
+  "ber": {
+    "message": "برلین"
+  },
+  "bkk": {
+    "message": "بانکوک"
+  },
+  "bos": {
+    "message": "بوستون"
+  },
+  "cgk": {
+    "message": "جاکارتا"
+  },
+  "den": {
+    "message": "دنور"
+  },
+  "edi": {
+    "message": "ادینبرو"
+  },
+  "eze": {
+    "message": "بوئنوس آیرس"
+  },
+  "gva": {
+    "message": "ژنو"
+  },
+  "iad": {
+    "message": "واشینگتن دی.سی."
+  },
+  "kbp": {
+    "message": "کی‌یف"
+  },
+  "kef": {
+    "message": "ریکیاویک"
+  },
+  "kul": {
+    "message": "کوالالامپور"
+  },
+  "lis": {
+    "message": "لیسبون"
+  },
+  "los": {
+    "message": "لاگوس"
+  },
+  "phx": {
+    "message": "فینیکس"
+  },
+  "pty": {
+    "message": "شهر پاناما"
+  },
+  "svo": {
+    "message": "مسکو"
+  },
+  "tbs": {
+    "message": "تفلیس"
+  },
+  "yvr": {
+    "message": "ونکوور"
   },
   "loginEnterEmailAndPassword": {
     "message": "لطفا ایمیل و رمز عبور را وارد کنید"

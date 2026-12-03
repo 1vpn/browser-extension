@@ -482,6 +482,33 @@
   "si": {
     "message": "Sloveniya"
   },
+  "nz": {
+    "message": "Yeni Zelandiya"
+  },
+  "th": {
+    "message": "Tailand"
+  },
+  "id": {
+    "message": "İndoneziya"
+  },
+  "ua": {
+    "message": "Ukrayna"
+  },
+  "ar": {
+    "message": "Argentina"
+  },
+  "pt": {
+    "message": "Portuqaliya"
+  },
+  "ng": {
+    "message": "Nigeriya"
+  },
+  "pa": {
+    "message": "Panama"
+  },
+  "ge": {
+    "message": "Gürcüstan"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -694,6 +721,66 @@
   },
   "bts": {
     "message": "Bratislava"
+  },
+  "akl": {
+    "message": "Oklend"
+  },
+  "ber": {
+    "message": "Berlin"
+  },
+  "bkk": {
+    "message": "Banqkok"
+  },
+  "bos": {
+    "message": "Boston"
+  },
+  "cgk": {
+    "message": "Cakarta"
+  },
+  "den": {
+    "message": "Denver"
+  },
+  "edi": {
+    "message": "Edinburq"
+  },
+  "eze": {
+    "message": "Buenos-Ayres"
+  },
+  "gva": {
+    "message": "Cenevrə"
+  },
+  "iad": {
+    "message": "Vaşinqton"
+  },
+  "kbp": {
+    "message": "Kiyev"
+  },
+  "kef": {
+    "message": "Reykyavik"
+  },
+  "kul": {
+    "message": "Kuala-Lumpur"
+  },
+  "lis": {
+    "message": "Lissabon"
+  },
+  "los": {
+    "message": "Laqos"
+  },
+  "phx": {
+    "message": "Feniks"
+  },
+  "pty": {
+    "message": "Panama şəhəri"
+  },
+  "svo": {
+    "message": "Moskva"
+  },
+  "tbs": {
+    "message": "Tbilisi"
+  },
+  "yvr": {
+    "message": "Vankuver"
   },
   "loginEnterEmailAndPassword": {
     "message": "Zəhmət olmasa e-poçt və şifrəni daxil edin"

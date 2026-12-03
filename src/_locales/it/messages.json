@@ -479,6 +479,33 @@
   "si": {
     "message": "Slovenia"
   },
+  "nz": {
+    "message": "Nuova Zelanda"
+  },
+  "th": {
+    "message": "Thailandia"
+  },
+  "id": {
+    "message": "Indonesia"
+  },
+  "ua": {
+    "message": "Ucraina"
+  },
+  "ar": {
+    "message": "Argentina"
+  },
+  "pt": {
+    "message": "Portogallo"
+  },
+  "ng": {
+    "message": "Nigeria"
+  },
+  "pa": {
+    "message": "Panama"
+  },
+  "ge": {
+    "message": "Georgia"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -691,6 +718,66 @@
   },
   "bts": {
     "message": "Bratislava"
+  },
+  "akl": {
+    "message": "Auckland"
+  },
+  "ber": {
+    "message": "Berlino"
+  },
+  "bkk": {
+    "message": "Bangkok"
+  },
+  "bos": {
+    "message": "Boston"
+  },
+  "cgk": {
+    "message": "Giacarta"
+  },
+  "den": {
+    "message": "Denver"
+  },
+  "edi": {
+    "message": "Edimburgo"
+  },
+  "eze": {
+    "message": "Buenos Aires"
+  },
+  "gva": {
+    "message": "Ginevra"
+  },
+  "iad": {
+    "message": "Washington"
+  },
+  "kbp": {
+    "message": "Kiev"
+  },
+  "kef": {
+    "message": "Reykjavík"
+  },
+  "kul": {
+    "message": "Kuala Lumpur"
+  },
+  "lis": {
+    "message": "Lisbona"
+  },
+  "los": {
+    "message": "Lagos"
+  },
+  "phx": {
+    "message": "Phoenix"
+  },
+  "pty": {
+    "message": "Panama"
+  },
+  "svo": {
+    "message": "Mosca"
+  },
+  "tbs": {
+    "message": "Tbilisi"
+  },
+  "yvr": {
+    "message": "Vancouver"
   },
   "loginEnterEmailAndPassword": {
     "message": "Inserisci email e password"

@@ -485,6 +485,33 @@
   "si": {
     "message": "Slovenia"
   },
+  "nz": {
+    "message": "New Zealand"
+  },
+  "th": {
+    "message": "Thái Lan"
+  },
+  "id": {
+    "message": "Indonesia"
+  },
+  "ua": {
+    "message": "Ukraina"
+  },
+  "ar": {
+    "message": "Argentina"
+  },
+  "pt": {
+    "message": "Bồ Đào Nha"
+  },
+  "ng": {
+    "message": "Nigeria"
+  },
+  "pa": {
+    "message": "Panama"
+  },
+  "ge": {
+    "message": "Georgia"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "Bratislava"
+  },
+  "akl": {
+    "message": "Auckland"
+  },
+  "ber": {
+    "message": "Berlin"
+  },
+  "bkk": {
+    "message": "Bangkok"
+  },
+  "bos": {
+    "message": "Boston"
+  },
+  "cgk": {
+    "message": "Jakarta"
+  },
+  "den": {
+    "message": "Denver"
+  },
+  "edi": {
+    "message": "Edinburgh"
+  },
+  "eze": {
+    "message": "Buenos Aires"
+  },
+  "gva": {
+    "message": "Genève"
+  },
+  "iad": {
+    "message": "Washington, D.C."
+  },
+  "kbp": {
+    "message": "Kyiv"
+  },
+  "kef": {
+    "message": "Reykjavík"
+  },
+  "kul": {
+    "message": "Kuala Lumpur"
+  },
+  "lis": {
+    "message": "Lisboa"
+  },
+  "los": {
+    "message": "Lagos"
+  },
+  "phx": {
+    "message": "Phoenix"
+  },
+  "pty": {
+    "message": "Thành phố Panama"
+  },
+  "svo": {
+    "message": "Moskva"
+  },
+  "tbs": {
+    "message": "Tbilisi"
+  },
+  "yvr": {
+    "message": "Vancouver"
   },
   "loginEnterEmailAndPassword": {
     "message": "Vui lòng nhập email và mật khẩu"

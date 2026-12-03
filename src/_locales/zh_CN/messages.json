@@ -485,6 +485,33 @@
   "si": {
     "message": "斯洛文尼亚"
   },
+  "nz": {
+    "message": "新西兰"
+  },
+  "th": {
+    "message": "泰国"
+  },
+  "id": {
+    "message": "印度尼西亚"
+  },
+  "ua": {
+    "message": "乌克兰"
+  },
+  "ar": {
+    "message": "阿根廷"
+  },
+  "pt": {
+    "message": "葡萄牙"
+  },
+  "ng": {
+    "message": "尼日利亚"
+  },
+  "pa": {
+    "message": "巴拿马"
+  },
+  "ge": {
+    "message": "格鲁吉亚"
+  },
   "syd": {
     "message": "悉尼"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "布拉迪斯拉发"
+  },
+  "akl": {
+    "message": "奥克兰"
+  },
+  "ber": {
+    "message": "柏林"
+  },
+  "bkk": {
+    "message": "曼谷"
+  },
+  "bos": {
+    "message": "波士顿"
+  },
+  "cgk": {
+    "message": "雅加达"
+  },
+  "den": {
+    "message": "丹佛"
+  },
+  "edi": {
+    "message": "爱丁堡"
+  },
+  "eze": {
+    "message": "布宜诺斯艾利斯"
+  },
+  "gva": {
+    "message": "日内瓦"
+  },
+  "iad": {
+    "message": "华盛顿"
+  },
+  "kbp": {
+    "message": "基辅"
+  },
+  "kef": {
+    "message": "雷克雅未克"
+  },
+  "kul": {
+    "message": "吉隆坡"
+  },
+  "lis": {
+    "message": "里斯本"
+  },
+  "los": {
+    "message": "拉各斯"
+  },
+  "phx": {
+    "message": "凤凰城"
+  },
+  "pty": {
+    "message": "巴拿马城"
+  },
+  "svo": {
+    "message": "莫斯科"
+  },
+  "tbs": {
+    "message": "第比利斯"
+  },
+  "yvr": {
+    "message": "温哥华"
   },
   "loginEnterEmailAndPassword": {
     "message": "请输入邮箱和密码"

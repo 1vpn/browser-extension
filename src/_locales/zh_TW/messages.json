@@ -485,6 +485,33 @@
   "si": {
     "message": "斯洛維尼亞"
   },
+  "nz": {
+    "message": "紐西蘭"
+  },
+  "th": {
+    "message": "泰國"
+  },
+  "id": {
+    "message": "印尼"
+  },
+  "ua": {
+    "message": "烏克蘭"
+  },
+  "ar": {
+    "message": "阿根廷"
+  },
+  "pt": {
+    "message": "葡萄牙"
+  },
+  "ng": {
+    "message": "奈及利亞"
+  },
+  "pa": {
+    "message": "巴拿馬"
+  },
+  "ge": {
+    "message": "喬治亞"
+  },
   "syd": {
     "message": "雪梨"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "布拉提斯拉瓦"
+  },
+  "akl": {
+    "message": "奧克蘭"
+  },
+  "ber": {
+    "message": "柏林"
+  },
+  "bkk": {
+    "message": "曼谷"
+  },
+  "bos": {
+    "message": "波士頓"
+  },
+  "cgk": {
+    "message": "雅加達"
+  },
+  "den": {
+    "message": "丹佛"
+  },
+  "edi": {
+    "message": "愛丁堡"
+  },
+  "eze": {
+    "message": "布宜諾斯艾利斯"
+  },
+  "gva": {
+    "message": "日內瓦"
+  },
+  "iad": {
+    "message": "華盛頓"
+  },
+  "kbp": {
+    "message": "基輔"
+  },
+  "kef": {
+    "message": "雷克雅維克"
+  },
+  "kul": {
+    "message": "吉隆坡"
+  },
+  "lis": {
+    "message": "里斯本"
+  },
+  "los": {
+    "message": "拉哥斯"
+  },
+  "phx": {
+    "message": "鳳凰城"
+  },
+  "pty": {
+    "message": "巴拿馬市"
+  },
+  "svo": {
+    "message": "莫斯科"
+  },
+  "tbs": {
+    "message": "提比里斯"
+  },
+  "yvr": {
+    "message": "溫哥華"
   },
   "loginEnterEmailAndPassword": {
     "message": "請輸入電子郵件和密碼"

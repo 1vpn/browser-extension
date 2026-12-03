@@ -54,6 +54,15 @@ import NoFlag from 'assets/flags/no.svg'
 import RsFlag from 'assets/flags/rs.svg'
 import SkFlag from 'assets/flags/sk.svg'
 import SiFlag from 'assets/flags/si.svg'
+import NzFlag from 'assets/flags/nz.svg'
+import ThFlag from 'assets/flags/th.svg'
+import IdFlag from 'assets/flags/id.svg'
+import UaFlag from 'assets/flags/ua.svg'
+import ArFlag from 'assets/flags/ar.svg'
+import PtFlag from 'assets/flags/pt.svg'
+import NgFlag from 'assets/flags/ng.svg'
+import PaFlag from 'assets/flags/pa.svg'
+import GeFlag from 'assets/flags/ge.svg'
 
 const flags = {
   ams: NlFlag,
@@ -127,6 +136,26 @@ const flags = {
   skp: MkFlag,
   lju: SiFlag,
   bts: SkFlag,
+  akl: NzFlag,
+  ber: DeFlag,
+  bkk: ThFlag,
+  bos: UsFlag,
+  cgk: IdFlag,
+  den: UsFlag,
+  edi: UkFlag,
+  eze: ArFlag,
+  gva: ChFlag,
+  iad: UsFlag,
+  kbp: UaFlag,
+  kef: IsFlag,
+  kul: MyFlag,
+  lis: PtFlag,
+  los: NgFlag,
+  phx: UsFlag,
+  pty: PaFlag,
+  svo: RuFlag,
+  tbs: GeFlag,
+  yvr: CaFlag,
 }
 
 export default flags

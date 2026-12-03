@@ -485,6 +485,33 @@
   "si": {
     "message": "سلوفينيا"
   },
+  "nz": {
+    "message": "نيوزيلندا"
+  },
+  "th": {
+    "message": "تايلاند"
+  },
+  "id": {
+    "message": "إندونيسيا"
+  },
+  "ua": {
+    "message": "أوكرانيا"
+  },
+  "ar": {
+    "message": "الأرجنتين"
+  },
+  "pt": {
+    "message": "البرتغال"
+  },
+  "ng": {
+    "message": "نيجيريا"
+  },
+  "pa": {
+    "message": "بنما"
+  },
+  "ge": {
+    "message": "جورجيا"
+  },
   "syd": {
     "message": "سيدني"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "براتيسلافا"
+  },
+  "akl": {
+    "message": "أوكلاند"
+  },
+  "ber": {
+    "message": "برلين"
+  },
+  "bkk": {
+    "message": "بانكوك"
+  },
+  "bos": {
+    "message": "بوسطن"
+  },
+  "cgk": {
+    "message": "جاكرتا"
+  },
+  "den": {
+    "message": "دنفر"
+  },
+  "edi": {
+    "message": "إدنبرة"
+  },
+  "eze": {
+    "message": "بوينس آيرس"
+  },
+  "gva": {
+    "message": "جنيف"
+  },
+  "iad": {
+    "message": "واشنطن العاصمة"
+  },
+  "kbp": {
+    "message": "كييف"
+  },
+  "kef": {
+    "message": "ريكيافيك"
+  },
+  "kul": {
+    "message": "كوالالمبور"
+  },
+  "lis": {
+    "message": "لشبونة"
+  },
+  "los": {
+    "message": "لاغوس"
+  },
+  "phx": {
+    "message": "فينيكس"
+  },
+  "pty": {
+    "message": "مدينة بنما"
+  },
+  "svo": {
+    "message": "موسكو"
+  },
+  "tbs": {
+    "message": "تبليسي"
+  },
+  "yvr": {
+    "message": "فانكوفر"
   },
   "loginEnterEmailAndPassword": {
     "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"

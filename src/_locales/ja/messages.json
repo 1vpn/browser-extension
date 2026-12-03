@@ -485,6 +485,33 @@
   "si": {
     "message": "スロベニア"
   },
+  "nz": {
+    "message": "ニュージーランド"
+  },
+  "th": {
+    "message": "タイ"
+  },
+  "id": {
+    "message": "インドネシア"
+  },
+  "ua": {
+    "message": "ウクライナ"
+  },
+  "ar": {
+    "message": "アルゼンチン"
+  },
+  "pt": {
+    "message": "ポルトガル"
+  },
+  "ng": {
+    "message": "ナイジェリア"
+  },
+  "pa": {
+    "message": "パナマ"
+  },
+  "ge": {
+    "message": "ジョージア"
+  },
   "syd": {
     "message": "シドニー"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "ブラチスラバ"
+  },
+  "akl": {
+    "message": "オークランド"
+  },
+  "ber": {
+    "message": "ベルリン"
+  },
+  "bkk": {
+    "message": "バンコク"
+  },
+  "bos": {
+    "message": "ボストン"
+  },
+  "cgk": {
+    "message": "ジャカルタ"
+  },
+  "den": {
+    "message": "デンバー"
+  },
+  "edi": {
+    "message": "エディンバラ"
+  },
+  "eze": {
+    "message": "ブエノスアイレス"
+  },
+  "gva": {
+    "message": "ジュネーブ"
+  },
+  "iad": {
+    "message": "ワシントンD.C."
+  },
+  "kbp": {
+    "message": "キーウ"
+  },
+  "kef": {
+    "message": "レイキャビク"
+  },
+  "kul": {
+    "message": "クアラルンプール"
+  },
+  "lis": {
+    "message": "リスボン"
+  },
+  "los": {
+    "message": "ラゴス"
+  },
+  "phx": {
+    "message": "フェニックス"
+  },
+  "pty": {
+    "message": "パナマシティ"
+  },
+  "svo": {
+    "message": "モスクワ"
+  },
+  "tbs": {
+    "message": "トビリシ"
+  },
+  "yvr": {
+    "message": "バンクーバー"
   },
   "loginEnterEmailAndPassword": {
     "message": "メールアドレスとパスワードを入力してください"

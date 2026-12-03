@@ -485,6 +485,33 @@
   "si": {
     "message": "슬로베니아"
   },
+  "nz": {
+    "message": "뉴질랜드"
+  },
+  "th": {
+    "message": "태국"
+  },
+  "id": {
+    "message": "인도네시아"
+  },
+  "ua": {
+    "message": "우크라이나"
+  },
+  "ar": {
+    "message": "아르헨티나"
+  },
+  "pt": {
+    "message": "포르투갈"
+  },
+  "ng": {
+    "message": "나이지리아"
+  },
+  "pa": {
+    "message": "파나마"
+  },
+  "ge": {
+    "message": "조지아"
+  },
   "syd": {
     "message": "시드니"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "브라티슬라바"
+  },
+  "akl": {
+    "message": "오클랜드"
+  },
+  "ber": {
+    "message": "베를린"
+  },
+  "bkk": {
+    "message": "방콕"
+  },
+  "bos": {
+    "message": "보스턴"
+  },
+  "cgk": {
+    "message": "자카르타"
+  },
+  "den": {
+    "message": "덴버"
+  },
+  "edi": {
+    "message": "에든버러"
+  },
+  "eze": {
+    "message": "부에노스아이레스"
+  },
+  "gva": {
+    "message": "제네바"
+  },
+  "iad": {
+    "message": "워싱턴 D.C."
+  },
+  "kbp": {
+    "message": "키이우"
+  },
+  "kef": {
+    "message": "레이캬비크"
+  },
+  "kul": {
+    "message": "쿠알라룸푸르"
+  },
+  "lis": {
+    "message": "리스본"
+  },
+  "los": {
+    "message": "라고스"
+  },
+  "phx": {
+    "message": "피닉스"
+  },
+  "pty": {
+    "message": "파나마시티"
+  },
+  "svo": {
+    "message": "모스크바"
+  },
+  "tbs": {
+    "message": "트빌리시"
+  },
+  "yvr": {
+    "message": "밴쿠버"
   },
   "loginEnterEmailAndPassword": {
     "message": "이메일과 비밀번호를 입력하세요"

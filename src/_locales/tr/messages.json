@@ -485,6 +485,33 @@
   "si": {
     "message": "Slovenya"
   },
+  "nz": {
+    "message": "Yeni Zelanda"
+  },
+  "th": {
+    "message": "Tayland"
+  },
+  "id": {
+    "message": "Endonezya"
+  },
+  "ua": {
+    "message": "Ukrayna"
+  },
+  "ar": {
+    "message": "Arjantin"
+  },
+  "pt": {
+    "message": "Portekiz"
+  },
+  "ng": {
+    "message": "Nijerya"
+  },
+  "pa": {
+    "message": "Panama"
+  },
+  "ge": {
+    "message": "Gürcistan"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -697,6 +724,66 @@
   },
   "bts": {
     "message": "Bratislava"
+  },
+  "akl": {
+    "message": "Auckland"
+  },
+  "ber": {
+    "message": "Berlin"
+  },
+  "bkk": {
+    "message": "Bangkok"
+  },
+  "bos": {
+    "message": "Boston"
+  },
+  "cgk": {
+    "message": "Cakarta"
+  },
+  "den": {
+    "message": "Denver"
+  },
+  "edi": {
+    "message": "Edinburgh"
+  },
+  "eze": {
+    "message": "Buenos Aires"
+  },
+  "gva": {
+    "message": "Cenevre"
+  },
+  "iad": {
+    "message": "Washington, D.C."
+  },
+  "kbp": {
+    "message": "Kiev"
+  },
+  "kef": {
+    "message": "Reykjavik"
+  },
+  "kul": {
+    "message": "Kuala Lumpur"
+  },
+  "lis": {
+    "message": "Lizbon"
+  },
+  "los": {
+    "message": "Lagos"
+  },
+  "phx": {
+    "message": "Phoenix"
+  },
+  "pty": {
+    "message": "Panama Şehri"
+  },
+  "svo": {
+    "message": "Moskova"
+  },
+  "tbs": {
+    "message": "Tiflis"
+  },
+  "yvr": {
+    "message": "Vancouver"
   },
   "loginEnterEmailAndPassword": {
     "message": "Lütfen e-posta adresinizi ve şifrenizi girin"
