@@ -54,6 +54,15 @@ const freeLocations = {
         "hostname": "free-amsterdam-https-4-1.cloudfoodcdn.com"
       },
       {
+        "hostname": "free-amsterdam-https-5-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-5-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-5-1.cloudfoodcdn.com"
+      },
+      {
         "hostname": "free-amsterdam-https-5.cloudflingcdn.com"
       },
       {
