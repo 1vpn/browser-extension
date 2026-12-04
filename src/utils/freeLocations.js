@@ -183,6 +183,13 @@ const freeLocations = {
     "latitude": 34.0609,
     "longitude": -118.2471
   },
+  "mel": {
+    "city": "Melbourne",
+    "cityCode": "mel",
+    "country": "Australia",
+    "countryCode": "au",
+    "isPremium": true
+  },
   "syd": {
     "city": "Sydney",
     "cityCode": "syd",
@@ -190,11 +197,25 @@ const freeLocations = {
     "countryCode": "au",
     "isPremium": true
   },
-  "mel": {
-    "city": "Melbourne",
-    "cityCode": "mel",
-    "country": "Australia",
-    "countryCode": "au",
+  "vie": {
+    "city": "Vienna",
+    "cityCode": "vie",
+    "country": "Austria",
+    "countryCode": "at",
+    "isPremium": true
+  },
+  "gyd": {
+    "city": "Baku",
+    "cityCode": "gyd",
+    "country": "Azerbaijan",
+    "countryCode": "az",
+    "isPremium": true
+  },
+  "bru": {
+    "city": "Brussels",
+    "cityCode": "bru",
+    "country": "Belgium",
+    "countryCode": "be",
     "isPremium": true
   },
   "sao": {
@@ -204,9 +225,23 @@ const freeLocations = {
     "countryCode": "br",
     "isPremium": true
   },
+  "sof": {
+    "city": "Sofia",
+    "cityCode": "sof",
+    "country": "Bulgaria",
+    "countryCode": "bg",
+    "isPremium": true
+  },
   "yto": {
     "city": "Toronto",
     "cityCode": "yto",
+    "country": "Canada",
+    "countryCode": "ca",
+    "isPremium": true
+  },
+  "yul": {
+    "city": "Montreal",
+    "cityCode": "yul",
     "country": "Canada",
     "countryCode": "ca",
     "isPremium": true
@@ -216,6 +251,20 @@ const freeLocations = {
     "cityCode": "scl",
     "country": "Chile",
     "countryCode": "cl",
+    "isPremium": true
+  },
+  "tll": {
+    "city": "Tallinn",
+    "cityCode": "tll",
+    "country": "Estonia",
+    "countryCode": "ee",
+    "isPremium": true
+  },
+  "hel": {
+    "city": "Helsinki",
+    "cityCode": "hel",
+    "country": "Finland",
+    "countryCode": "fi",
     "isPremium": true
   },
   "cdg": {
@@ -232,6 +281,13 @@ const freeLocations = {
     "countryCode": "de",
     "isPremium": true
   },
+  "hkg": {
+    "city": "Hong Kong",
+    "cityCode": "hkg",
+    "country": "Hong Kong",
+    "countryCode": "hk",
+    "isPremium": true
+  },
   "bom": {
     "city": "Mumbai",
     "cityCode": "bom",
@@ -246,11 +302,25 @@ const freeLocations = {
     "countryCode": "in",
     "isPremium": true
   },
+  "dub": {
+    "city": "Dublin",
+    "cityCode": "dub",
+    "country": "Ireland",
+    "countryCode": "ie",
+    "isPremium": true
+  },
   "tlv": {
     "city": "Tel Aviv",
     "cityCode": "tlv",
     "country": "Israel",
     "countryCode": "il",
+    "isPremium": true
+  },
+  "mxp": {
+    "city": "Milan",
+    "cityCode": "mxp",
+    "country": "Italy",
+    "countryCode": "it",
     "isPremium": true
   },
   "nrt": {
@@ -267,6 +337,27 @@ const freeLocations = {
     "countryCode": "jp",
     "isPremium": true
   },
+  "ala": {
+    "city": "Almaty",
+    "cityCode": "ala",
+    "country": "Kazakhstan",
+    "countryCode": "kz",
+    "isPremium": true
+  },
+  "lux": {
+    "city": "Luxembourg",
+    "cityCode": "lux",
+    "country": "Luxembourg",
+    "countryCode": "lu",
+    "isPremium": true
+  },
+  "kul": {
+    "city": "Kuala Lumpur",
+    "cityCode": "kul",
+    "country": "Malaysia",
+    "countryCode": "my",
+    "isPremium": true
+  },
   "mex": {
     "city": "Mexico City",
     "cityCode": "mex",
@@ -279,6 +370,13 @@ const freeLocations = {
     "cityCode": "waw",
     "country": "Poland",
     "countryCode": "pl",
+    "isPremium": true
+  },
+  "otp": {
+    "city": "Bucharest",
+    "cityCode": "otp",
+    "country": "Romania",
+    "countryCode": "ro",
     "isPremium": true
   },
   "jnb": {
@@ -309,6 +407,27 @@ const freeLocations = {
     "countryCode": "se",
     "isPremium": true
   },
+  "zrh": {
+    "city": "Zurich",
+    "cityCode": "zrh",
+    "country": "Switzerland",
+    "countryCode": "ch",
+    "isPremium": true
+  },
+  "ist": {
+    "city": "Istanbul",
+    "cityCode": "ist",
+    "country": "Turkey",
+    "countryCode": "tr",
+    "isPremium": true
+  },
+  "dxb": {
+    "city": "Dubai",
+    "cityCode": "dxb",
+    "country": "UAE",
+    "countryCode": "ae",
+    "isPremium": true
+  },
   "lhr": {
     "city": "London",
     "cityCode": "lhr",
@@ -323,9 +442,16 @@ const freeLocations = {
     "countryCode": "uk",
     "isPremium": true
   },
-  "sjc": {
-    "city": "San Francisco",
-    "cityCode": "sjc",
+  "sea": {
+    "city": "Seattle",
+    "cityCode": "sea",
+    "country": "United States",
+    "countryCode": "us",
+    "isPremium": true
+  },
+  "dfw": {
+    "city": "Dallas",
+    "cityCode": "dfw",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
@@ -337,9 +463,9 @@ const freeLocations = {
     "countryCode": "us",
     "isPremium": true
   },
-  "hnl": {
-    "city": "Honolulu",
-    "cityCode": "hnl",
+  "ord": {
+    "city": "Chicago",
+    "cityCode": "ord",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
@@ -351,23 +477,16 @@ const freeLocations = {
     "countryCode": "us",
     "isPremium": true
   },
-  "sea": {
-    "city": "Seattle",
-    "cityCode": "sea",
+  "hnl": {
+    "city": "Honolulu",
+    "cityCode": "hnl",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
   },
-  "ord": {
-    "city": "Chicago",
-    "cityCode": "ord",
-    "country": "United States",
-    "countryCode": "us",
-    "isPremium": true
-  },
-  "dfw": {
-    "city": "Dallas",
-    "cityCode": "dfw",
+  "sjc": {
+    "city": "San Francisco",
+    "cityCode": "sjc",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
