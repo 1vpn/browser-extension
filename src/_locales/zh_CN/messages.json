@@ -512,6 +512,12 @@
   "ge": {
     "message": "格鲁吉亚"
   },
+  "pe": {
+    "message": "秘鲁"
+  },
+  "tz": {
+    "message": "坦桑尼亚"
+  },
   "syd": {
     "message": "悉尼"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "温哥华"
+  },
+  "lim": {
+    "message": "利马"
+  },
+  "dar": {
+    "message": "达累斯萨拉姆"
   },
   "loginEnterEmailAndPassword": {
     "message": "请输入邮箱和密码"

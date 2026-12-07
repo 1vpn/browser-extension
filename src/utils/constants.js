@@ -210,6 +210,8 @@ export const localeMessageKeys = [
   'ng',
   'pa',
   'ge',
+  'pe',
+  'tz',
   'syd',
   'sao',
   'yto',
@@ -301,4 +303,6 @@ export const localeMessageKeys = [
   'svo',
   'tbs',
   'yvr',
+  'lim',
+  'dar',
 ]

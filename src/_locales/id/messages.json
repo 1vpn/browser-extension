@@ -512,6 +512,12 @@
   "ge": {
     "message": "Georgia"
   },
+  "pe": {
+    "message": "Peru"
+  },
+  "tz": {
+    "message": "Tanzania"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "Vancouver"
+  },
+  "lim": {
+    "message": "Lima"
+  },
+  "dar": {
+    "message": "Dar es Salaam"
   },
   "loginEnterEmailAndPassword": {
     "message": "Masukkan email dan kata sandi"

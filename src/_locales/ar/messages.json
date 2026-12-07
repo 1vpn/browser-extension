@@ -512,6 +512,12 @@
   "ge": {
     "message": "جورجيا"
   },
+  "pe": {
+    "message": "بيرو"
+  },
+  "tz": {
+    "message": "تنزانيا"
+  },
   "syd": {
     "message": "سيدني"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "فانكوفر"
+  },
+  "lim": {
+    "message": "ليما"
+  },
+  "dar": {
+    "message": "دار السلام"
   },
   "loginEnterEmailAndPassword": {
     "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"

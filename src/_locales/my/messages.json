@@ -509,6 +509,12 @@
   "ge": {
     "message": "ဂျော်ဂျီယာ"
   },
+  "pe": {
+    "message": "ပီရူး"
+  },
+  "tz": {
+    "message": "တန်ဇန်းနီးယား"
+  },
   "syd": {
     "message": "ဆစ်ဒနီ"
   },
@@ -781,6 +787,12 @@
   },
   "yvr": {
     "message": "ဗန်ကူးဗား"
+  },
+  "lim": {
+    "message": "လီမာ"
+  },
+  "dar": {
+    "message": "ဒါရက်ဆလမ်"
   },
   "loginEnterEmailAndPassword": {
     "message": "အီးမေးလ်နှင့် စကားဝှက်ကို ထည့်သွင်းပါ"

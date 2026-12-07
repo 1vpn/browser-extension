@@ -506,6 +506,12 @@
   "ge": {
     "message": "จอร์เจีย"
   },
+  "pe": {
+    "message": "เปรู"
+  },
+  "tz": {
+    "message": "แทนซาเนีย"
+  },
   "syd": {
     "message": "ซิดนีย์"
   },
@@ -778,6 +784,12 @@
   },
   "yvr": {
     "message": "แวนคูเวอร์"
+  },
+  "lim": {
+    "message": "ลิมา"
+  },
+  "dar": {
+    "message": "ดาร์เอสซาลาม"
   },
   "loginEnterEmailAndPassword": {
     "message": "กรุณาใส่อีเมลและรหัสผ่าน"

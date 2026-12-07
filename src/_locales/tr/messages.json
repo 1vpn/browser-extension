@@ -512,6 +512,12 @@
   "ge": {
     "message": "Gürcistan"
   },
+  "pe": {
+    "message": "Peru"
+  },
+  "tz": {
+    "message": "Tanzanya"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "Vancouver"
+  },
+  "lim": {
+    "message": "Lima"
+  },
+  "dar": {
+    "message": "Darüsselam"
   },
   "loginEnterEmailAndPassword": {
     "message": "Lütfen e-posta adresinizi ve şifrenizi girin"

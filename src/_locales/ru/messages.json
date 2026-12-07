@@ -512,6 +512,12 @@
   "ge": {
     "message": "Грузия"
   },
+  "pe": {
+    "message": "Перу"
+  },
+  "tz": {
+    "message": "Танзания"
+  },
   "syd": {
     "message": "Сидней"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "Ванкувер"
+  },
+  "lim": {
+    "message": "Лима"
+  },
+  "dar": {
+    "message": "Дар-эс-Салам"
   },
   "loginEnterEmailAndPassword": {
     "message": "Пожалуйста, введите адрес электронной почты и пароль"

@@ -512,6 +512,12 @@
   "ge": {
     "message": "Geórgia"
   },
+  "pe": {
+    "message": "Peru"
+  },
+  "tz": {
+    "message": "Tanzânia"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "Vancouver"
+  },
+  "lim": {
+    "message": "Lima"
+  },
+  "dar": {
+    "message": "Dar es Salaam"
   },
   "loginEnterEmailAndPassword": {
     "message": "Introduza o seu e-mail e palavra-passe"

@@ -512,6 +512,12 @@
   "ge": {
     "message": "ジョージア"
   },
+  "pe": {
+    "message": "ペルー"
+  },
+  "tz": {
+    "message": "タンザニア"
+  },
   "syd": {
     "message": "シドニー"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "バンクーバー"
+  },
+  "lim": {
+    "message": "リマ"
+  },
+  "dar": {
+    "message": "ダルエスサラーム"
   },
   "loginEnterEmailAndPassword": {
     "message": "メールアドレスとパスワードを入力してください"

@@ -506,6 +506,12 @@
   "ge": {
     "message": "گرجستان"
   },
+  "pe": {
+    "message": "پرو"
+  },
+  "tz": {
+    "message": "تانزانیا"
+  },
   "syd": {
     "message": "سیدنی"
   },
@@ -778,6 +784,12 @@
   },
   "yvr": {
     "message": "ونکوور"
+  },
+  "lim": {
+    "message": "لیما"
+  },
+  "dar": {
+    "message": "دارالسلام"
   },
   "loginEnterEmailAndPassword": {
     "message": "لطفا ایمیل و رمز عبور را وارد کنید"

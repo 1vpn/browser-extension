@@ -512,6 +512,12 @@
   "ge": {
     "message": "喬治亞"
   },
+  "pe": {
+    "message": "秘魯"
+  },
+  "tz": {
+    "message": "坦尚尼亞"
+  },
   "syd": {
     "message": "雪梨"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "溫哥華"
+  },
+  "lim": {
+    "message": "利馬"
+  },
+  "dar": {
+    "message": "三蘭港"
   },
   "loginEnterEmailAndPassword": {
     "message": "請輸入電子郵件和密碼"

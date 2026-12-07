@@ -63,6 +63,8 @@ import PtFlag from 'assets/flags/pt.svg'
 import NgFlag from 'assets/flags/ng.svg'
 import PaFlag from 'assets/flags/pa.svg'
 import GeFlag from 'assets/flags/ge.svg'
+import PeFlag from 'assets/flags/pe.svg'
+import TzFlag from 'assets/flags/tz.svg'
 
 const flags = {
   ams: NlFlag,
@@ -156,6 +158,8 @@ const flags = {
   svo: RuFlag,
   tbs: GeFlag,
   yvr: CaFlag,
+  lim: PeFlag,
+  dar: TzFlag,
 }
 
 export default flags

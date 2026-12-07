@@ -512,6 +512,12 @@
   "ge": {
     "message": "조지아"
   },
+  "pe": {
+    "message": "페루"
+  },
+  "tz": {
+    "message": "탄자니아"
+  },
   "syd": {
     "message": "시드니"
   },
@@ -784,6 +790,12 @@
   },
   "yvr": {
     "message": "밴쿠버"
+  },
+  "lim": {
+    "message": "리마"
+  },
+  "dar": {
+    "message": "다르에스살람"
   },
   "loginEnterEmailAndPassword": {
     "message": "이메일과 비밀번호를 입력하세요"
