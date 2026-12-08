@@ -33,40 +33,112 @@ const freeLocations = {
         "hostname": "free-amsterdam-https-3.cloudflaracdn.com"
       },
       {
+        "hostname": "free-amsterdam-https-3-1.cloudfoodcdn.com"
+      },
+      {
         "hostname": "free-amsterdam-https-3-1.cloudwidecdn.com"
       },
       {
         "hostname": "free-amsterdam-https-3-1.cloudfabriccdn.com"
       },
       {
-        "hostname": "free-amsterdam-https-3-1.cloudfoodcdn.com"
-      },
-      {
         "hostname": "free-amsterdam-https-4.cloudflaracdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-4-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-4-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-4-1.cloudfoodcdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-5-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-5-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-amsterdam-https-5-1.cloudfoodcdn.com"
       },
       {
         "hostname": "free-amsterdam-https-5.cloudflingcdn.com"
       },
       {
         "hostname": "free-amsterdam-https-6.cloudflingcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-2-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-3-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-4-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-5-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-xray-6-2.cloudfoodcdn.com"
       }
     ],
     "latitude": 52.3891,
@@ -79,40 +151,103 @@ const freeLocations = {
     "countryCode": "sg",
     "hosts": [
       {
-        "hostname": "free-singapore-https-1-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-1-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-1-1.cloudfoodcdn.com"
-      },
-      {
         "hostname": "free-singapore-https-2.cloudtimecdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-2-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-2-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-2-1.cloudfoodcdn.com"
       },
       {
         "hostname": "free-singapore-https-3.weathercloudapp.com"
       },
       {
-        "hostname": "free-singapore-https-3-1.cloudfoodcdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-3-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-singapore-https-3-1.cloudwidecdn.com"
-      },
-      {
         "hostname": "free-singapore-https-4.cloudflingcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-1-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-2-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-3-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-4-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-xray-5-2.cloudfoodcdn.com"
       }
     ],
     "latitude": 1.314,
@@ -141,58 +276,128 @@ const freeLocations = {
         "hostname": "free-los-angeles-https-2.cloudtimecdn.com"
       },
       {
-        "hostname": "free-los-angeles-https-2-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-2-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-2-1.cloudfoodcdn.com"
-      },
-      {
         "hostname": "free-los-angeles-https-3.cloudflaracdn.com"
       },
       {
-        "hostname": "free-los-angeles-https-3-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-3-1.cloudwidecdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-3-1.cloudfoodcdn.com"
-      },
-      {
         "hostname": "free-los-angeles-https-4.cloudflaracdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-4-1.cloudfoodcdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-4-1.cloudfabriccdn.com"
-      },
-      {
-        "hostname": "free-los-angeles-https-4-1.cloudwidecdn.com"
       },
       {
         "hostname": "free-los-angeles-https-5.cloudflingcdn.com"
       },
       {
         "hostname": "free-los-angeles-https-6.cloudflingcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-2-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-3-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-4-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-5-2.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-2.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-2.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-xray-6-2.cloudfoodcdn.com"
       }
     ],
     "latitude": 34.0609,
     "longitude": -118.2471
   },
-  "mel": {
-    "city": "Melbourne",
-    "cityCode": "mel",
-    "country": "Australia",
-    "countryCode": "au",
+  "eze": {
+    "city": "Buenos Aires",
+    "cityCode": "eze",
+    "country": "Argentina",
+    "countryCode": "ar",
     "isPremium": true
   },
   "syd": {
     "city": "Sydney",
     "cityCode": "syd",
+    "country": "Australia",
+    "countryCode": "au",
+    "isPremium": true
+  },
+  "mel": {
+    "city": "Melbourne",
+    "cityCode": "mel",
     "country": "Australia",
     "countryCode": "au",
     "isPremium": true
@@ -232,16 +437,16 @@ const freeLocations = {
     "countryCode": "bg",
     "isPremium": true
   },
-  "yto": {
-    "city": "Toronto",
-    "cityCode": "yto",
+  "yul": {
+    "city": "Montreal",
+    "cityCode": "yul",
     "country": "Canada",
     "countryCode": "ca",
     "isPremium": true
   },
-  "yul": {
-    "city": "Montreal",
-    "cityCode": "yul",
+  "yto": {
+    "city": "Toronto",
+    "cityCode": "yto",
     "country": "Canada",
     "countryCode": "ca",
     "isPremium": true
@@ -288,6 +493,13 @@ const freeLocations = {
     "countryCode": "hk",
     "isPremium": true
   },
+  "kef": {
+    "city": "Reykjavik",
+    "cityCode": "kef",
+    "country": "Iceland",
+    "countryCode": "is",
+    "isPremium": true
+  },
   "bom": {
     "city": "Mumbai",
     "cityCode": "bom",
@@ -300,6 +512,13 @@ const freeLocations = {
     "cityCode": "del",
     "country": "India",
     "countryCode": "in",
+    "isPremium": true
+  },
+  "cgk": {
+    "city": "Jakarta",
+    "cityCode": "cgk",
+    "country": "Indonesia",
+    "countryCode": "id",
     "isPremium": true
   },
   "dub": {
@@ -344,6 +563,13 @@ const freeLocations = {
     "countryCode": "kz",
     "isPremium": true
   },
+  "nbo": {
+    "city": "Nairobi",
+    "cityCode": "nbo",
+    "country": "Kenya",
+    "countryCode": "ke",
+    "isPremium": true
+  },
   "lux": {
     "city": "Luxembourg",
     "cityCode": "lux",
@@ -377,6 +603,13 @@ const freeLocations = {
     "cityCode": "otp",
     "country": "Romania",
     "countryCode": "ro",
+    "isPremium": true
+  },
+  "svo": {
+    "city": "Moscow",
+    "cityCode": "svo",
+    "country": "Russia",
+    "countryCode": "ru",
     "isPremium": true
   },
   "jnb": {
@@ -414,6 +647,13 @@ const freeLocations = {
     "countryCode": "ch",
     "isPremium": true
   },
+  "bkk": {
+    "city": "Bangkok",
+    "cityCode": "bkk",
+    "country": "Thailand",
+    "countryCode": "th",
+    "isPremium": true
+  },
   "ist": {
     "city": "Istanbul",
     "cityCode": "ist",
@@ -428,11 +668,11 @@ const freeLocations = {
     "countryCode": "ae",
     "isPremium": true
   },
-  "lhr": {
-    "city": "London",
-    "cityCode": "lhr",
-    "country": "United Kingdom",
-    "countryCode": "uk",
+  "kbp": {
+    "city": "Kyiv",
+    "cityCode": "kbp",
+    "country": "Ukraine",
+    "countryCode": "ua",
     "isPremium": true
   },
   "man": {
@@ -442,16 +682,16 @@ const freeLocations = {
     "countryCode": "uk",
     "isPremium": true
   },
-  "sea": {
-    "city": "Seattle",
-    "cityCode": "sea",
-    "country": "United States",
-    "countryCode": "us",
+  "lhr": {
+    "city": "London",
+    "cityCode": "lhr",
+    "country": "United Kingdom",
+    "countryCode": "uk",
     "isPremium": true
   },
-  "dfw": {
-    "city": "Dallas",
-    "cityCode": "dfw",
+  "hnl": {
+    "city": "Honolulu",
+    "cityCode": "hnl",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
@@ -463,9 +703,9 @@ const freeLocations = {
     "countryCode": "us",
     "isPremium": true
   },
-  "ord": {
-    "city": "Chicago",
-    "cityCode": "ord",
+  "dfw": {
+    "city": "Dallas",
+    "cityCode": "dfw",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
@@ -477,9 +717,9 @@ const freeLocations = {
     "countryCode": "us",
     "isPremium": true
   },
-  "hnl": {
-    "city": "Honolulu",
-    "cityCode": "hnl",
+  "sea": {
+    "city": "Seattle",
+    "cityCode": "sea",
     "country": "United States",
     "countryCode": "us",
     "isPremium": true
@@ -496,6 +736,132 @@ const freeLocations = {
     "cityCode": "mia",
     "country": "United States",
     "countryCode": "us",
+    "isPremium": true
+  },
+  "ord": {
+    "city": "Chicago",
+    "cityCode": "ord",
+    "country": "United States",
+    "countryCode": "us",
+    "isPremium": true
+  },
+  "qli": {
+    "city": "Limassol",
+    "cityCode": "qli",
+    "country": "Cyprus",
+    "countryCode": "cy",
+    "isPremium": true
+  },
+  "zag": {
+    "city": "Zagreb",
+    "cityCode": "zag",
+    "country": "Croatia",
+    "countryCode": "hr",
+    "isPremium": true
+  },
+  "bog": {
+    "city": "Bogotá",
+    "cityCode": "bog",
+    "country": "Colombia",
+    "countryCode": "co",
+    "isPremium": true
+  },
+  "cph": {
+    "city": "Copenhagen",
+    "cityCode": "cph",
+    "country": "Denmark",
+    "countryCode": "dk",
+    "isPremium": true
+  },
+  "bud": {
+    "city": "Budapest",
+    "cityCode": "bud",
+    "country": "Hungary",
+    "countryCode": "hu",
+    "isPremium": true
+  },
+  "rmo": {
+    "city": "Chișinău",
+    "cityCode": "rmo",
+    "country": "Moldova",
+    "countryCode": "md",
+    "isPremium": true
+  },
+  "vno": {
+    "city": "Vilnius",
+    "cityCode": "vno",
+    "country": "Lithuania",
+    "countryCode": "lt",
+    "isPremium": true
+  },
+  "osl": {
+    "city": "Oslo",
+    "cityCode": "osl",
+    "country": "Norway",
+    "countryCode": "no",
+    "isPremium": true
+  },
+  "beg": {
+    "city": "Belgrade",
+    "cityCode": "beg",
+    "country": "Serbia",
+    "countryCode": "rs",
+    "isPremium": true
+  },
+  "rix": {
+    "city": "Riga",
+    "cityCode": "rix",
+    "country": "Latvia",
+    "countryCode": "lv",
+    "isPremium": true
+  },
+  "skp": {
+    "city": "Skopje",
+    "cityCode": "skp",
+    "country": "North Macedonia",
+    "countryCode": "mk",
+    "isPremium": true
+  },
+  "lju": {
+    "city": "Ljubljana",
+    "cityCode": "lju",
+    "country": "Slovenia",
+    "countryCode": "si",
+    "isPremium": true
+  },
+  "bts": {
+    "city": "Bratislava",
+    "cityCode": "bts",
+    "country": "Slovakia",
+    "countryCode": "sk",
+    "isPremium": true
+  },
+  "prg": {
+    "city": "Prague",
+    "cityCode": "prg",
+    "country": "Czech Republic",
+    "countryCode": "cz",
+    "isPremium": true
+  },
+  "lim": {
+    "city": "Lima",
+    "cityCode": "lim",
+    "country": "Peru",
+    "countryCode": "pe",
+    "isPremium": true
+  },
+  "los": {
+    "city": "Lagos",
+    "cityCode": "los",
+    "country": "Nigeria",
+    "countryCode": "ng",
+    "isPremium": true
+  },
+  "dar": {
+    "city": "Dar es Salaam",
+    "cityCode": "dar",
+    "country": "Tanzania",
+    "countryCode": "tz",
     "isPremium": true
   }
 }
