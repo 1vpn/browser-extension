@@ -4,10 +4,13 @@ process.env.NODE_ENV = 'development'
 process.env.ASSET_PATH = '/'
 
 const { execSync } = require('child_process')
-try {
-  execSync('node scripts/fetchFreeServers.js', { stdio: 'inherit', timeout: 5000 })
-} catch (error) {
-  console.log('Continuing server start...')
+// --no-fetch leaves src/utils/freeLocations.js as it is.
+if (!process.argv.includes('--no-fetch')) {
+  try {
+    execSync('node scripts/fetchFreeServers.js', { stdio: 'inherit', timeout: 5000 })
+  } catch (error) {
+    console.log('Continuing server start...')
+  }
 }
 
 const port = 3000
