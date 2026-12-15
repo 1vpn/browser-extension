@@ -518,6 +518,36 @@
   "tz": {
     "message": "タンザニア"
   },
+  "vn": {
+    "message": "ベトナム"
+  },
+  "sa": {
+    "message": "サウジアラビア"
+  },
+  "bh": {
+    "message": "バーレーン"
+  },
+  "cr": {
+    "message": "コスタリカ"
+  },
+  "gt": {
+    "message": "グアテマラ"
+  },
+  "hn": {
+    "message": "ホンジュラス"
+  },
+  "sv": {
+    "message": "エルサルバドル"
+  },
+  "cw": {
+    "message": "キュラソー"
+  },
+  "am": {
+    "message": "アルメニア"
+  },
+  "al": {
+    "message": "アルバニア"
+  },
   "syd": {
     "message": "シドニー"
   },
@@ -796,6 +826,75 @@
   },
   "dar": {
     "message": "ダルエスサラーム"
+  },
+  "yyc": {
+    "message": "カルガリー"
+  },
+  "mkc": {
+    "message": "カンザスシティ"
+  },
+  "mci": {
+    "message": "カンザスシティ"
+  },
+  "yhz": {
+    "message": "ハリファックス"
+  },
+  "slc": {
+    "message": "ソルトレイクシティ"
+  },
+  "las": {
+    "message": "ラスベガス"
+  },
+  "skg": {
+    "message": "テッサロニキ"
+  },
+  "pmo": {
+    "message": "パレルモ"
+  },
+  "mrs": {
+    "message": "マルセイユ"
+  },
+  "bcn": {
+    "message": "バルセロナ"
+  },
+  "per": {
+    "message": "パース"
+  },
+  "maa": {
+    "message": "チェンナイ"
+  },
+  "han": {
+    "message": "ハノイ"
+  },
+  "ruh": {
+    "message": "リヤド"
+  },
+  "bah": {
+    "message": "マナーマ"
+  },
+  "sjo": {
+    "message": "サンホセ"
+  },
+  "gua": {
+    "message": "グアテマラシティ"
+  },
+  "tgu": {
+    "message": "テグシガルパ"
+  },
+  "sal": {
+    "message": "サンサルバドル"
+  },
+  "cur": {
+    "message": "ウィレムスタット"
+  },
+  "evn": {
+    "message": "エレバン"
+  },
+  "tia": {
+    "message": "ティラナ"
+  },
+  "for": {
+    "message": "フォルタレザ"
   },
   "loginEnterEmailAndPassword": {
     "message": "メールアドレスとパスワードを入力してください"

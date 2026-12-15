@@ -512,6 +512,36 @@
   "tz": {
     "message": "Tanzania"
   },
+  "vn": {
+    "message": "Vietnam"
+  },
+  "sa": {
+    "message": "Arabia Saudita"
+  },
+  "bh": {
+    "message": "Bahrein"
+  },
+  "cr": {
+    "message": "Costa Rica"
+  },
+  "gt": {
+    "message": "Guatemala"
+  },
+  "hn": {
+    "message": "Honduras"
+  },
+  "sv": {
+    "message": "El Salvador"
+  },
+  "cw": {
+    "message": "Curaçao"
+  },
+  "am": {
+    "message": "Armenia"
+  },
+  "al": {
+    "message": "Albania"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -790,6 +820,75 @@
   },
   "dar": {
     "message": "Dar es Salaam"
+  },
+  "yyc": {
+    "message": "Calgary"
+  },
+  "mkc": {
+    "message": "Kansas City"
+  },
+  "mci": {
+    "message": "Kansas City"
+  },
+  "yhz": {
+    "message": "Halifax"
+  },
+  "slc": {
+    "message": "Salt Lake City"
+  },
+  "las": {
+    "message": "Las Vegas"
+  },
+  "skg": {
+    "message": "Salonicco"
+  },
+  "pmo": {
+    "message": "Palermo"
+  },
+  "mrs": {
+    "message": "Marsiglia"
+  },
+  "bcn": {
+    "message": "Barcellona"
+  },
+  "per": {
+    "message": "Perth"
+  },
+  "maa": {
+    "message": "Chennai"
+  },
+  "han": {
+    "message": "Hanoi"
+  },
+  "ruh": {
+    "message": "Riad"
+  },
+  "bah": {
+    "message": "Manama"
+  },
+  "sjo": {
+    "message": "San José"
+  },
+  "gua": {
+    "message": "Città del Guatemala"
+  },
+  "tgu": {
+    "message": "Tegucigalpa"
+  },
+  "sal": {
+    "message": "San Salvador"
+  },
+  "cur": {
+    "message": "Willemstad"
+  },
+  "evn": {
+    "message": "Erevan"
+  },
+  "tia": {
+    "message": "Tirana"
+  },
+  "for": {
+    "message": "Fortaleza"
   },
   "loginEnterEmailAndPassword": {
     "message": "Inserisci email e password"

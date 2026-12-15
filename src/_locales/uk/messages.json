@@ -512,6 +512,36 @@
   "tz": {
     "message": "Танзанія"
   },
+  "vn": {
+    "message": "В'єтнам"
+  },
+  "sa": {
+    "message": "Саудівська Аравія"
+  },
+  "bh": {
+    "message": "Бахрейн"
+  },
+  "cr": {
+    "message": "Коста-Рика"
+  },
+  "gt": {
+    "message": "Гватемала"
+  },
+  "hn": {
+    "message": "Гондурас"
+  },
+  "sv": {
+    "message": "Сальвадор"
+  },
+  "cw": {
+    "message": "Кюрасао"
+  },
+  "am": {
+    "message": "Вірменія"
+  },
+  "al": {
+    "message": "Албанія"
+  },
   "syd": {
     "message": "Сідней"
   },
@@ -790,6 +820,75 @@
   },
   "dar": {
     "message": "Дар-ес-Салам"
+  },
+  "yyc": {
+    "message": "Калгарі"
+  },
+  "mkc": {
+    "message": "Канзас-Сіті"
+  },
+  "mci": {
+    "message": "Канзас-Сіті"
+  },
+  "yhz": {
+    "message": "Галіфакс"
+  },
+  "slc": {
+    "message": "Солт-Лейк-Сіті"
+  },
+  "las": {
+    "message": "Лас-Вегас"
+  },
+  "skg": {
+    "message": "Салоніки"
+  },
+  "pmo": {
+    "message": "Палермо"
+  },
+  "mrs": {
+    "message": "Марсель"
+  },
+  "bcn": {
+    "message": "Барселона"
+  },
+  "per": {
+    "message": "Перт"
+  },
+  "maa": {
+    "message": "Ченнаї"
+  },
+  "han": {
+    "message": "Ханой"
+  },
+  "ruh": {
+    "message": "Ер-Ріяд"
+  },
+  "bah": {
+    "message": "Манама"
+  },
+  "sjo": {
+    "message": "Сан-Хосе"
+  },
+  "gua": {
+    "message": "Гватемала"
+  },
+  "tgu": {
+    "message": "Тегусігальпа"
+  },
+  "sal": {
+    "message": "Сан-Сальвадор"
+  },
+  "cur": {
+    "message": "Віллемстад"
+  },
+  "evn": {
+    "message": "Єреван"
+  },
+  "tia": {
+    "message": "Тирана"
+  },
+  "for": {
+    "message": "Форталеза"
   },
   "loginEnterEmailAndPassword": {
     "message": "Введіть адресу електронної пошти та пароль"

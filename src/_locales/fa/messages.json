@@ -512,6 +512,36 @@
   "tz": {
     "message": "تانزانیا"
   },
+  "vn": {
+    "message": "ویتنام"
+  },
+  "sa": {
+    "message": "عربستان سعودی"
+  },
+  "bh": {
+    "message": "بحرین"
+  },
+  "cr": {
+    "message": "کاستاریکا"
+  },
+  "gt": {
+    "message": "گواتمالا"
+  },
+  "hn": {
+    "message": "هندوراس"
+  },
+  "sv": {
+    "message": "السالوادور"
+  },
+  "cw": {
+    "message": "کوراسائو"
+  },
+  "am": {
+    "message": "ارمنستان"
+  },
+  "al": {
+    "message": "آلبانی"
+  },
   "syd": {
     "message": "سیدنی"
   },
@@ -790,6 +820,75 @@
   },
   "dar": {
     "message": "دارالسلام"
+  },
+  "yyc": {
+    "message": "کلگری"
+  },
+  "mkc": {
+    "message": "کانزاس‌سیتی"
+  },
+  "mci": {
+    "message": "کانزاس‌سیتی"
+  },
+  "yhz": {
+    "message": "هلیفکس"
+  },
+  "slc": {
+    "message": "سالت‌لیک‌سیتی"
+  },
+  "las": {
+    "message": "لاس‌وگاس"
+  },
+  "skg": {
+    "message": "تسالونیکی"
+  },
+  "pmo": {
+    "message": "پالرمو"
+  },
+  "mrs": {
+    "message": "مارسی"
+  },
+  "bcn": {
+    "message": "بارسلون"
+  },
+  "per": {
+    "message": "پرت"
+  },
+  "maa": {
+    "message": "چنای"
+  },
+  "han": {
+    "message": "هانوی"
+  },
+  "ruh": {
+    "message": "ریاض"
+  },
+  "bah": {
+    "message": "منامه"
+  },
+  "sjo": {
+    "message": "سن خوزه"
+  },
+  "gua": {
+    "message": "گواتمالاسیتی"
+  },
+  "tgu": {
+    "message": "تگوسیگالپا"
+  },
+  "sal": {
+    "message": "سان سالوادور"
+  },
+  "cur": {
+    "message": "ویلمستاد"
+  },
+  "evn": {
+    "message": "ایروان"
+  },
+  "tia": {
+    "message": "تیرانا"
+  },
+  "for": {
+    "message": "فورتالزا"
   },
   "loginEnterEmailAndPassword": {
     "message": "لطفا ایمیل و رمز عبور را وارد کنید"

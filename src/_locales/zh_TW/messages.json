@@ -518,6 +518,36 @@
   "tz": {
     "message": "坦尚尼亞"
   },
+  "vn": {
+    "message": "越南"
+  },
+  "sa": {
+    "message": "沙烏地阿拉伯"
+  },
+  "bh": {
+    "message": "巴林"
+  },
+  "cr": {
+    "message": "哥斯大黎加"
+  },
+  "gt": {
+    "message": "瓜地馬拉"
+  },
+  "hn": {
+    "message": "宏都拉斯"
+  },
+  "sv": {
+    "message": "薩爾瓦多"
+  },
+  "cw": {
+    "message": "庫拉索"
+  },
+  "am": {
+    "message": "亞美尼亞"
+  },
+  "al": {
+    "message": "阿爾巴尼亞"
+  },
   "syd": {
     "message": "雪梨"
   },
@@ -796,6 +826,75 @@
   },
   "dar": {
     "message": "三蘭港"
+  },
+  "yyc": {
+    "message": "卡加利"
+  },
+  "mkc": {
+    "message": "堪薩斯城"
+  },
+  "mci": {
+    "message": "堪薩斯城"
+  },
+  "yhz": {
+    "message": "哈利法克斯"
+  },
+  "slc": {
+    "message": "鹽湖城"
+  },
+  "las": {
+    "message": "拉斯維加斯"
+  },
+  "skg": {
+    "message": "塞薩洛尼基"
+  },
+  "pmo": {
+    "message": "巴勒摩"
+  },
+  "mrs": {
+    "message": "馬賽"
+  },
+  "bcn": {
+    "message": "巴塞隆納"
+  },
+  "per": {
+    "message": "伯斯"
+  },
+  "maa": {
+    "message": "清奈"
+  },
+  "han": {
+    "message": "河內"
+  },
+  "ruh": {
+    "message": "利雅德"
+  },
+  "bah": {
+    "message": "麥納瑪"
+  },
+  "sjo": {
+    "message": "聖荷西"
+  },
+  "gua": {
+    "message": "瓜地馬拉市"
+  },
+  "tgu": {
+    "message": "德古西加巴"
+  },
+  "sal": {
+    "message": "聖薩爾瓦多"
+  },
+  "cur": {
+    "message": "威廉斯塔德"
+  },
+  "evn": {
+    "message": "葉里溫"
+  },
+  "tia": {
+    "message": "地拉那"
+  },
+  "for": {
+    "message": "福塔雷薩"
   },
   "loginEnterEmailAndPassword": {
     "message": "請輸入電子郵件和密碼"

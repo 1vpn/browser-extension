@@ -515,6 +515,36 @@
   "tz": {
     "message": "Tanzaniya"
   },
+  "vn": {
+    "message": "Vyetnam"
+  },
+  "sa": {
+    "message": "Səudiyyə Ərəbistanı"
+  },
+  "bh": {
+    "message": "Bəhreyn"
+  },
+  "cr": {
+    "message": "Kosta Rika"
+  },
+  "gt": {
+    "message": "Qvatemala"
+  },
+  "hn": {
+    "message": "Honduras"
+  },
+  "sv": {
+    "message": "Salvador"
+  },
+  "cw": {
+    "message": "Kurasao"
+  },
+  "am": {
+    "message": "Ermənistan"
+  },
+  "al": {
+    "message": "Albaniya"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -793,6 +823,75 @@
   },
   "dar": {
     "message": "Dar-es-Salam"
+  },
+  "yyc": {
+    "message": "Kalqari"
+  },
+  "mkc": {
+    "message": "Kanzas-Siti"
+  },
+  "mci": {
+    "message": "Kanzas-Siti"
+  },
+  "yhz": {
+    "message": "Halifaks"
+  },
+  "slc": {
+    "message": "Solt-Leyk-Siti"
+  },
+  "las": {
+    "message": "Las-Veqas"
+  },
+  "skg": {
+    "message": "Saloniki"
+  },
+  "pmo": {
+    "message": "Palermo"
+  },
+  "mrs": {
+    "message": "Marsel"
+  },
+  "bcn": {
+    "message": "Barselona"
+  },
+  "per": {
+    "message": "Pert"
+  },
+  "maa": {
+    "message": "Çennay"
+  },
+  "han": {
+    "message": "Hanoy"
+  },
+  "ruh": {
+    "message": "Ər-Riyad"
+  },
+  "bah": {
+    "message": "Manama"
+  },
+  "sjo": {
+    "message": "San-Xose"
+  },
+  "gua": {
+    "message": "Qvatemala şəhəri"
+  },
+  "tgu": {
+    "message": "Tequsiqalpa"
+  },
+  "sal": {
+    "message": "San-Salvador"
+  },
+  "cur": {
+    "message": "Villemstad"
+  },
+  "evn": {
+    "message": "İrəvan"
+  },
+  "tia": {
+    "message": "Tirana"
+  },
+  "for": {
+    "message": "Fortaleza"
   },
   "loginEnterEmailAndPassword": {
     "message": "Zəhmət olmasa e-poçt və şifrəni daxil edin"

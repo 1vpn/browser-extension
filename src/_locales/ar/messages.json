@@ -518,6 +518,36 @@
   "tz": {
     "message": "تنزانيا"
   },
+  "vn": {
+    "message": "فيتنام"
+  },
+  "sa": {
+    "message": "السعودية"
+  },
+  "bh": {
+    "message": "البحرين"
+  },
+  "cr": {
+    "message": "كوستاريكا"
+  },
+  "gt": {
+    "message": "غواتيمالا"
+  },
+  "hn": {
+    "message": "هندوراس"
+  },
+  "sv": {
+    "message": "السلفادور"
+  },
+  "cw": {
+    "message": "كوراساو"
+  },
+  "am": {
+    "message": "أرمينيا"
+  },
+  "al": {
+    "message": "ألبانيا"
+  },
   "syd": {
     "message": "سيدني"
   },
@@ -796,6 +826,75 @@
   },
   "dar": {
     "message": "دار السلام"
+  },
+  "yyc": {
+    "message": "كالغاري"
+  },
+  "mkc": {
+    "message": "كانساس سيتي"
+  },
+  "mci": {
+    "message": "كانساس سيتي"
+  },
+  "yhz": {
+    "message": "هاليفاكس"
+  },
+  "slc": {
+    "message": "سولت ليك سيتي"
+  },
+  "las": {
+    "message": "لاس فيغاس"
+  },
+  "skg": {
+    "message": "سالونيك"
+  },
+  "pmo": {
+    "message": "باليرمو"
+  },
+  "mrs": {
+    "message": "مرسيليا"
+  },
+  "bcn": {
+    "message": "برشلونة"
+  },
+  "per": {
+    "message": "بيرث"
+  },
+  "maa": {
+    "message": "تشيناي"
+  },
+  "han": {
+    "message": "هانوي"
+  },
+  "ruh": {
+    "message": "الرياض"
+  },
+  "bah": {
+    "message": "المنامة"
+  },
+  "sjo": {
+    "message": "سان خوسيه"
+  },
+  "gua": {
+    "message": "مدينة غواتيمالا"
+  },
+  "tgu": {
+    "message": "تيغوسيغالبا"
+  },
+  "sal": {
+    "message": "سان سلفادور"
+  },
+  "cur": {
+    "message": "ويلمستاد"
+  },
+  "evn": {
+    "message": "يريفان"
+  },
+  "tia": {
+    "message": "تيرانا"
+  },
+  "for": {
+    "message": "فورتاليزا"
   },
   "loginEnterEmailAndPassword": {
     "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"

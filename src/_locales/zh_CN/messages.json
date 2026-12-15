@@ -518,6 +518,36 @@
   "tz": {
     "message": "坦桑尼亚"
   },
+  "vn": {
+    "message": "越南"
+  },
+  "sa": {
+    "message": "沙特阿拉伯"
+  },
+  "bh": {
+    "message": "巴林"
+  },
+  "cr": {
+    "message": "哥斯达黎加"
+  },
+  "gt": {
+    "message": "危地马拉"
+  },
+  "hn": {
+    "message": "洪都拉斯"
+  },
+  "sv": {
+    "message": "萨尔瓦多"
+  },
+  "cw": {
+    "message": "库拉索"
+  },
+  "am": {
+    "message": "亚美尼亚"
+  },
+  "al": {
+    "message": "阿尔巴尼亚"
+  },
   "syd": {
     "message": "悉尼"
   },
@@ -796,6 +826,75 @@
   },
   "dar": {
     "message": "达累斯萨拉姆"
+  },
+  "yyc": {
+    "message": "卡尔加里"
+  },
+  "mkc": {
+    "message": "堪萨斯城"
+  },
+  "mci": {
+    "message": "堪萨斯城"
+  },
+  "yhz": {
+    "message": "哈利法克斯"
+  },
+  "slc": {
+    "message": "盐湖城"
+  },
+  "las": {
+    "message": "拉斯维加斯"
+  },
+  "skg": {
+    "message": "塞萨洛尼基"
+  },
+  "pmo": {
+    "message": "巴勒莫"
+  },
+  "mrs": {
+    "message": "马赛"
+  },
+  "bcn": {
+    "message": "巴塞罗那"
+  },
+  "per": {
+    "message": "珀斯"
+  },
+  "maa": {
+    "message": "金奈"
+  },
+  "han": {
+    "message": "河内"
+  },
+  "ruh": {
+    "message": "利雅得"
+  },
+  "bah": {
+    "message": "麦纳麦"
+  },
+  "sjo": {
+    "message": "圣何塞"
+  },
+  "gua": {
+    "message": "危地马拉城"
+  },
+  "tgu": {
+    "message": "特古西加尔巴"
+  },
+  "sal": {
+    "message": "圣萨尔瓦多"
+  },
+  "cur": {
+    "message": "威廉斯塔德"
+  },
+  "evn": {
+    "message": "埃里温"
+  },
+  "tia": {
+    "message": "地拉那"
+  },
+  "for": {
+    "message": "福塔莱萨"
   },
   "loginEnterEmailAndPassword": {
     "message": "请输入邮箱和密码"

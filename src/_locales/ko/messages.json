@@ -518,6 +518,36 @@
   "tz": {
     "message": "탄자니아"
   },
+  "vn": {
+    "message": "베트남"
+  },
+  "sa": {
+    "message": "사우디아라비아"
+  },
+  "bh": {
+    "message": "바레인"
+  },
+  "cr": {
+    "message": "코스타리카"
+  },
+  "gt": {
+    "message": "과테말라"
+  },
+  "hn": {
+    "message": "온두라스"
+  },
+  "sv": {
+    "message": "엘살바도르"
+  },
+  "cw": {
+    "message": "퀴라소"
+  },
+  "am": {
+    "message": "아르메니아"
+  },
+  "al": {
+    "message": "알바니아"
+  },
   "syd": {
     "message": "시드니"
   },
@@ -796,6 +826,75 @@
   },
   "dar": {
     "message": "다르에스살람"
+  },
+  "yyc": {
+    "message": "캘거리"
+  },
+  "mkc": {
+    "message": "캔자스시티"
+  },
+  "mci": {
+    "message": "캔자스시티"
+  },
+  "yhz": {
+    "message": "핼리팩스"
+  },
+  "slc": {
+    "message": "솔트레이크시티"
+  },
+  "las": {
+    "message": "라스베이거스"
+  },
+  "skg": {
+    "message": "테살로니키"
+  },
+  "pmo": {
+    "message": "팔레르모"
+  },
+  "mrs": {
+    "message": "마르세유"
+  },
+  "bcn": {
+    "message": "바르셀로나"
+  },
+  "per": {
+    "message": "퍼스"
+  },
+  "maa": {
+    "message": "첸나이"
+  },
+  "han": {
+    "message": "하노이"
+  },
+  "ruh": {
+    "message": "리야드"
+  },
+  "bah": {
+    "message": "마나마"
+  },
+  "sjo": {
+    "message": "산호세"
+  },
+  "gua": {
+    "message": "과테말라시티"
+  },
+  "tgu": {
+    "message": "테구시갈파"
+  },
+  "sal": {
+    "message": "산살바도르"
+  },
+  "cur": {
+    "message": "빌렘스타트"
+  },
+  "evn": {
+    "message": "예레반"
+  },
+  "tia": {
+    "message": "티라나"
+  },
+  "for": {
+    "message": "포르탈레자"
   },
   "loginEnterEmailAndPassword": {
     "message": "이메일과 비밀번호를 입력하세요"

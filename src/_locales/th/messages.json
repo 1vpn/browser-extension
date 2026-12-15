@@ -512,6 +512,36 @@
   "tz": {
     "message": "แทนซาเนีย"
   },
+  "vn": {
+    "message": "เวียดนาม"
+  },
+  "sa": {
+    "message": "ซาอุดีอาระเบีย"
+  },
+  "bh": {
+    "message": "บาห์เรน"
+  },
+  "cr": {
+    "message": "คอสตาริกา"
+  },
+  "gt": {
+    "message": "กัวเตมาลา"
+  },
+  "hn": {
+    "message": "ฮอนดูรัส"
+  },
+  "sv": {
+    "message": "เอลซัลวาดอร์"
+  },
+  "cw": {
+    "message": "คูราเซา"
+  },
+  "am": {
+    "message": "อาร์เมเนีย"
+  },
+  "al": {
+    "message": "แอลเบเนีย"
+  },
   "syd": {
     "message": "ซิดนีย์"
   },
@@ -790,6 +820,75 @@
   },
   "dar": {
     "message": "ดาร์เอสซาลาม"
+  },
+  "yyc": {
+    "message": "แคลกะรี"
+  },
+  "mkc": {
+    "message": "แคนซัสซิตี"
+  },
+  "mci": {
+    "message": "แคนซัสซิตี"
+  },
+  "yhz": {
+    "message": "แฮลิแฟกซ์"
+  },
+  "slc": {
+    "message": "ซอลต์เลกซิตี"
+  },
+  "las": {
+    "message": "ลาสเวกัส"
+  },
+  "skg": {
+    "message": "เทสซาโลนีกี"
+  },
+  "pmo": {
+    "message": "ปาแลร์โม"
+  },
+  "mrs": {
+    "message": "มาร์แซย์"
+  },
+  "bcn": {
+    "message": "บาร์เซโลนา"
+  },
+  "per": {
+    "message": "เพิร์ท"
+  },
+  "maa": {
+    "message": "เจนไน"
+  },
+  "han": {
+    "message": "ฮานอย"
+  },
+  "ruh": {
+    "message": "ริยาด"
+  },
+  "bah": {
+    "message": "มานามา"
+  },
+  "sjo": {
+    "message": "ซานโฮเซ"
+  },
+  "gua": {
+    "message": "กัวเตมาลาซิตี"
+  },
+  "tgu": {
+    "message": "เตกูซิกัลปา"
+  },
+  "sal": {
+    "message": "ซานซัลวาดอร์"
+  },
+  "cur": {
+    "message": "วิลเลมสตัด"
+  },
+  "evn": {
+    "message": "เยเรวาน"
+  },
+  "tia": {
+    "message": "ติรานา"
+  },
+  "for": {
+    "message": "ฟอร์ตาเลซา"
   },
   "loginEnterEmailAndPassword": {
     "message": "กรุณาใส่อีเมลและรหัสผ่าน"
