@@ -893,6 +893,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Jeddah"
+  },
+  "sgn": {
+    "message": "Ho Chi Minh City"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Please enter email and password"
   },

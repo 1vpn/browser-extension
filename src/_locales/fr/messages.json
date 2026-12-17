@@ -899,6 +899,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Djeddah"
+  },
+  "sgn": {
+    "message": "Hô Chi Minh-Ville"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Veuillez entrer votre e-mail et votre mot de passe"
   },

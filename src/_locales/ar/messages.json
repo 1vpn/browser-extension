@@ -896,6 +896,12 @@
   "for": {
     "message": "فورتاليزا"
   },
+  "jed": {
+    "message": "جدة"
+  },
+  "sgn": {
+    "message": "مدينة هو تشي منه"
+  },
   "loginEnterEmailAndPassword": {
     "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"
   },

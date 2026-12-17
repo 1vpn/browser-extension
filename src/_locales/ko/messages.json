@@ -896,6 +896,12 @@
   "for": {
     "message": "포르탈레자"
   },
+  "jed": {
+    "message": "제다"
+  },
+  "sgn": {
+    "message": "호찌민"
+  },
   "loginEnterEmailAndPassword": {
     "message": "이메일과 비밀번호를 입력하세요"
   },

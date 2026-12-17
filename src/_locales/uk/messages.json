@@ -890,6 +890,12 @@
   "for": {
     "message": "Форталеза"
   },
+  "jed": {
+    "message": "Джидда"
+  },
+  "sgn": {
+    "message": "Хошимін"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Введіть адресу електронної пошти та пароль"
   },

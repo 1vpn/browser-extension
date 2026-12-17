@@ -896,6 +896,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Dschidda"
+  },
+  "sgn": {
+    "message": "Ho-Chi-Minh-Stadt"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Bitte E-Mail und Passwort eingeben"
   },

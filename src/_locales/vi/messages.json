@@ -896,6 +896,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Jeddah"
+  },
+  "sgn": {
+    "message": "Thành phố Hồ Chí Minh"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Vui lòng nhập email và mật khẩu"
   },

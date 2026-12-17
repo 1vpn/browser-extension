@@ -890,6 +890,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Gedda"
+  },
+  "sgn": {
+    "message": "Ho Chi Minh"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Inserisci email e password"
   },

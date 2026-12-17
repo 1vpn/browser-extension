@@ -338,4 +338,6 @@ export const localeMessageKeys = [
   'evn',
   'tia',
   'for',
+  'jed',
+  'sgn',
 ]

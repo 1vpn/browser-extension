@@ -896,6 +896,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Jidá"
+  },
+  "sgn": {
+    "message": "Cidade de Ho Chi Minh"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Digite seu e-mail e senha"
   },

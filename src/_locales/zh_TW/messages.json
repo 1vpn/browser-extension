@@ -896,6 +896,12 @@
   "for": {
     "message": "福塔雷薩"
   },
+  "jed": {
+    "message": "吉達"
+  },
+  "sgn": {
+    "message": "胡志明市"
+  },
   "loginEnterEmailAndPassword": {
     "message": "請輸入電子郵件和密碼"
   },

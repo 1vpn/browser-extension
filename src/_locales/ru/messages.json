@@ -896,6 +896,12 @@
   "for": {
     "message": "Форталеза"
   },
+  "jed": {
+    "message": "Джидда"
+  },
+  "sgn": {
+    "message": "Хошимин"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Пожалуйста, введите адрес электронной почты и пароль"
   },

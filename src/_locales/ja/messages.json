@@ -896,6 +896,12 @@
   "for": {
     "message": "フォルタレザ"
   },
+  "jed": {
+    "message": "ジッダ"
+  },
+  "sgn": {
+    "message": "ホーチミン"
+  },
   "loginEnterEmailAndPassword": {
     "message": "メールアドレスとパスワードを入力してください"
   },

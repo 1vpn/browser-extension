@@ -890,6 +890,12 @@
   "for": {
     "message": "فورتالزا"
   },
+  "jed": {
+    "message": "جده"
+  },
+  "sgn": {
+    "message": "هوشی‌مین"
+  },
   "loginEnterEmailAndPassword": {
     "message": "لطفا ایمیل و رمز عبور را وارد کنید"
   },

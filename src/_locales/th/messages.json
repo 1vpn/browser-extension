@@ -890,6 +890,12 @@
   "for": {
     "message": "ฟอร์ตาเลซา"
   },
+  "jed": {
+    "message": "เจดดาห์"
+  },
+  "sgn": {
+    "message": "นครโฮจิมินห์"
+  },
   "loginEnterEmailAndPassword": {
     "message": "กรุณาใส่อีเมลและรหัสผ่าน"
   },

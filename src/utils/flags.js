@@ -193,6 +193,8 @@ const flags = {
   evn: AmFlag,
   tia: AlFlag,
   for: BrFlag,
+  jed: SaFlag,
+  sgn: VnFlag,
 }
 
 export default flags

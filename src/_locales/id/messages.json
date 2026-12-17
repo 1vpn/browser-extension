@@ -896,6 +896,12 @@
   "for": {
     "message": "Fortaleza"
   },
+  "jed": {
+    "message": "Jeddah"
+  },
+  "sgn": {
+    "message": "Kota Ho Chi Minh"
+  },
   "loginEnterEmailAndPassword": {
     "message": "Masukkan email dan kata sandi"
   },
