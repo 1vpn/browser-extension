@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "留下五星好評以解鎖此位置"
   },
-  "reviewModalButton": {
-    "message": "留下評論"
-  },
   "shareModalTitle": {
     "message": "分享 1VPN 以解鎖此位置"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "透過讓其他使用者使用此連結安裝擴充功能來解鎖此位置："
   },
-  "copyLink": {
-    "message": "複製連結"
-  },
-  "linkCopied": {
-    "message": "連結已複製！"
-  },
   "getAndroidApp": {
     "message": "取得安卓應用程式"
-  },
-  "referToUnlock": {
-    "message": "邀請朋友解鎖"
-  },
-  "toUnlockThisLocation": {
-    "message": "若要解鎖此位置 請讓其他使用者透過此連結安裝 1VPN："
   },
   "installAndroidToUnlock": {
     "message": "安裝 Android 應用程式以解鎖"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "取得安卓版 1VPN"
-  },
-  "reviewToUnlock": {
-    "message": "評論即可解鎖"
-  },
-  "leaveReviewToUnlock": {
-    "message": "留下 5 星評論即可解鎖此位置"
   },
   "continueFree": {
     "message": "繼續免費使用"

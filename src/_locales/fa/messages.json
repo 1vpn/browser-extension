@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "برای باز کردن این مکان، یک نظر ۵ ستاره بگذارید"
   },
-  "reviewModalButton": {
-    "message": "نوشتن بازبینی"
-  },
   "shareModalTitle": {
     "message": "برای باز کردن این مکان، 1VPN را به اشتراک بگذارید"
   },
@@ -215,20 +212,8 @@
   "installModalText": {
     "message": "این موقعیت را با درخواست از کاربر دیگری برای نصب افزونه با این لینک باز کنید:"
   },
-  "copyLink": {
-    "message": "کپی لینک"
-  },
-  "linkCopied": {
-    "message": "لینک کپی شد!"
-  },
   "getAndroidApp": {
     "message": "دریافت اپ اندروید"
-  },
-  "referToUnlock": {
-    "message": "دعوت برای باز کردن"
-  },
-  "toUnlockThisLocation": {
-    "message": "برای باز کردن این موقعیت یک کاربر دیگر را دعوت کنید تا 1VPN را از این لینک نصب کند:"
   },
   "installAndroidToUnlock": {
     "message": "نصب اپ اندروید برای باز کردن"
@@ -244,12 +229,6 @@
   },
   "get1VPNForAndroid": {
     "message": "دریافت 1VPN برای اندروید"
-  },
-  "reviewToUnlock": {
-    "message": "نظر برای باز کردن"
-  },
-  "leaveReviewToUnlock": {
-    "message": "برای باز کردن این موقعیت یک نظر ۵ ستاره ثبت کنید"
   },
   "continueFree": {
     "message": "ادامه رایگان"

@@ -12,10 +12,8 @@ const logout = () => {
   const keysToKeep = [
     'messages',
     'installDate',
-    'locationUnlocked',
     'upgradeModalClicked',
     'upgradeOptionPickedAt',
-    'installModalClickedTime',
     'userModalType',
     'activeUrl',
     'spoofGeolocation',

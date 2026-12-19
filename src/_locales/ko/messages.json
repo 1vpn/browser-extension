@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "이 위치를 잠금 해제하려면 별 5개 리뷰를 남겨주세요"
   },
-  "reviewModalButton": {
-    "message": "리뷰 남기기"
-  },
   "shareModalTitle": {
     "message": "이 위치를 잠금 해제하려면 1VPN을 공유하세요"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "다른 사용자가 이 링크로 확장 프로그램을 설치하도록 하여 이 위치를 잠금 해제하세요:"
   },
-  "copyLink": {
-    "message": "링크 복사"
-  },
-  "linkCopied": {
-    "message": "링크 복사됨!"
-  },
   "getAndroidApp": {
     "message": "Android 앱 받기"
-  },
-  "referToUnlock": {
-    "message": "초대해서 잠금 해제"
-  },
-  "toUnlockThisLocation": {
-    "message": "이 위치를 잠금 해제하려면 이 링크로 다른 사용자가 1VPN을 설치하도록 하세요:"
   },
   "installAndroidToUnlock": {
     "message": "Android 앱 설치하여 잠금 해제"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Android용 1VPN 받기"
-  },
-  "reviewToUnlock": {
-    "message": "리뷰로 잠금 해제"
-  },
-  "leaveReviewToUnlock": {
-    "message": "이 위치를 잠금 해제하려면 별 5개 리뷰를 남기세요"
   },
   "continueFree": {
     "message": "무료로 계속"

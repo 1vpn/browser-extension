@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Hinterlasse eine 5-Sterne-Bewertung, um diesen Standort freizuschalten"
   },
-  "reviewModalButton": {
-    "message": "Bewertung hinterlassen"
-  },
   "shareModalTitle": {
     "message": "Teile 1VPN, um diesen Ort freizuschalten"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Schalte diesen Standort frei, indem du einen anderen Nutzer dazu bringst, die Erweiterung über diesen Link zu installieren:"
   },
-  "copyLink": {
-    "message": "Link kopieren"
-  },
-  "linkCopied": {
-    "message": "Link kopiert!"
-  },
   "getAndroidApp": {
     "message": "Android-App erhalten"
-  },
-  "referToUnlock": {
-    "message": "Einladen zum Freischalten"
-  },
-  "toUnlockThisLocation": {
-    "message": "Um diesen Standort freizuschalten bitte einen Nutzer bitten 1VPN über diesen Link zu installieren:"
   },
   "installAndroidToUnlock": {
     "message": "Android-App installieren zum Freischalten"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "1VPN für Android erhalten"
-  },
-  "reviewToUnlock": {
-    "message": "Bewertung zum Freischalten"
-  },
-  "leaveReviewToUnlock": {
-    "message": "5-Sterne-Bewertung hinterlassen um diesen Standort freizuschalten"
   },
   "continueFree": {
     "message": "Kostenlos fortfahren"

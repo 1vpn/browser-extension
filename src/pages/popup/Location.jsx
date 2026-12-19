@@ -3,12 +3,6 @@ import ChevronRight from 'assets/chevronRight.svg'
 import { mirrorInRtl } from 'utils/direction'
 import Check from 'assets/check.svg'
 import Star from 'assets/star.svg'
-import {
-  isFirefox,
-  ONE_HOUR,
-  SEVENTY_TWO_HOURS,
-  TWO_MINUTES,
-} from 'utils/constants'
 
 const Location = ({
   activeUrl,
@@ -21,9 +15,6 @@ const Location = ({
   isPremium,
   location,
   handleLocationToggle,
-  installDate,
-  setIsReviewModalOpen,
-  setIsInstallModalOpen,
   setRatingPromptLocation,
 }) => {
   const handleClick = async () => {
@@ -38,33 +29,6 @@ const Location = ({
       chrome.tabs.create({
         url: `https://${activeUrl}/select_plan`,
       })
-    } else if (location.ratingLocked) {
-      chrome.storage.local.get(
-        ['locationUnlocked', 'installModalClickedTime'],
-        (result) => {
-          if (result.locationUnlocked === true) {
-            handleLocationToggle(location)
-          } else {
-            const now = Date.now()
-            const installModalClickedAt = result.installModalClickedTime || 0
-            if (
-              installModalClickedAt &&
-              now - installModalClickedAt > TWO_MINUTES
-            ) {
-              handleLocationToggle(location)
-              return
-            }
-            const installTime = installDate
-              ? new Date(installDate).getTime()
-              : 0
-            if (installDate && now - installTime > ONE_HOUR) {
-              setIsReviewModalOpen(true)
-              return
-            }
-            setIsInstallModalOpen(true)
-          }
-        }
-      )
     } else if (location.ratingPrompt) {
       chrome.storage.local.get(['rated', 'ratingPromptShown'], (result) => {
         if (result.rated || result.ratingPromptShown) {

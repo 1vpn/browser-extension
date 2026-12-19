@@ -116,9 +116,6 @@
   "reviewModalTitle": {
     "message": "ဤတည်နေရာကို ဖွင့်ရန် ၅ ကြယ် သုံးသပ်ချက် ပေးပါ"
   },
-  "reviewModalButton": {
-    "message": "သုံးသပ်ချက် ပေးရန်"
-  },
   "shareModalTitle": {
     "message": "ဤတည်နေရာကို ဖွင့်ရန် 1VPN ကို မျှဝေပါ"
   },
@@ -224,20 +221,8 @@
   "installModalText": {
     "message": "ဤတည်နေရာကို ဖွင့်ရန် အခြားအသုံးပြုသူတစ်ဦးကို ဤလင့်ခ်ဖြင့် Extension ထည့်သွင်းစေပါ:"
   },
-  "copyLink": {
-    "message": "လင့်ခ် ကူးယူရန်"
-  },
-  "linkCopied": {
-    "message": "လင့်ခ် ကူးယူပြီးပါပြီ!"
-  },
   "getAndroidApp": {
     "message": "Android အက်ပ် ရယူရန်"
-  },
-  "referToUnlock": {
-    "message": "မျှဝေ၍ ဖွင့်ရန်"
-  },
-  "toUnlockThisLocation": {
-    "message": "ဤတည်နေရာကို ဖွင့်ရန် အခြားအသုံးပြုသူတစ်ဦးကို ဤလင့်ခ်ဖြင့် 1VPN ထည့်သွင်းစေပါ:"
   },
   "installAndroidToUnlock": {
     "message": "ဖွင့်ရန် Android အက်ပ် ထည့်သွင်းပါ"
@@ -253,12 +238,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Android အတွက် 1VPN ရယူရန်"
-  },
-  "reviewToUnlock": {
-    "message": "သုံးသပ်ချက်ပေး၍ ဖွင့်ရန်"
-  },
-  "leaveReviewToUnlock": {
-    "message": "ဤတည်နေရာကို ဖွင့်ရန် ၅ ကြယ် သုံးသပ်ချက် ပေးပါ"
   },
   "continueFree": {
     "message": "အခမဲ့ ဆက်သုံးရန်"

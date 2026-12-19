@@ -4,9 +4,7 @@ import { PageContext } from 'context/PageContext'
 import flags from 'utils/flags'
 import PageHeader from './PageHeader'
 import Location from './Location'
-import ReviewModal from './ReviewModal'
 import RatingModal from './RatingModal'
-import InstallModal from './InstallModal'
 import Arrow from 'assets/arrow.svg'
 
 const LocationsPage = ({
@@ -14,13 +12,10 @@ const LocationsPage = ({
   locations,
   currentCityCode,
   handleLocationToggle,
-  installDate,
   messages,
   isPremium,
 }) => {
   const { goBackPage } = useContext(PageContext)
-  const [isInstallModalOpen, setIsInstallModalOpen] = useState(false)
-  const [isReviewModalOpen, setIsReviewModalOpen] = useState(false)
   const [ratingPromptLocation, setRatingPromptLocation] = useState(null)
 
   const sortedLocations = Object.values(locations).sort((a, b) => {
@@ -40,17 +35,6 @@ const LocationsPage = ({
         left={<Text sx={{ fontSize: '20px' }}>{messages.locations}</Text>}
         rightIcon={Arrow}
         onRightClick={goBackPage}
-      />
-      <InstallModal
-        activeUrl={activeUrl}
-        messages={messages}
-        isOpen={isInstallModalOpen}
-        onClose={() => setIsInstallModalOpen(false)}
-      />
-      <ReviewModal
-        messages={messages}
-        isOpen={isReviewModalOpen}
-        onClose={() => setIsReviewModalOpen(false)}
       />
       <RatingModal
         messages={messages}
@@ -83,10 +67,7 @@ const LocationsPage = ({
                 checked={currentCityCode === location.cityCode}
                 location={location}
                 handleLocationToggle={handleLocationToggle}
-                installDate={installDate}
-                setIsReviewModalOpen={setIsReviewModalOpen}
                 setRatingPromptLocation={setRatingPromptLocation}
-                setIsInstallModalOpen={setIsInstallModalOpen}
                 icon={flags[location.cityCode]}
                 isPremium={location.isPremium}
                 key={location.cityCode}

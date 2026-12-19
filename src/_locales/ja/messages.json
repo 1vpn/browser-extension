@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "この場所をアンロックするには5つ星レビューを残してください"
   },
-  "reviewModalButton": {
-    "message": "レビューを残す"
-  },
   "shareModalTitle": {
     "message": "この場所を解除するには1VPNを共有してください"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "別のユーザーにこのリンクを使って拡張機能をインストールしてもらうことで、この場所をアンロックできます:"
   },
-  "copyLink": {
-    "message": "リンクをコピー"
-  },
-  "linkCopied": {
-    "message": "リンクをコピーしました！"
-  },
   "getAndroidApp": {
     "message": "Androidアプリを入手"
-  },
-  "referToUnlock": {
-    "message": "招待して解除"
-  },
-  "toUnlockThisLocation": {
-    "message": "このロケーションを解除するにはこのリンクから他のユーザーに1VPNをインストールしてもらってください:"
   },
   "installAndroidToUnlock": {
     "message": "Androidアプリをインストールしてアンロック"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Android版1VPNを入手"
-  },
-  "reviewToUnlock": {
-    "message": "レビューで解除"
-  },
-  "leaveReviewToUnlock": {
-    "message": "星5のレビューを残してこのロケーションを解除してください"
   },
   "continueFree": {
     "message": "無料のまま続行"

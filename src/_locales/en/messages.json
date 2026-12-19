@@ -116,9 +116,6 @@
   "reviewModalTitle": {
     "message": "Leave 5-Star Review To Unlock This Location"
   },
-  "reviewModalButton": {
-    "message": "Leave Review"
-  },
   "shareModalTitle": {
     "message": "Share 1VPN to Unlock This Location"
   },
@@ -224,20 +221,8 @@
   "installModalText": {
     "message": "Unlock this location by getting another user to install the extension using this link:"
   },
-  "copyLink": {
-    "message": "Copy Link"
-  },
-  "linkCopied": {
-    "message": "Link Copied!"
-  },
   "getAndroidApp": {
     "message": "Get Android App"
-  },
-  "referToUnlock": {
-    "message": "Refer To Unlock"
-  },
-  "toUnlockThisLocation": {
-    "message": "To unlock this location, get another user to install 1VPN using this link:"
   },
   "installAndroidToUnlock": {
     "message": "Install Android App to Unlock"
@@ -253,12 +238,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Get 1VPN for Android"
-  },
-  "reviewToUnlock": {
-    "message": "Review To Unlock"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Leave a 5-star review to unlock this location"
   },
   "continueFree": {
     "message": "Continue Free"

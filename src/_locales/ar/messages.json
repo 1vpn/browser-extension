@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "اترك مراجعة من 5 نجوم لفتح هذا الموقع"
   },
-  "reviewModalButton": {
-    "message": "اترك مراجعة"
-  },
   "shareModalTitle": {
     "message": "شارك 1VPN لفتح هذا الموقع"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "افتح هذا الموقع من خلال جعل مستخدم آخر يثبت الامتداد باستخدام هذا الرابط:"
   },
-  "copyLink": {
-    "message": "نسخ الرابط"
-  },
-  "linkCopied": {
-    "message": "تم نسخ الرابط!"
-  },
   "getAndroidApp": {
     "message": "احصل على تطبيق أندرويد"
-  },
-  "referToUnlock": {
-    "message": "ادعُ للفتح"
-  },
-  "toUnlockThisLocation": {
-    "message": "لفتح هذا الموقع اطلب من مستخدم آخر تثبيت 1VPN عبر هذا الرابط:"
   },
   "installAndroidToUnlock": {
     "message": "ثبّت تطبيق أندرويد للفتح"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "احصل على 1VPN لأندرويد"
-  },
-  "reviewToUnlock": {
-    "message": "تقييم للفتح"
-  },
-  "leaveReviewToUnlock": {
-    "message": "اترك تقييم 5 نجوم لفتح هذا الموقع"
   },
   "continueFree": {
     "message": "استمر مجانًا"

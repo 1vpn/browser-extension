@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Залиште 5-зірковий відгук, щоб розблокувати це місце"
   },
-  "reviewModalButton": {
-    "message": "Залишити відгук"
-  },
   "shareModalTitle": {
     "message": "Поділіться 1VPN, щоб розблокувати це місце"
   },
@@ -215,20 +212,8 @@
   "installModalText": {
     "message": "Розблокуйте цю локацію, попросивши іншого користувача встановити розширення за цим посиланням:"
   },
-  "copyLink": {
-    "message": "Копіювати посилання"
-  },
-  "linkCopied": {
-    "message": "Посилання скопійовано!"
-  },
   "getAndroidApp": {
     "message": "Для Android"
-  },
-  "referToUnlock": {
-    "message": "Запросити щоб розблокувати"
-  },
-  "toUnlockThisLocation": {
-    "message": "Щоб розблокувати цю локацію попросіть іншого користувача встановити 1VPN за цим посиланням:"
   },
   "installAndroidToUnlock": {
     "message": "Встановіть додаток Android для розблокування"
@@ -244,12 +229,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Отримати 1VPN для Android"
-  },
-  "reviewToUnlock": {
-    "message": "Відгук для розблокування"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Залиште оцінку 5 зірок щоб розблокувати цю локацію"
   },
   "continueFree": {
     "message": "Продовжити безкоштовно"

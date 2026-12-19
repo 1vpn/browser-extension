@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Оставьте 5-звёздочный отзыв, чтобы разблокировать это местоположение"
   },
-  "reviewModalButton": {
-    "message": "Оставить отзыв"
-  },
   "shareModalTitle": {
     "message": "Поделитесь 1VPN, чтобы разблокировать это местоположение"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Разблокируйте это местоположение, попросив другого пользователя установить расширение по этой ссылке:"
   },
-  "copyLink": {
-    "message": "Скопировать ссылку"
-  },
-  "linkCopied": {
-    "message": "Ссылка скопирована!"
-  },
   "getAndroidApp": {
     "message": "Android приложение"
-  },
-  "referToUnlock": {
-    "message": "Пригласите чтобы разблокировать"
-  },
-  "toUnlockThisLocation": {
-    "message": "Чтобы разблокировать этот регион, пригласите пользователя установить 1VPN по этой ссылке:"
   },
   "installAndroidToUnlock": {
     "message": "Установите приложение Android для разблокировки"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Скачать 1VPN для Android"
-  },
-  "reviewToUnlock": {
-    "message": "Отзыв для разблокировки"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Оставьте 5 звезд чтобы разблокировать этот регион"
   },
   "continueFree": {
     "message": "Продолжить бесплатно"

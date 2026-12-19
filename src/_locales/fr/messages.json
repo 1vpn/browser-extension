@@ -116,9 +116,6 @@
   "reviewModalTitle": {
     "message": "Laisser un avis 5 étoiles pour débloquer cet emplacement"
   },
-  "reviewModalButton": {
-    "message": "Laisser un avis"
-  },
   "shareModalTitle": {
     "message": "Partager 1VPN pour débloquer cet emplacement"
   },
@@ -224,20 +221,8 @@
   "installModalText": {
     "message": "Débloquez cet emplacement en faisant installer l'extension par un autre utilisateur via ce lien :"
   },
-  "copyLink": {
-    "message": "Copier le lien"
-  },
-  "linkCopied": {
-    "message": "Lien copié !"
-  },
   "getAndroidApp": {
     "message": "Obtenir l'application Android"
-  },
-  "referToUnlock": {
-    "message": "Parrainer pour débloquer"
-  },
-  "toUnlockThisLocation": {
-    "message": "Pour débloquer cet emplacement, faites installer 1VPN à un autre utilisateur via ce lien :"
   },
   "installAndroidToUnlock": {
     "message": "Installez l'app Android pour débloquer"
@@ -253,12 +238,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Obtenir 1VPN pour Android"
-  },
-  "reviewToUnlock": {
-    "message": "Avis pour débloquer"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Laissez un avis 5 étoiles pour débloquer cet emplacement"
   },
   "continueFree": {
     "message": "Continuer gratuitement"

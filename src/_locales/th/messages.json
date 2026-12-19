@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "กรุณาให้รีวิว 5 ดาวเพื่อปลดล็อกตำแหน่งนี้"
   },
-  "reviewModalButton": {
-    "message": "เขียนรีวิว"
-  },
   "shareModalTitle": {
     "message": "แชร์ 1VPN เพื่อปลดล็อกตำแหน่งนี้"
   },
@@ -215,20 +212,8 @@
   "installModalText": {
     "message": "ปลดล็อกตำแหน่งนี้โดยให้ผู้ใช้อีกคนติดตั้งส่วนขยายผ่านลิงก์นี้:"
   },
-  "copyLink": {
-    "message": "คัดลอกลิงก์"
-  },
-  "linkCopied": {
-    "message": "คัดลอกลิงก์แล้ว!"
-  },
   "getAndroidApp": {
     "message": "รับแอป Android"
-  },
-  "referToUnlock": {
-    "message": "ชวนเพื่อนเพื่อปลดล็อก"
-  },
-  "toUnlockThisLocation": {
-    "message": "หากต้องการปลดล็อกตำแหน่งนี้ ให้ให้ผู้ใช้อีกคนติดตั้ง 1VPN ผ่านลิงก์นี้:"
   },
   "installAndroidToUnlock": {
     "message": "ติดตั้งแอป Android เพื่อปลดล็อก"
@@ -244,12 +229,6 @@
   },
   "get1VPNForAndroid": {
     "message": "รับ 1VPN สำหรับ Android"
-  },
-  "reviewToUnlock": {
-    "message": "ให้รีวิวเพื่อปลดล็อก"
-  },
-  "leaveReviewToUnlock": {
-    "message": "ให้รีวิว 5 ดาวเพื่อปลดล็อกตำแหน่งนี้"
   },
   "continueFree": {
     "message": "ใช้แบบฟรีต่อไป"

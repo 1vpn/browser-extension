@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Tinggalkan ulasan 5 bintang untuk membuka lokasi ini"
   },
-  "reviewModalButton": {
-    "message": "Tinggalkan Ulasan"
-  },
   "shareModalTitle": {
     "message": "Bagikan 1VPN untuk Membuka Lokasi Ini"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Buka lokasi ini dengan meminta pengguna lain memasang ekstensi menggunakan tautan ini:"
   },
-  "copyLink": {
-    "message": "Salin Tautan"
-  },
-  "linkCopied": {
-    "message": "Tautan Disalin!"
-  },
   "getAndroidApp": {
     "message": "Dapatkan Aplikasi Android"
-  },
-  "referToUnlock": {
-    "message": "Ajak untuk membuka"
-  },
-  "toUnlockThisLocation": {
-    "message": "Untuk membuka lokasi ini ajak pengguna lain memasang 1VPN melalui tautan ini:"
   },
   "installAndroidToUnlock": {
     "message": "Instal Aplikasi Android untuk Membuka"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Dapatkan 1VPN untuk Android"
-  },
-  "reviewToUnlock": {
-    "message": "Ulasan untuk membuka"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Tinggalkan ulasan 5 bintang untuk membuka lokasi ini"
   },
   "continueFree": {
     "message": "Lanjutkan gratis"

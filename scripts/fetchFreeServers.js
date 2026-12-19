@@ -18,8 +18,7 @@ function fetchFreeServers() {
   })
 }
 
-// Every browser shows the rating prompt for Singapore; the refer/review
-// "to unlock" flow (ratingLocked) is no longer used on Edge or Firefox.
+// Every browser shows the rating prompt for Singapore.
 const FREE_LOCATIONS_OVERRIDES = { sgp: { ratingPrompt: true } }
 
 async function updateFreeLocations() {

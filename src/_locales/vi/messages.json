@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Để lại đánh giá 5 sao để mở khóa vị trí này"
   },
-  "reviewModalButton": {
-    "message": "Để lại đánh giá"
-  },
   "shareModalTitle": {
     "message": "Chia sẻ 1VPN để mở khóa vị trí này"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Mở khóa vị trí này bằng cách nhờ người dùng khác cài tiện ích bằng liên kết này:"
   },
-  "copyLink": {
-    "message": "Sao chép liên kết"
-  },
-  "linkCopied": {
-    "message": "Đã sao chép liên kết!"
-  },
   "getAndroidApp": {
     "message": "Tải ứng dụng Android"
-  },
-  "referToUnlock": {
-    "message": "Giới thiệu để mở khóa"
-  },
-  "toUnlockThisLocation": {
-    "message": "Để mở khóa vị trí này hãy nhờ người dùng khác cài đặt 1VPN bằng liên kết này:"
   },
   "installAndroidToUnlock": {
     "message": "Cài đặt ứng dụng Android để mở khóa"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Tải 1VPN cho Android"
-  },
-  "reviewToUnlock": {
-    "message": "Đánh giá để mở khóa"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Để lại đánh giá 5 sao để mở khóa vị trí này"
   },
   "continueFree": {
     "message": "Tiếp tục miễn phí"

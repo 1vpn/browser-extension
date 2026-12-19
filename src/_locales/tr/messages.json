@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Bu konumun kilidini açmak için 5 yıldızlı yorum bırakın"
   },
-  "reviewModalButton": {
-    "message": "İnceleme bırak"
-  },
   "shareModalTitle": {
     "message": "Bu konumun kilidini açmak için 1VPN’i paylaşın"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Bu konumu açmak için başka bir kullanıcıdan bu bağlantıyla uzantıyı yüklemesini isteyin:"
   },
-  "copyLink": {
-    "message": "Bağlantıyı kopyala"
-  },
-  "linkCopied": {
-    "message": "Bağlantı kopyalandı!"
-  },
   "getAndroidApp": {
     "message": "Android uygulamasını indir"
-  },
-  "referToUnlock": {
-    "message": "Davet ederek aç"
-  },
-  "toUnlockThisLocation": {
-    "message": "Bu konumu açmak için başka bir kullanıcıdan bu linkle 1VPN yüklemesini isteyin:"
   },
   "installAndroidToUnlock": {
     "message": "Android uygulamasını yükleyerek açın"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Android için 1VPN al"
-  },
-  "reviewToUnlock": {
-    "message": "Yorum yaparak aç"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Bu konumu açmak için 5 yıldızlı yorum bırakın"
   },
   "continueFree": {
     "message": "Ücretsiz devam et"

@@ -86,7 +86,6 @@ const Popup = () => {
             locations={isPremium ? locations : freeLocations}
             currentCityCode={currentCityCode}
             handleLocationToggle={handleLocationToggle}
-            installDate={installDate}
             messages={messages}
             isPremium={isPremium}
           />

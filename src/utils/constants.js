@@ -19,7 +19,6 @@ export const freeCredentials = {
 export const ONE_HOUR = 60 * 60 * 1000
 export const TWELVE_HOURS = 12 * 60 * 60 * 1000
 export const TWENTY_FOUR_HOURS = 24 * 60 * 60 * 1000
-export const TWO_MINUTES = 2 * 60 * 1000
 export const freeMonthlyPrice = '$0.00'
 export const premiumMonthlyPrice = '$1.99'
 
@@ -82,7 +81,6 @@ export const localeMessageKeys = [
   'disableWebRtcSubTitle',
   'locations',
   'reviewModalTitle',
-  'reviewModalButton',
   'shareModalTitle',
   'shareText',
   'x',
@@ -114,18 +112,12 @@ export const localeMessageKeys = [
   'upgradeModalText',
   'claimOffer',
   'installModalText',
-  'copyLink',
-  'linkCopied',
   'getAndroidApp',
-  'referToUnlock',
-  'toUnlockThisLocation',
   'installAndroidToUnlock',
   'upgradeToPremium',
   'moreLocationsAndFasterSpeeds',
   'tryAndroidApp',
   'get1VPNForAndroid',
-  'reviewToUnlock',
-  'leaveReviewToUnlock',
   'continueFree',
   'getPremium',
   'moreServerLocations',

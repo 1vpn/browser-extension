@@ -113,9 +113,6 @@
   "reviewModalTitle": {
     "message": "Deixe uma avaliação de 5 estrelas para desbloquear este local"
   },
-  "reviewModalButton": {
-    "message": "Deixar avaliação"
-  },
   "shareModalTitle": {
     "message": "Compartilhe o 1VPN para desbloquear esta localização"
   },
@@ -221,20 +218,8 @@
   "installModalText": {
     "message": "Desbloqueie esta localização pedindo a outro utilizador para instalar a extensão através deste link:"
   },
-  "copyLink": {
-    "message": "Copiar ligação"
-  },
-  "linkCopied": {
-    "message": "Ligação copiada!"
-  },
   "getAndroidApp": {
     "message": "Obter app para Android"
-  },
-  "referToUnlock": {
-    "message": "Convidar para desbloquear"
-  },
-  "toUnlockThisLocation": {
-    "message": "Para desbloquear esta localização peça a outro utilizador para instalar o 1VPN usando esta ligação:"
   },
   "installAndroidToUnlock": {
     "message": "Instale a aplicação Android para desbloquear"
@@ -250,12 +235,6 @@
   },
   "get1VPNForAndroid": {
     "message": "Obter 1VPN para Android"
-  },
-  "reviewToUnlock": {
-    "message": "Avaliar para desbloquear"
-  },
-  "leaveReviewToUnlock": {
-    "message": "Deixe uma avaliação de 5 estrelas para desbloquear esta localização"
   },
   "continueFree": {
     "message": "Continuar grátis"
