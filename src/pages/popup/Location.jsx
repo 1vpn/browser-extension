@@ -1,8 +1,6 @@
 import { Flex, Box } from 'theme-ui'
-import ChevronRight from 'assets/chevronRight.svg'
-import { mirrorInRtl } from 'utils/direction'
 import Check from 'assets/check.svg'
-import Star from 'assets/star.svg'
+import Lock from 'assets/lock.svg'
 
 const Location = ({
   activeUrl,
@@ -51,16 +49,15 @@ const Location = ({
         justifyContent: 'space-between',
         alignItems: 'center',
         cursor: 'pointer',
-        p: '16px 22px',
-        gap: '48px',
-        borderBottom: '1px solid',
-        borderColor: 'borderGrey',
+        p: '16px 20px',
+        gap: '18px',
+        border: '1px solid',
+        borderColor: checked ? 'blue' : 'borderGrey',
+        borderRadius: '8px',
+        bg: checked ? 'selectedBlue' : 'white',
         transition: 'all 0.2s ease-in-out',
         ':hover': {
-          bg: 'borderGrey50',
-        },
-        ':last-child': {
-          borderBottom: 'none',
+          bg: checked ? 'selectedBlue' : 'borderGrey50',
         },
       }}
     >
@@ -69,14 +66,15 @@ const Location = ({
           alignItems: 'center',
           gap: '18px',
           flex: 1,
+          minWidth: 0,
         }}
       >
         {icon && (
           <Box
             as={icon}
             sx={{
-              height: '30px',
-              width: '30px',
+              height: '32px',
+              width: '32px',
               borderRadius: '6px',
               backgroundColor: 'toggleGrey',
               flexShrink: 0,
@@ -87,9 +85,12 @@ const Location = ({
           title={title}
           sx={{
             flex: 1,
+            minWidth: 0,
           }}
         >
-          <Box sx={{ fontSize: '14px' }}>{title}</Box>
+          <Box sx={{ fontSize: '14px', color: isPremium ? 'grey' : 'black' }}>
+            {title}
+          </Box>
           <Box
             sx={{
               fontSize: '13px',
@@ -107,30 +108,21 @@ const Location = ({
           sx={{
             height: '24px',
             width: '24px',
-            color: 'green',
+            color: 'blue',
+            flexShrink: 0,
           }}
         />
       ) : isPremium ? (
         <Box
-          as={Star}
-          sx={{
-            height: '20px',
-            width: '20px',
-            color: 'yellow',
-            fill: 'yellow',
-          }}
-        />
-      ) : (
-        <Box
-          as={ChevronRight}
+          as={Lock}
           sx={{
             height: '24px',
             width: '24px',
             color: 'grey',
-            ...mirrorInRtl,
+            flexShrink: 0,
           }}
         />
-      )}
+      ) : null}
     </Flex>
   )
 }

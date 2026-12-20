@@ -1,4 +1,4 @@
-import { useState, useContext } from 'react'
+import { Fragment, useState, useContext } from 'react'
 import { Flex, Text } from 'theme-ui'
 import { PageContext } from 'context/PageContext'
 import flags from 'utils/flags'
@@ -56,22 +56,39 @@ const LocationsPage = ({
           // p: isFirefox ? '0 24px 24px 0' : '0 18px 24px 0',
         }}
       >
-        <Flex sx={{ flexDirection: 'column' }}>
-          {sortedLocations.map((location) => {
+        <Flex sx={{ flexDirection: 'column', gap: '12px', p: '16px 22px' }}>
+          {sortedLocations.map((location, index) => {
+            const previous = sortedLocations[index - 1]
+            const startsSection =
+              !isPremium &&
+              (index === 0 || !!previous.isPremium !== !!location.isPremium)
             return (
-              <Location
-                activeUrl={activeUrl}
-                title={messages[location.cityCode]}
-                subTitle={messages[location.countryCode]}
-                id={location.cityCode}
-                checked={currentCityCode === location.cityCode}
-                location={location}
-                handleLocationToggle={handleLocationToggle}
-                setRatingPromptLocation={setRatingPromptLocation}
-                icon={flags[location.cityCode]}
-                isPremium={location.isPremium}
-                key={location.cityCode}
-              />
+              <Fragment key={location.cityCode}>
+                {startsSection && (
+                  <Text
+                    sx={{
+                      mt: index === 0 ? 0 : '10px',
+                      mb: '2px',
+                      fontSize: '14px',
+                      color: 'grey',
+                    }}
+                  >
+                    {location.isPremium ? messages.upgrade : messages.free}
+                  </Text>
+                )}
+                <Location
+                  activeUrl={activeUrl}
+                  title={messages[location.cityCode]}
+                  subTitle={messages[location.countryCode]}
+                  id={location.cityCode}
+                  checked={currentCityCode === location.cityCode}
+                  location={location}
+                  handleLocationToggle={handleLocationToggle}
+                  setRatingPromptLocation={setRatingPromptLocation}
+                  icon={flags[location.cityCode]}
+                  isPremium={location.isPremium}
+                />
+              </Fragment>
             )
           })}
         </Flex>

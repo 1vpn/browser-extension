@@ -16,6 +16,7 @@ export const theme = {
     black: '#000',
     blue: '#106CD5',
     blue10: 'rgba(16, 108, 213, 0.1)',
+    selectedBlue: '#eef5ff',
     blue30: 'rgba(16, 108, 213, 0.3)',
     blue70: 'rgba(16, 108, 213, 0.7)',
     darkBlue: '#035ABE',
