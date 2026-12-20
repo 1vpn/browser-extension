@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "使用高级版解锁全部功能"
   },
+  "automatic": {
+    "message": "自动"
+  },
+  "fastestAvailable": {
+    "message": "最快的可用服务器"
+  },
   "enjoyingQuestion": {
     "message": "您喜欢 1VPN 吗？"
   },

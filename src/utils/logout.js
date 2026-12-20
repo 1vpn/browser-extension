@@ -18,6 +18,7 @@ const logout = () => {
     'activeUrl',
     'spoofGeolocation',
     'disableWebRtc',
+    'automaticLocation',
     'rated',
     'ratingPromptShown',
     'shownBlockedServersWarningModal',

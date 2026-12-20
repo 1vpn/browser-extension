@@ -128,6 +128,8 @@ export const localeMessageKeys = [
   'creditCard',
   'cryptocurrency',
   'choosePlan',
+  'automatic',
+  'fastestAvailable',
   'enjoyingQuestion',
   'ratingYes',
   'ratingNo',

@@ -902,6 +902,12 @@
   "loginNetworkError": {
     "message": "Şəbəkə xətası"
   },
+  "automatic": {
+    "message": "Avtomatik"
+  },
+  "fastestAvailable": {
+    "message": "Ən sürətli əlçatan server"
+  },
   "enjoyingQuestion": {
     "message": "1VPN xoşunuza gəlir?"
   },

@@ -902,6 +902,12 @@
   "loginNetworkError": {
     "message": "ကွန်ရက် အမှား"
   },
+  "automatic": {
+    "message": "အလိုအလျောက်"
+  },
+  "fastestAvailable": {
+    "message": "ရနိုင်သမျှထဲမှ အမြန်ဆုံး"
+  },
   "enjoyingQuestion": {
     "message": "1VPN ကို နှစ်သက်ပါသလား။"
   },

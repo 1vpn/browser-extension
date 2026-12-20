@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "プレミアムですべての機能を解除"
   },
+  "automatic": {
+    "message": "自動"
+  },
+  "fastestAvailable": {
+    "message": "利用可能な最速のサーバー"
+  },
   "enjoyingQuestion": {
     "message": "1VPN を気に入っていただけていますか？"
   },

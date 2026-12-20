@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Buka semua fitur dengan Premium"
   },
+  "automatic": {
+    "message": "Otomatis"
+  },
+  "fastestAvailable": {
+    "message": "Tercepat yang tersedia"
+  },
   "enjoyingQuestion": {
     "message": "Apakah Anda menikmati 1VPN?"
   },

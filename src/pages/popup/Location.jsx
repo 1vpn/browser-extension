@@ -10,6 +10,8 @@ const Location = ({
   checked,
   link,
   icon,
+  leading,
+  onSelect,
   isPremium,
   location,
   handleLocationToggle,
@@ -18,6 +20,11 @@ const Location = ({
   const handleClick = async () => {
     if (link) {
       window.open(link, '_blank')
+      return
+    }
+
+    if (onSelect) {
+      onSelect()
       return
     }
 
@@ -69,6 +76,7 @@ const Location = ({
           minWidth: 0,
         }}
       >
+        {leading}
         {icon && (
           <Box
             as={icon}

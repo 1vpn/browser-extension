@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "프리미엄으로 모든 기능 잠금 해제"
   },
+  "automatic": {
+    "message": "자동"
+  },
+  "fastestAvailable": {
+    "message": "사용 가능한 가장 빠른 서버"
+  },
   "enjoyingQuestion": {
     "message": "1VPN이 마음에 드시나요?"
   },

@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Alle Funktionen mit Premium freischalten"
   },
+  "automatic": {
+    "message": "Automatisch"
+  },
+  "fastestAvailable": {
+    "message": "Schnellster verfügbarer Server"
+  },
   "enjoyingQuestion": {
     "message": "Gefällt Ihnen 1VPN?"
   },

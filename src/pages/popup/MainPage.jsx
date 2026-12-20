@@ -12,12 +12,14 @@ import PageHeader from './PageHeader'
 import RatingModal from './RatingModal'
 import BlockedServersWarningModal from './BlockedServersWarningModal'
 import ProxyConflictModal from './ProxyConflictModal'
+import AutomaticIcon from './AutomaticIcon'
 
 const MainPage = ({
   activeUrl,
   isPremium,
   isConnected,
   currentCityCode,
+  automaticLocation,
   locations,
   handleConnectionToggle,
   messages,
@@ -27,6 +29,9 @@ const MainPage = ({
   installDate,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
+  const currentLocation = currentCityCode && locations[currentCityCode]
+  // Automatic names the location it picked only while connected.
+  const showAutomatic = automaticLocation && !(isConnected && currentLocation)
   const [isRatingModalOpen, setIsRatingModalOpen] = useState(false)
 
   useEffect(() => {
@@ -177,17 +182,21 @@ const MainPage = ({
             },
           }}
         >
-          {currentCityCode && locations[currentCityCode] && (
+          {(showAutomatic || currentLocation) && (
             <>
-              <Box
-                as={flags[currentCityCode]}
-                sx={{
-                  height: '30px',
-                  width: '30px',
-                  borderRadius: '6px',
-                  backgroundColor: 'toggleGrey',
-                }}
-              />
+              {showAutomatic ? (
+                <AutomaticIcon size="30px" />
+              ) : (
+                <Box
+                  as={flags[currentCityCode]}
+                  sx={{
+                    height: '30px',
+                    width: '30px',
+                    borderRadius: '6px',
+                    backgroundColor: 'toggleGrey',
+                  }}
+                />
+              )}
               <Flex
                 sx={{
                   flexDirection: 'column',
@@ -197,10 +206,16 @@ const MainPage = ({
                 }}
               >
                 <Text sx={{ fontSize: '14px', fontWeight: 400 }}>
-                  {messages[locations[currentCityCode].cityCode]}
+                  {showAutomatic
+                    ? messages.automatic
+                    : automaticLocation
+                    ? `${messages.automatic} · ${messages[currentLocation.cityCode]}`
+                    : messages[currentLocation.cityCode]}
                 </Text>
                 <Text sx={{ fontSize: '13px', color: 'grey', fontWeight: 300 }}>
-                  {messages[locations[currentCityCode].countryCode]}
+                  {showAutomatic
+                    ? messages.fastestAvailable
+                    : messages[currentLocation.countryCode]}
                 </Text>
               </Flex>
             </>

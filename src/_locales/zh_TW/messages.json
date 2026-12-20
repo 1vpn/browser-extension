@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "使用進階版解鎖全部功能"
   },
+  "automatic": {
+    "message": "自動"
+  },
+  "fastestAvailable": {
+    "message": "最快的可用伺服器"
+  },
   "enjoyingQuestion": {
     "message": "您喜歡 1VPN 嗎？"
   },

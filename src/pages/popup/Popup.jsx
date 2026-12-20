@@ -28,6 +28,10 @@ const Popup = () => {
     'currentLocation',
     ''
   )
+  const [automaticLocation, setAutomaticLocation] = useChromeStorage(
+    'automaticLocation',
+    false
+  )
   const [spoofGeolocation, setSpoofGeolocation] = useChromeStorage(
     'spoofGeolocation',
     false
@@ -69,8 +73,15 @@ const Popup = () => {
 
   const handleLocationToggle = (location) => {
     setCurrentPage('main')
+    setAutomaticLocation(false)
     setCurrentCityCode(location.cityCode)
     connect()
+  }
+
+  const handleAutomaticToggle = () => {
+    setCurrentPage('main')
+    setAutomaticLocation(true)
+    connect({ repick: true })
   }
 
   const renderCurrentPage = () => {
@@ -85,7 +96,9 @@ const Popup = () => {
             activeUrl={activeUrl}
             locations={isPremium ? locations : freeLocations}
             currentCityCode={currentCityCode}
+            automaticLocation={automaticLocation}
             handleLocationToggle={handleLocationToggle}
+            handleAutomaticToggle={handleAutomaticToggle}
             messages={messages}
             isPremium={isPremium}
           />
@@ -117,6 +130,7 @@ const Popup = () => {
             isPremium={isPremium}
             isConnected={isConnected}
             currentCityCode={currentCityCode}
+            automaticLocation={automaticLocation}
             locations={isPremium ? locations : freeLocations}
             handleConnectionToggle={handleConnectionToggle}
             installDate={installDate}

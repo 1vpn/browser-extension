@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Tüm özellikleri Premium ile aç"
   },
+  "automatic": {
+    "message": "Otomatik"
+  },
+  "fastestAvailable": {
+    "message": "Kullanılabilir en hızlı sunucu"
+  },
   "enjoyingQuestion": {
     "message": "1VPN'i beğeniyor musunuz?"
   },

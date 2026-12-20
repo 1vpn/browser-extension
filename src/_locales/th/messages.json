@@ -275,6 +275,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "ปลดล็อกทุกฟีเจอร์ด้วยพรีเมียม"
   },
+  "automatic": {
+    "message": "อัตโนมัติ"
+  },
+  "fastestAvailable": {
+    "message": "เร็วที่สุดที่พร้อมใช้งาน"
+  },
   "enjoyingQuestion": {
     "message": "คุณชอบ 1VPN ไหม"
   },

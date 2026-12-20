@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "افتح جميع الميزات مع بريميوم"
   },
+  "automatic": {
+    "message": "تلقائي"
+  },
+  "fastestAvailable": {
+    "message": "أسرع خادم متاح"
+  },
   "enjoyingQuestion": {
     "message": "هل تستمتع باستخدام 1VPN؟"
   },

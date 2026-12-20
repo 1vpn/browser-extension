@@ -31,7 +31,10 @@ chrome.runtime.onInstalled.addListener((details) => {
   setBadge()
 
   if (details.reason === 'install') {
-    chrome.storage.local.set({ installDate: Date.now() })
+    chrome.storage.local.set({
+      installDate: Date.now(),
+      automaticLocation: true,
+    })
 
     chrome.tabs.create({
       url: chrome.runtime.getURL('install.html'),

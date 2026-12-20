@@ -902,6 +902,12 @@
   "loginNetworkError": {
     "message": "Network error"
   },
+  "automatic": {
+    "message": "Automatic"
+  },
+  "fastestAvailable": {
+    "message": "Fastest available"
+  },
   "enjoyingQuestion": {
     "message": "Are You Enjoying 1VPN?"
   },

@@ -4,6 +4,7 @@ import { PageContext } from 'context/PageContext'
 import flags from 'utils/flags'
 import PageHeader from './PageHeader'
 import Location from './Location'
+import AutomaticIcon from './AutomaticIcon'
 import RatingModal from './RatingModal'
 import Arrow from 'assets/arrow.svg'
 
@@ -11,7 +12,9 @@ const LocationsPage = ({
   activeUrl,
   locations,
   currentCityCode,
+  automaticLocation,
   handleLocationToggle,
+  handleAutomaticToggle,
   messages,
   isPremium,
 }) => {
@@ -57,6 +60,14 @@ const LocationsPage = ({
         }}
       >
         <Flex sx={{ flexDirection: 'column', gap: '12px', p: '16px 22px' }}>
+          <Location
+            id="automaticLocation"
+            title={messages.automatic}
+            subTitle={messages.fastestAvailable}
+            leading={<AutomaticIcon />}
+            checked={automaticLocation}
+            onSelect={handleAutomaticToggle}
+          />
           {sortedLocations.map((location, index) => {
             const previous = sortedLocations[index - 1]
             const startsSection =
@@ -67,7 +78,7 @@ const LocationsPage = ({
                 {startsSection && (
                   <Text
                     sx={{
-                      mt: index === 0 ? 0 : '10px',
+                      mt: '10px',
                       mb: '2px',
                       fontSize: '14px',
                       color: 'grey',
@@ -81,7 +92,9 @@ const LocationsPage = ({
                   title={messages[location.cityCode]}
                   subTitle={messages[location.countryCode]}
                   id={location.cityCode}
-                  checked={currentCityCode === location.cityCode}
+                  checked={
+                    !automaticLocation && currentCityCode === location.cityCode
+                  }
                   location={location}
                   handleLocationToggle={handleLocationToggle}
                   setRatingPromptLocation={setRatingPromptLocation}

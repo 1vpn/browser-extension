@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Разблокируйте все функции с Премиум"
   },
+  "automatic": {
+    "message": "Автоматически"
+  },
+  "fastestAvailable": {
+    "message": "Самый быстрый из доступных"
+  },
   "enjoyingQuestion": {
     "message": "Вам нравится 1VPN?"
   },

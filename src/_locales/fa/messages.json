@@ -275,6 +275,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "باز کردن همه قابلیت‌ها با پرمیوم"
   },
+  "automatic": {
+    "message": "خودکار"
+  },
+  "fastestAvailable": {
+    "message": "سریع‌ترین سرور در دسترس"
+  },
   "enjoyingQuestion": {
     "message": "از 1VPN راضی هستید؟"
   },

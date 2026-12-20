@@ -281,6 +281,12 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Mở khóa mọi tính năng với Premium"
   },
+  "automatic": {
+    "message": "Tự động"
+  },
+  "fastestAvailable": {
+    "message": "Nhanh nhất hiện có"
+  },
   "enjoyingQuestion": {
     "message": "Bạn có thích 1VPN không?"
   },

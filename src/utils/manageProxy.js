@@ -1,6 +1,7 @@
 import setBadge from './setBadge'
 import { isFirefox, mainUrl, backupUrls, proxyAuthUrl } from './constants'
 import freeLocations from './freeLocations'
+import { getProbeTargets, pickFastestLocation } from './automaticLocation'
 
 const whitelistDomains = ['localhost', '127.0.0.1', mainUrl, ...backupUrls]
 
@@ -17,6 +18,12 @@ const handleProxyRequest = (details) => {
     chrome.storage.local.get(
       ['isConnected', 'currentLocation', 'locations'],
       (storage) => {
+        // Automatic times the servers themselves, outside the tunnel.
+        if (isOwnProxyHost(hostname, storage.locations)) {
+          resolve({ type: 'direct' })
+          return
+        }
+
         if (storage.isConnected && storage.currentLocation) {
           const locations = storage.locations || freeLocations
           const location = locations[storage.currentLocation]
@@ -50,16 +57,19 @@ const isOwnProxyHost = (hostname, storedLocations) => {
   )
 }
 
-const getPacScript = (hosts) => {
+const getPacScript = (hosts, directHosts = []) => {
   const hostNamesString = hosts.reduce(
     (hostsString, host) =>
       (hostsString += `HTTPS ${host.hostname}:${host.port || 443};`),
     ''
   )
 
-  const whitelistChecks = whitelistDomains
-    .map(domain => `dnsDomainIs(host, "${domain}")`)
-    .join(' || ')
+  const whitelistChecks = [
+    ...whitelistDomains.map((domain) => `dnsDomainIs(host, "${domain}")`),
+    ...directHosts.map(
+      (hostname) => `host === ${JSON.stringify(hostname.toLowerCase())}`
+    ),
+  ].join(' || ')
 
   return `
     function FindProxyForURL(url, host) {
@@ -88,12 +98,57 @@ const syncProxyControl = () => {
   )
 }
 
-const connect = () => {
-  chrome.storage.local.get(['currentLocation', 'locations'], async (storage) => {
-    if (!storage.currentLocation) return
+const setPacScript = (hosts, directHosts) =>
+  chrome.proxy.settings.set({
+    value: {
+      mode: 'pac_script',
+      pacScript: {
+        data: getPacScript(hosts, directHosts),
+        mandatory: true,
+      },
+    },
+    scope: 'regular',
+  })
 
+const connectStorageKeys = [
+  'currentLocation',
+  'locations',
+  'automaticLocation',
+  'isConnected',
+]
+
+// With Automatic on, a connect from disconnected picks the fastest location
+// first. `repick` picks again while already connected.
+const connect = ({ repick = false } = {}) => {
+  chrome.storage.local.get(connectStorageKeys, async (storage) => {
     const locations = storage.locations || freeLocations
-    const location = locations[storage.currentLocation]
+    let cityCode = storage.currentLocation
+
+    if (storage.automaticLocation && (repick || !storage.isConnected)) {
+      const targets = getProbeTargets(locations)
+      const currentHosts = locations[cityCode]?.hosts
+
+      // While connected, keep browsing in the tunnel and send only the
+      // timing requests outside it.
+      if (!isFirefox && storage.isConnected && currentHosts) {
+        await setPacScript(
+          currentHosts,
+          targets.map((target) => target.hostname)
+        )
+      }
+
+      const fastest = await pickFastestLocation(targets)
+      const candidates = targets.map((target) => target.cityCode)
+      cityCode =
+        fastest || (candidates.includes(cityCode) ? cityCode : candidates[0])
+
+      if (!cityCode) return
+      await chrome.storage.local.set({ currentLocation: cityCode })
+    }
+
+    if (!cityCode) return
+
+    const location = locations[cityCode]
 
     if (!location || !location.hosts) return
 
@@ -112,23 +167,11 @@ const connect = () => {
       const randomizedHosts = [...location.hosts].sort(
         () => Math.random() - 0.5
       )
-      const pacScript = getPacScript(randomizedHosts)
 
-      chrome.proxy.settings
-        .set({
-          value: {
-            mode: 'pac_script',
-            pacScript: {
-              data: pacScript,
-              mandatory: true,
-            },
-          },
-          scope: 'regular',
-        })
-        .then(() => {
-          fetch(`https://${proxyAuthUrl}/ping/`)
-          syncProxyControl()
-        })
+      setPacScript(randomizedHosts).then(() => {
+        fetch(`https://${proxyAuthUrl}/ping/`)
+        syncProxyControl()
+      })
     }
 
     chrome.storage.local.set({ isConnected: true })
