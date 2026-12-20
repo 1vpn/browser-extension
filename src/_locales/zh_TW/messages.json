@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "使用進階版解鎖全部功能"
   },
-  "rateYourExperience": {
-    "message": "評價您的體驗"
+  "enjoyingQuestion": {
+    "message": "您喜歡 1VPN 嗎？"
   },
-  "rateUsMessage": {
-    "message": "如果您喜歡使用 1VPN，請花一點時間為我們評分。"
+  "ratingYes": {
+    "message": "喜歡"
+  },
+  "ratingNo": {
+    "message": "不喜歡"
   },
   "au": {
     "message": "澳洲"

@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Mở khóa mọi tính năng với Premium"
   },
-  "rateYourExperience": {
-    "message": "Đánh giá trải nghiệm của bạn"
+  "enjoyingQuestion": {
+    "message": "Bạn có thích 1VPN không?"
   },
-  "rateUsMessage": {
-    "message": "Nếu bạn đang thích 1VPN, vui lòng dành một chút thời gian để đánh giá chúng tôi."
+  "ratingYes": {
+    "message": "Có"
+  },
+  "ratingNo": {
+    "message": "Không"
   },
   "au": {
     "message": "Úc"

@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "افتح جميع الميزات مع بريميوم"
   },
-  "rateYourExperience": {
-    "message": "قيّم تجربتك"
+  "enjoyingQuestion": {
+    "message": "هل تستمتع باستخدام 1VPN؟"
   },
-  "rateUsMessage": {
-    "message": "إذا كنت تستمتع بـ 1VPN، يرجى تخصيص لحظة لتقييمنا."
+  "ratingYes": {
+    "message": "نعم"
+  },
+  "ratingNo": {
+    "message": "لا"
   },
   "au": {
     "message": "أستراليا"

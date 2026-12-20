@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Tüm özellikleri Premium ile aç"
   },
-  "rateYourExperience": {
-    "message": "Deneyiminizi değerlendirin"
+  "enjoyingQuestion": {
+    "message": "1VPN'i beğeniyor musunuz?"
   },
-  "rateUsMessage": {
-    "message": "1VPN'den memnunsanız, lütfen bizi değerlendirmek için bir dakikanızı ayırın."
+  "ratingYes": {
+    "message": "Evet"
+  },
+  "ratingNo": {
+    "message": "Hayır"
   },
   "au": {
     "message": "Avustralya"

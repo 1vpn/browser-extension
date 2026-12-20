@@ -902,11 +902,14 @@
   "loginNetworkError": {
     "message": "Şəbəkə xətası"
   },
-  "rateYourExperience": {
-    "message": "Təcrübənizi qiymətləndirin"
+  "enjoyingQuestion": {
+    "message": "1VPN xoşunuza gəlir?"
   },
-  "rateUsMessage": {
-    "message": "1VPN-dən məmnunsunuzsa, zəhmət olmasa bir dəqiqə ayırıb bizi qiymətləndirin."
+  "ratingYes": {
+    "message": "Bəli"
+  },
+  "ratingNo": {
+    "message": "Xeyr"
   },
   "blockedServersModalTitle": {
     "message": "Dövlət məhdudiyyətləri səbəbindən bəzi serverlər bloklana bilər. Bu problemin həlli üzərində işləyirik. Anlayışınız üçün təşəkkür edirik."

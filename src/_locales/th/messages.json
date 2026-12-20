@@ -275,11 +275,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "ปลดล็อกทุกฟีเจอร์ด้วยพรีเมียม"
   },
-  "rateYourExperience": {
-    "message": "ให้คะแนนประสบการณ์ของคุณ"
+  "enjoyingQuestion": {
+    "message": "คุณชอบ 1VPN ไหม"
   },
-  "rateUsMessage": {
-    "message": "หากคุณชอบใช้ 1VPN กรุณาสละเวลาสักครู่เพื่อให้คะแนนเรา"
+  "ratingYes": {
+    "message": "ชอบ"
+  },
+  "ratingNo": {
+    "message": "ไม่ชอบ"
   },
   "au": {
     "message": "ออสเตรเลีย"

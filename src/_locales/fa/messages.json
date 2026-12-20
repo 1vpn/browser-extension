@@ -275,11 +275,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "باز کردن همه قابلیت‌ها با پرمیوم"
   },
-  "rateYourExperience": {
-    "message": "تجربه خود را ارزیابی کنید"
+  "enjoyingQuestion": {
+    "message": "از 1VPN راضی هستید؟"
   },
-  "rateUsMessage": {
-    "message": "اگر از 1VPN لذت می‌برید، لطفاً یک لحظه وقت بگذارید و به ما امتیاز دهید."
+  "ratingYes": {
+    "message": "بله"
+  },
+  "ratingNo": {
+    "message": "خیر"
   },
   "au": {
     "message": "استرالیا"

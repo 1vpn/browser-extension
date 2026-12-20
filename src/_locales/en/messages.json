@@ -902,11 +902,14 @@
   "loginNetworkError": {
     "message": "Network error"
   },
-  "rateYourExperience": {
-    "message": "Rate your Experience"
+  "enjoyingQuestion": {
+    "message": "Are You Enjoying 1VPN?"
   },
-  "rateUsMessage": {
-    "message": "If you're enjoying 1VPN, please take a moment to rate us."
+  "ratingYes": {
+    "message": "Yes"
+  },
+  "ratingNo": {
+    "message": "No"
   },
   "blockedServersModalTitle": {
     "message": "Some servers may be blocked due to government restrictions. We are working on resolving this issue. Thank you for your understanding."

@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Разблокируйте все функции с Премиум"
   },
-  "rateYourExperience": {
-    "message": "Оцените свой опыт"
+  "enjoyingQuestion": {
+    "message": "Вам нравится 1VPN?"
   },
-  "rateUsMessage": {
-    "message": "Если вам нравится 1VPN, пожалуйста, уделите минуту, чтобы оценить нас."
+  "ratingYes": {
+    "message": "Да"
+  },
+  "ratingNo": {
+    "message": "Нет"
   },
   "au": {
     "message": "Австралия"

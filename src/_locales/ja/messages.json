@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "プレミアムですべての機能を解除"
   },
-  "rateYourExperience": {
-    "message": "体験を評価してください"
+  "enjoyingQuestion": {
+    "message": "1VPN を気に入っていただけていますか？"
   },
-  "rateUsMessage": {
-    "message": "1VPNをお楽しみいただいているなら、ぜひ少しお時間をとって評価してください。"
+  "ratingYes": {
+    "message": "はい"
+  },
+  "ratingNo": {
+    "message": "いいえ"
   },
   "au": {
     "message": "オーストラリア"

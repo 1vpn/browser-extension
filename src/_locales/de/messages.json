@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Alle Funktionen mit Premium freischalten"
   },
-  "rateYourExperience": {
-    "message": "Bewerten Sie Ihre Erfahrung"
+  "enjoyingQuestion": {
+    "message": "Gefällt Ihnen 1VPN?"
   },
-  "rateUsMessage": {
-    "message": "Wenn Ihnen 1VPN gefällt, nehmen Sie sich bitte einen Moment Zeit, um uns zu bewerten."
+  "ratingYes": {
+    "message": "Ja"
+  },
+  "ratingNo": {
+    "message": "Nein"
   },
   "au": {
     "message": "Australien"

@@ -275,11 +275,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Розблокуйте всі функції з Premium"
   },
-  "rateYourExperience": {
-    "message": "Оцініть свій досвід"
+  "enjoyingQuestion": {
+    "message": "Вам подобається 1VPN?"
   },
-  "rateUsMessage": {
-    "message": "Якщо вам подобається 1VPN, будь ласка, приділіть хвилину, щоб оцінити нас."
+  "ratingYes": {
+    "message": "Так"
+  },
+  "ratingNo": {
+    "message": "Ні"
   },
   "au": {
     "message": "Австралія"

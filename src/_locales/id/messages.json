@@ -281,11 +281,14 @@
   "unlockAllFeaturesWithPremium": {
     "message": "Buka semua fitur dengan Premium"
   },
-  "rateYourExperience": {
-    "message": "Nilai pengalaman Anda"
+  "enjoyingQuestion": {
+    "message": "Apakah Anda menikmati 1VPN?"
   },
-  "rateUsMessage": {
-    "message": "Jika Anda menikmati 1VPN, mohon luangkan waktu sejenak untuk menilai kami."
+  "ratingYes": {
+    "message": "Ya"
+  },
+  "ratingNo": {
+    "message": "Tidak"
   },
   "au": {
     "message": "Australia"
