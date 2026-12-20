@@ -401,6 +401,27 @@
   "al": {
     "message": "แอลเบเนีย"
   },
+  "eg": {
+    "message": "อียิปต์"
+  },
+  "om": {
+    "message": "โอมาน"
+  },
+  "pk": {
+    "message": "ปากีสถาน"
+  },
+  "uy": {
+    "message": "อุรุกวัย"
+  },
+  "mm": {
+    "message": "เมียนมา"
+  },
+  "np": {
+    "message": "เนปาล"
+  },
+  "bd": {
+    "message": "บังกลาเทศ"
+  },
   "syd": {
     "message": "ซิดนีย์"
   },
@@ -754,6 +775,27 @@
   },
   "sgn": {
     "message": "นครโฮจิมินห์"
+  },
+  "cai": {
+    "message": "ไคโร"
+  },
+  "mct": {
+    "message": "มัสกัต"
+  },
+  "khi": {
+    "message": "การาจี"
+  },
+  "mvd": {
+    "message": "มอนเตวิเดโอ"
+  },
+  "rgn": {
+    "message": "ย่างกุ้ง"
+  },
+  "ktm": {
+    "message": "กาฐมาณฑุ"
+  },
+  "dac": {
+    "message": "ธากา"
   },
   "installSuccess": {
     "message": "ติดตั้ง 1VPN สำเร็จแล้ว"

@@ -407,6 +407,27 @@
   "al": {
     "message": "Albania"
   },
+  "eg": {
+    "message": "Egipto"
+  },
+  "om": {
+    "message": "Omán"
+  },
+  "pk": {
+    "message": "Pakistán"
+  },
+  "uy": {
+    "message": "Uruguay"
+  },
+  "mm": {
+    "message": "Myanmar"
+  },
+  "np": {
+    "message": "Nepal"
+  },
+  "bd": {
+    "message": "Bangladés"
+  },
   "syd": {
     "message": "Sídney"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "Ciudad Ho Chi Minh"
+  },
+  "cai": {
+    "message": "El Cairo"
+  },
+  "mct": {
+    "message": "Mascate"
+  },
+  "khi": {
+    "message": "Karachi"
+  },
+  "mvd": {
+    "message": "Montevideo"
+  },
+  "rgn": {
+    "message": "Rangún"
+  },
+  "ktm": {
+    "message": "Katmandú"
+  },
+  "dac": {
+    "message": "Daca"
   },
   "blockedServersModalTitle": {
     "message": "Es posible que algunos servidores estén bloqueados debido a restricciones gubernamentales. Estamos trabajando para resolver este problema. Gracias por tu comprensión."

@@ -407,6 +407,27 @@
   "al": {
     "message": "Albania"
   },
+  "eg": {
+    "message": "Ai Cập"
+  },
+  "om": {
+    "message": "Oman"
+  },
+  "pk": {
+    "message": "Pakistan"
+  },
+  "uy": {
+    "message": "Uruguay"
+  },
+  "mm": {
+    "message": "Myanmar"
+  },
+  "np": {
+    "message": "Nepal"
+  },
+  "bd": {
+    "message": "Bangladesh"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "Thành phố Hồ Chí Minh"
+  },
+  "cai": {
+    "message": "Cairo"
+  },
+  "mct": {
+    "message": "Muscat"
+  },
+  "khi": {
+    "message": "Karachi"
+  },
+  "mvd": {
+    "message": "Montevideo"
+  },
+  "rgn": {
+    "message": "Yangon"
+  },
+  "ktm": {
+    "message": "Kathmandu"
+  },
+  "dac": {
+    "message": "Dhaka"
   },
   "blockedServersModalTitle": {
     "message": "Một số máy chủ có thể bị chặn do các hạn chế của chính phủ. Chúng tôi đang nỗ lực khắc phục sự cố này. Cảm ơn bạn đã thông cảm."

@@ -401,6 +401,27 @@
   "al": {
     "message": "Albania"
   },
+  "eg": {
+    "message": "Egipt"
+  },
+  "om": {
+    "message": "Oman"
+  },
+  "pk": {
+    "message": "Pakistan"
+  },
+  "uy": {
+    "message": "Urugwaj"
+  },
+  "mm": {
+    "message": "Mjanma"
+  },
+  "np": {
+    "message": "Nepal"
+  },
+  "bd": {
+    "message": "Bangladesz"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -754,6 +775,27 @@
   },
   "sgn": {
     "message": "Ho Chi Minh"
+  },
+  "cai": {
+    "message": "Kair"
+  },
+  "mct": {
+    "message": "Maskat"
+  },
+  "khi": {
+    "message": "Karaczi"
+  },
+  "mvd": {
+    "message": "Montevideo"
+  },
+  "rgn": {
+    "message": "Rangun"
+  },
+  "ktm": {
+    "message": "Katmandu"
+  },
+  "dac": {
+    "message": "Dhaka"
   },
   "installSuccess": {
     "message": "1VPN zostało pomyślnie zainstalowane"

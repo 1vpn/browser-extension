@@ -407,6 +407,27 @@
   "al": {
     "message": "アルバニア"
   },
+  "eg": {
+    "message": "エジプト"
+  },
+  "om": {
+    "message": "オマーン"
+  },
+  "pk": {
+    "message": "パキスタン"
+  },
+  "uy": {
+    "message": "ウルグアイ"
+  },
+  "mm": {
+    "message": "ミャンマー"
+  },
+  "np": {
+    "message": "ネパール"
+  },
+  "bd": {
+    "message": "バングラデシュ"
+  },
   "syd": {
     "message": "シドニー"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "ホーチミン"
+  },
+  "cai": {
+    "message": "カイロ"
+  },
+  "mct": {
+    "message": "マスカット"
+  },
+  "khi": {
+    "message": "カラチ"
+  },
+  "mvd": {
+    "message": "モンテビデオ"
+  },
+  "rgn": {
+    "message": "ヤンゴン"
+  },
+  "ktm": {
+    "message": "カトマンズ"
+  },
+  "dac": {
+    "message": "ダッカ"
   },
   "blockedServersModalTitle": {
     "message": "政府の規制により、一部のサーバーがブロックされている可能性があります。現在、この問題の解決に取り組んでいます。ご理解のほどよろしくお願いいたします。"

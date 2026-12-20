@@ -407,6 +407,27 @@
   "al": {
     "message": "알바니아"
   },
+  "eg": {
+    "message": "이집트"
+  },
+  "om": {
+    "message": "오만"
+  },
+  "pk": {
+    "message": "파키스탄"
+  },
+  "uy": {
+    "message": "우루과이"
+  },
+  "mm": {
+    "message": "미얀마"
+  },
+  "np": {
+    "message": "네팔"
+  },
+  "bd": {
+    "message": "방글라데시"
+  },
   "syd": {
     "message": "시드니"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "호찌민"
+  },
+  "cai": {
+    "message": "카이로"
+  },
+  "mct": {
+    "message": "무스카트"
+  },
+  "khi": {
+    "message": "카라치"
+  },
+  "mvd": {
+    "message": "몬테비데오"
+  },
+  "rgn": {
+    "message": "양곤"
+  },
+  "ktm": {
+    "message": "카트만두"
+  },
+  "dac": {
+    "message": "다카"
   },
   "blockedServersModalTitle": {
     "message": "정부 규제로 인해 일부 서버가 차단될 수 있습니다. 이 문제를 해결하기 위해 노력하고 있습니다. 양해해 주셔서 감사합니다."

@@ -407,6 +407,27 @@
   "al": {
     "message": "阿尔巴尼亚"
   },
+  "eg": {
+    "message": "埃及"
+  },
+  "om": {
+    "message": "阿曼"
+  },
+  "pk": {
+    "message": "巴基斯坦"
+  },
+  "uy": {
+    "message": "乌拉圭"
+  },
+  "mm": {
+    "message": "缅甸"
+  },
+  "np": {
+    "message": "尼泊尔"
+  },
+  "bd": {
+    "message": "孟加拉国"
+  },
   "syd": {
     "message": "悉尼"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "胡志明市"
+  },
+  "cai": {
+    "message": "开罗"
+  },
+  "mct": {
+    "message": "马斯喀特"
+  },
+  "khi": {
+    "message": "卡拉奇"
+  },
+  "mvd": {
+    "message": "蒙得维的亚"
+  },
+  "rgn": {
+    "message": "仰光"
+  },
+  "ktm": {
+    "message": "加德满都"
+  },
+  "dac": {
+    "message": "达卡"
   },
   "blockedServersModalTitle": {
     "message": "由于政府限制，部分服务器在中国可能无法访问。我们正在努力解决此问题。感谢您的理解。"

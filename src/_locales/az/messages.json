@@ -392,6 +392,27 @@
   "al": {
     "message": "Albaniya"
   },
+  "eg": {
+    "message": "Misir"
+  },
+  "om": {
+    "message": "Oman"
+  },
+  "pk": {
+    "message": "Pakistan"
+  },
+  "uy": {
+    "message": "Uruqvay"
+  },
+  "mm": {
+    "message": "Myanma"
+  },
+  "np": {
+    "message": "Nepal"
+  },
+  "bd": {
+    "message": "Banqladeş"
+  },
   "syd": {
     "message": "Sidney"
   },
@@ -745,6 +766,27 @@
   },
   "sgn": {
     "message": "Hoşimin"
+  },
+  "cai": {
+    "message": "Qahirə"
+  },
+  "mct": {
+    "message": "Məsqət"
+  },
+  "khi": {
+    "message": "Kəraçi"
+  },
+  "mvd": {
+    "message": "Montevideo"
+  },
+  "rgn": {
+    "message": "Yanqon"
+  },
+  "ktm": {
+    "message": "Katmandu"
+  },
+  "dac": {
+    "message": "Dəkkə"
   },
   "automatic": {
     "message": "Avtomatik"

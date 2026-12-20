@@ -407,6 +407,27 @@
   "al": {
     "message": "Albania"
   },
+  "eg": {
+    "message": "Mesir"
+  },
+  "om": {
+    "message": "Oman"
+  },
+  "pk": {
+    "message": "Pakistan"
+  },
+  "uy": {
+    "message": "Uruguay"
+  },
+  "mm": {
+    "message": "Myanmar"
+  },
+  "np": {
+    "message": "Nepal"
+  },
+  "bd": {
+    "message": "Bangladesh"
+  },
   "syd": {
     "message": "Sydney"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "Kota Ho Chi Minh"
+  },
+  "cai": {
+    "message": "Kairo"
+  },
+  "mct": {
+    "message": "Muskat"
+  },
+  "khi": {
+    "message": "Karachi"
+  },
+  "mvd": {
+    "message": "Montevideo"
+  },
+  "rgn": {
+    "message": "Yangon"
+  },
+  "ktm": {
+    "message": "Kathmandu"
+  },
+  "dac": {
+    "message": "Dhaka"
   },
   "blockedServersModalTitle": {
     "message": "Beberapa server mungkin diblokir karena pembatasan pemerintah. Kami sedang berupaya mengatasi masalah ini. Terima kasih atas pengertian Anda."

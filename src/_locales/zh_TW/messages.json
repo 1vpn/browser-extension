@@ -407,6 +407,27 @@
   "al": {
     "message": "阿爾巴尼亞"
   },
+  "eg": {
+    "message": "埃及"
+  },
+  "om": {
+    "message": "阿曼"
+  },
+  "pk": {
+    "message": "巴基斯坦"
+  },
+  "uy": {
+    "message": "烏拉圭"
+  },
+  "mm": {
+    "message": "緬甸"
+  },
+  "np": {
+    "message": "尼泊爾"
+  },
+  "bd": {
+    "message": "孟加拉"
+  },
   "syd": {
     "message": "雪梨"
   },
@@ -760,6 +781,27 @@
   },
   "sgn": {
     "message": "胡志明市"
+  },
+  "cai": {
+    "message": "開羅"
+  },
+  "mct": {
+    "message": "馬斯喀特"
+  },
+  "khi": {
+    "message": "喀拉蚩"
+  },
+  "mvd": {
+    "message": "蒙特維多"
+  },
+  "rgn": {
+    "message": "仰光"
+  },
+  "ktm": {
+    "message": "加德滿都"
+  },
+  "dac": {
+    "message": "達卡"
   },
   "blockedServersModalTitle": {
     "message": "由於政府限制，部分伺服器在中國可能無法存取。我們正在努力解決此問題。感謝您的理解。"

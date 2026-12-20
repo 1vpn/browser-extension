@@ -401,6 +401,27 @@
   "al": {
     "message": "Албанія"
   },
+  "eg": {
+    "message": "Єгипет"
+  },
+  "om": {
+    "message": "Оман"
+  },
+  "pk": {
+    "message": "Пакистан"
+  },
+  "uy": {
+    "message": "Уругвай"
+  },
+  "mm": {
+    "message": "М'янма"
+  },
+  "np": {
+    "message": "Непал"
+  },
+  "bd": {
+    "message": "Бангладеш"
+  },
   "syd": {
     "message": "Сідней"
   },
@@ -754,6 +775,27 @@
   },
   "sgn": {
     "message": "Хошимін"
+  },
+  "cai": {
+    "message": "Каїр"
+  },
+  "mct": {
+    "message": "Маскат"
+  },
+  "khi": {
+    "message": "Карачі"
+  },
+  "mvd": {
+    "message": "Монтевідео"
+  },
+  "rgn": {
+    "message": "Янгон"
+  },
+  "ktm": {
+    "message": "Катманду"
+  },
+  "dac": {
+    "message": "Дакка"
   },
   "installSuccess": {
     "message": "1VPN було успішно встановлено"

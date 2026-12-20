@@ -401,6 +401,27 @@
   "al": {
     "message": "آلبانی"
   },
+  "eg": {
+    "message": "مصر"
+  },
+  "om": {
+    "message": "عمان"
+  },
+  "pk": {
+    "message": "پاکستان"
+  },
+  "uy": {
+    "message": "اروگوئه"
+  },
+  "mm": {
+    "message": "میانمار"
+  },
+  "np": {
+    "message": "نپال"
+  },
+  "bd": {
+    "message": "بنگلادش"
+  },
   "syd": {
     "message": "سیدنی"
   },
@@ -754,6 +775,27 @@
   },
   "sgn": {
     "message": "هوشی‌مین"
+  },
+  "cai": {
+    "message": "قاهره"
+  },
+  "mct": {
+    "message": "مسقط"
+  },
+  "khi": {
+    "message": "کراچی"
+  },
+  "mvd": {
+    "message": "مونته‌ویدئو"
+  },
+  "rgn": {
+    "message": "یانگون"
+  },
+  "ktm": {
+    "message": "کاتماندو"
+  },
+  "dac": {
+    "message": "داکا"
   },
   "installSuccess": {
     "message": "1VPN با موفقیت نصب شد"

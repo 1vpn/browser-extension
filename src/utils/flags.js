@@ -75,6 +75,13 @@ import SvFlag from 'assets/flags/sv.svg'
 import CwFlag from 'assets/flags/cw.svg'
 import AmFlag from 'assets/flags/am.svg'
 import AlFlag from 'assets/flags/al.svg'
+import EgFlag from 'assets/flags/eg.svg'
+import OmFlag from 'assets/flags/om.svg'
+import PkFlag from 'assets/flags/pk.svg'
+import UyFlag from 'assets/flags/uy.svg'
+import MmFlag from 'assets/flags/mm.svg'
+import NpFlag from 'assets/flags/np.svg'
+import BdFlag from 'assets/flags/bd.svg'
 
 const flags = {
   ams: NlFlag,
@@ -195,6 +202,13 @@ const flags = {
   for: BrFlag,
   jed: SaFlag,
   sgn: VnFlag,
+  cai: EgFlag,
+  mct: OmFlag,
+  khi: PkFlag,
+  mvd: UyFlag,
+  rgn: MmFlag,
+  ktm: NpFlag,
+  dac: BdFlag,
 }
 
 export default flags
