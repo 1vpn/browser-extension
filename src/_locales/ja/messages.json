@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "アップグレード"
   },
-  "signUp": {
-    "message": "サインアップ"
-  },
   "login": {
     "message": "ログイン"
-  },
-  "continueText": {
-    "message": "またはアカウントなしで続行"
-  },
-  "username": {
-    "message": "ユーザー名"
-  },
-  "password": {
-    "message": "パスワード"
-  },
-  "loading": {
-    "message": "読み込み中..."
-  },
-  "resetPassword": {
-    "message": "パスワードをリセット"
   },
   "primaryApiBlockedPart1": {
     "message": "メインドメインがブロックされています。バックアップとして "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "接続解除"
   },
-  "goToOptionsPage": {
-    "message": "設定ページへ"
-  },
   "goToLocationsPage": {
     "message": "位置情報ページへ"
-  },
-  "upgradeText1": {
-    "message": "アップグレード"
-  },
-  "upgradeText2": {
-    "message": "位置情報の選択肢を増やし速度を向上"
-  },
-  "menu": {
-    "message": "メニュー"
   },
   "account": {
     "message": "アカウント"
@@ -74,23 +44,11 @@
   "options": {
     "message": "設定"
   },
-  "contactUs": {
-    "message": "お問い合わせ"
-  },
-  "email": {
-    "message": "メール"
-  },
-  "plan": {
-    "message": "プラン"
-  },
   "premium": {
     "message": "プレミアム"
   },
   "free": {
     "message": "無料"
-  },
-  "editInfo": {
-    "message": "情報を編集"
   },
   "logout": {
     "message": "ログアウト"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "位置情報"
-  },
-  "reviewModalTitle": {
-    "message": "この場所をアンロックするには5つ星レビューを残してください"
   },
   "shareModalTitle": {
     "message": "この場所を解除するには1VPNを共有してください"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "この位置情報の利用にはアップグレードが必要です"
-  },
   "installSuccess": {
     "message": "1VPNが正常にインストールされました"
   },
   "installInstructions": {
     "message": "アドレスバーの横にあるパズルアイコンをクリックしてください。次にピンアイコンをクリックして拡張機能を固定してください。"
   },
-  "tryOurAndroidApp": {
-    "message": "Androidアプリを試す"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "QRコードをスキャンするか、ボタンを押してアプリをダウンロード。"
-  },
   "scanOrClickQRCode": {
     "message": "QRコードをスキャンまたはクリック"
-  },
-  "downloadApp": {
-    "message": "アプリをダウンロード"
-  },
-  "save33Percent": {
-    "message": "33%お得"
-  },
-  "deal": {
-    "message": "お得"
-  },
-  "january": {
-    "message": "1月"
-  },
-  "february": {
-    "message": "2月"
-  },
-  "march": {
-    "message": "3月"
-  },
-  "april": {
-    "message": "4月"
-  },
-  "may": {
-    "message": "5月"
-  },
-  "june": {
-    "message": "6月"
-  },
-  "july": {
-    "message": "7月"
-  },
-  "august": {
-    "message": "8月"
-  },
-  "september": {
-    "message": "9月"
-  },
-  "october": {
-    "message": "10月"
-  },
-  "november": {
-    "message": "11月"
-  },
-  "december": {
-    "message": "12月"
-  },
-  "upgradeModalText": {
-    "message": "年間プランで。より多くのロケーションと高速通信を10日間返金保証付きで利用可能。"
-  },
-  "claimOffer": {
-    "message": "オファーを受け取る"
-  },
-  "until": {
-    "message": "まで"
-  },
-  "save33OnPremiumUntil": {
-    "message": "プレミアムで33%お得、期限"
-  },
-  "save33OnPremium": {
-    "message": "プレミアムで33%お得"
-  },
-  "installModalText": {
-    "message": "別のユーザーにこのリンクを使って拡張機能をインストールしてもらうことで、この場所をアンロックできます:"
   },
   "getAndroidApp": {
     "message": "Androidアプリを入手"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Androidアプリを試す"
-  },
-  "get1VPNForAndroid": {
-    "message": "Android版1VPNを入手"
   },
   "continueFree": {
     "message": "無料のまま続行"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "より多くのサーバーロケーション"
   },
-  "accessServersWorldwide": {
-    "message": "世界中のサーバーにアクセス"
-  },
   "fasterSpeeds": {
     "message": "より高速な通信"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "安定した高速インターネット"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10日間返金保証"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "ご満足いただけない場合は全額返金"
-  },
   "cleanerIpAddresses": {
     "message": "よりクリーンなIPアドレス"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "CAPTCHAやブロックされるサイトが減ります"
-  },
   "choosePlan": {
     "message": "プランをお選びください"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "プレミアムですべての機能を解除"
   },
   "automatic": {
     "message": "自動"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "ホーチミン"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "メールアドレスとパスワードを入力してください"
+  "blockedServersModalTitle": {
+    "message": "政府の規制により、一部のサーバーがブロックされている可能性があります。現在、この問題の解決に取り組んでいます。ご理解のほどよろしくお願いいたします。"
   },
-  "loginInvalidCredentials": {
-    "message": "無効な認証情報"
-  },
-  "loginTwoFaRequired": {
-    "message": "2FAコードが必要です"
-  },
-  "loginCouldNotReachServers": {
-    "message": "サーバーに接続できませんでした。しばらくしてからもう一度お試しください。"
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "2FAトークンが無効、または見つかりません"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "サーバーからの応答が無効です"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "アカウントを読み込めませんでした。もう一度お試しください。"
-  },
-  "loginNetworkError": {
-    "message": "ネットワークエラー"
-  },
-  "twoFaToken": {
-    "message": "2FAトークン"
+  "blockedServersModalButton": {
+    "message": "続行"
   }
 }

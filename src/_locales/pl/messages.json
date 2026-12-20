@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Uaktualnij"
   },
-  "signUp": {
-    "message": "Zarejestruj się"
-  },
   "login": {
     "message": "Zaloguj"
-  },
-  "continueText": {
-    "message": "Lub kontynuuj bez konta"
-  },
-  "username": {
-    "message": "Nazwa użytkownika"
-  },
-  "password": {
-    "message": "Hasło"
-  },
-  "loading": {
-    "message": "Ładowanie..."
-  },
-  "resetPassword": {
-    "message": "Resetuj hasło"
   },
   "primaryApiBlockedPart1": {
     "message": "Domena główna jest zablokowana. Jako zapasowa działa "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Rozłączono"
   },
-  "goToOptionsPage": {
-    "message": "Przejdź do Strony Opcji"
-  },
   "goToLocationsPage": {
     "message": "Przejdź do Strony Lokalizacji"
-  },
-  "upgradeText1": {
-    "message": "Aktualizuj"
-  },
-  "upgradeText2": {
-    "message": "dla większej liczby lokalizacji i szybszych prędkości"
-  },
-  "menu": {
-    "message": "Menu"
   },
   "account": {
     "message": "Konto"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Opcje"
   },
-  "contactUs": {
-    "message": "Skontaktuj się z nami"
-  },
-  "email": {
-    "message": "Email"
-  },
-  "plan": {
-    "message": "Plan"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Darmowy"
-  },
-  "editInfo": {
-    "message": "Edytuj informacje"
   },
   "logout": {
     "message": "Wyloguj się"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Lokalizacje"
-  },
-  "reviewModalTitle": {
-    "message": "Zostaw recenzję 5-gwiazdkową, aby odblokować tę lokalizację"
   },
   "shareModalTitle": {
     "message": "Udostępnij 1VPN, aby odblokować tę lokalizację"
@@ -137,80 +92,8 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Zaktualizuj, aby uzyskać dostęp do tej lokalizacji"
-  },
-  "tryOurAndroidApp": {
-    "message": "Wypróbuj apkę na Androida"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Zeskanuj kod QR lub kliknij przycisk poniżej, aby pobrać naszą aplikację na Androida."
-  },
   "scanOrClickQRCode": {
     "message": "Zeskanuj lub kliknij kod QR"
-  },
-  "downloadApp": {
-    "message": "Pobierz aplikację"
-  },
-  "save33Percent": {
-    "message": "Oszczędź 33%"
-  },
-  "deal": {
-    "message": "Oferta"
-  },
-  "january": {
-    "message": "Styczeń"
-  },
-  "february": {
-    "message": "Luty"
-  },
-  "march": {
-    "message": "Marzec"
-  },
-  "april": {
-    "message": "Kwiecień"
-  },
-  "may": {
-    "message": "Maj"
-  },
-  "june": {
-    "message": "Czerwiec"
-  },
-  "july": {
-    "message": "Lipiec"
-  },
-  "august": {
-    "message": "Sierpień"
-  },
-  "september": {
-    "message": "Wrzesień"
-  },
-  "october": {
-    "message": "Październik"
-  },
-  "november": {
-    "message": "Listopad"
-  },
-  "december": {
-    "message": "Grudzień"
-  },
-  "upgradeModalText": {
-    "message": "w planie rocznym. Odblokuj więcej lokalizacji i szybsze prędkości z 10-dniową gwarancją zwrotu."
-  },
-  "claimOffer": {
-    "message": "Skorzystaj z oferty"
-  },
-  "until": {
-    "message": "do"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Oszczędź 33% na premium do"
-  },
-  "save33OnPremium": {
-    "message": "Oszczędź 33% na Premium"
-  },
-  "installModalText": {
-    "message": "Odblokuj tę lokalizację, prosząc innego użytkownika o zainstalowanie rozszerzenia za pomocą tego linku:"
   },
   "getAndroidApp": {
     "message": "Pobierz aplikację na Androida"
@@ -226,9 +109,6 @@
   },
   "tryAndroidApp": {
     "message": "Wypróbuj aplikację na Androida"
-  },
-  "get1VPNForAndroid": {
-    "message": "Pobierz 1VPN na Androida"
   },
   "continueFree": {
     "message": "Kontynuuj za darmo"
@@ -248,32 +128,17 @@
   "moreServerLocations": {
     "message": "Więcej lokalizacji serwerów"
   },
-  "accessServersWorldwide": {
-    "message": "Dostęp do serwerów na całym świecie"
-  },
   "fasterSpeeds": {
     "message": "Wyższe prędkości"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Stabilny i szybki internet"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10-dniowa gwarancja zwrotu pieniędzy"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Pełny zwrot kosztów"
-  },
   "cleanerIpAddresses": {
     "message": "Czystsze adresy IP"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Mniej CAPTCHA i zablokowanych stron"
-  },
   "choosePlan": {
     "message": "Wybierz swój plan"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Odblokuj wszystkie funkcje z Premium"
   },
   "automatic": {
     "message": "Automatycznie"
@@ -884,37 +749,16 @@
   "sgn": {
     "message": "Ho Chi Minh"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Wprowadź adres e-mail i hasło"
-  },
-  "loginInvalidCredentials": {
-    "message": "Nieprawidłowe dane logowania"
-  },
-  "loginTwoFaRequired": {
-    "message": "Wymagany kod 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Nie można połączyć się z serwerami. Spróbuj ponownie później."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Nieprawidłowy lub brakujący token 2FA"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Nieprawidłowa odpowiedź z serwera"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Nie można załadować Twojego konta. Spróbuj ponownie."
-  },
-  "loginNetworkError": {
-    "message": "Błąd sieci"
-  },
-  "twoFaToken": {
-    "message": "Token 2FA"
-  },
   "installSuccess": {
     "message": "1VPN zostało pomyślnie zainstalowane"
   },
   "installInstructions": {
     "message": "Kliknij ikonę puzzli obok paska adresu. Następnie kliknij ikonę pinezki, aby przypiąć rozszerzenie."
+  },
+  "blockedServersModalTitle": {
+    "message": "Niektóre serwery mogą być zablokowane z powodu ograniczeń rządowych. Pracujemy nad rozwiązaniem tego problemu. Dziękujemy za wyrozumiałość."
+  },
+  "blockedServersModalButton": {
+    "message": "Kontynuuj"
   }
 }

@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Tingkatkan"
   },
-  "signUp": {
-    "message": "Daftar"
-  },
   "login": {
     "message": "Masuk"
-  },
-  "continueText": {
-    "message": "Atau lanjutkan tanpa akun"
-  },
-  "username": {
-    "message": "Nama Pengguna"
-  },
-  "password": {
-    "message": "Kata Sandi"
-  },
-  "loading": {
-    "message": "Memuat..."
-  },
-  "resetPassword": {
-    "message": "Atur ulang kata sandi"
   },
   "primaryApiBlockedPart1": {
     "message": "Domain utama diblokir. Menggunakan "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Terputus"
   },
-  "goToOptionsPage": {
-    "message": "Pergi ke Halaman Opsi"
-  },
   "goToLocationsPage": {
     "message": "Pergi ke Halaman Lokasi"
-  },
-  "upgradeText1": {
-    "message": "Upgrade"
-  },
-  "upgradeText2": {
-    "message": "untuk pilihan lokasi yang lebih banyak dan kecepatan yang lebih tinggi"
-  },
-  "menu": {
-    "message": "Menu"
   },
   "account": {
     "message": "Akun"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Opsi"
   },
-  "contactUs": {
-    "message": "Hubungi Kami"
-  },
-  "email": {
-    "message": "Email"
-  },
-  "plan": {
-    "message": "Paket"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Gratis"
-  },
-  "editInfo": {
-    "message": "Edit Info"
   },
   "logout": {
     "message": "Keluar"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Lokasi"
-  },
-  "reviewModalTitle": {
-    "message": "Tinggalkan ulasan 5 bintang untuk membuka lokasi ini"
   },
   "shareModalTitle": {
     "message": "Bagikan 1VPN untuk Membuka Lokasi Ini"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Upgrade untuk mengakses lokasi ini"
-  },
   "installSuccess": {
     "message": "1VPN telah berhasil diinstal"
   },
   "installInstructions": {
     "message": "Klik ikon puzzle di sebelah bilah alamat. Kemudian klik ikon pin untuk menyematkan ekstensi."
   },
-  "tryOurAndroidApp": {
-    "message": "Coba Aplikasi Android Kami"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Pindai kode QR atau klik tombol di bawah untuk mengunduh aplikasi Android kami."
-  },
   "scanOrClickQRCode": {
     "message": "Pindai atau klik kode QR"
-  },
-  "downloadApp": {
-    "message": "Unduh Aplikasi"
-  },
-  "save33Percent": {
-    "message": "Hemat 33%"
-  },
-  "deal": {
-    "message": "Penawaran"
-  },
-  "january": {
-    "message": "Januari"
-  },
-  "february": {
-    "message": "Februari"
-  },
-  "march": {
-    "message": "Maret"
-  },
-  "april": {
-    "message": "April"
-  },
-  "may": {
-    "message": "Mei"
-  },
-  "june": {
-    "message": "Juni"
-  },
-  "july": {
-    "message": "Juli"
-  },
-  "august": {
-    "message": "Agustus"
-  },
-  "september": {
-    "message": "September"
-  },
-  "october": {
-    "message": "Oktober"
-  },
-  "november": {
-    "message": "November"
-  },
-  "december": {
-    "message": "Desember"
-  },
-  "upgradeModalText": {
-    "message": "di paket tahunan. Buka lebih banyak lokasi & kecepatan lebih cepat dengan garansi 10 hari uang kembali."
-  },
-  "claimOffer": {
-    "message": "Klaim Penawaran"
-  },
-  "until": {
-    "message": "hingga"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Hemat 33% untuk premium hingga"
-  },
-  "save33OnPremium": {
-    "message": "Hemat 33% untuk Premium"
-  },
-  "installModalText": {
-    "message": "Buka lokasi ini dengan meminta pengguna lain memasang ekstensi menggunakan tautan ini:"
   },
   "getAndroidApp": {
     "message": "Dapatkan Aplikasi Android"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Coba Aplikasi Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Dapatkan 1VPN untuk Android"
   },
   "continueFree": {
     "message": "Lanjutkan gratis"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "Lebih banyak lokasi server"
   },
-  "accessServersWorldwide": {
-    "message": "Akses server di seluruh dunia"
-  },
   "fasterSpeeds": {
     "message": "Kecepatan lebih tinggi"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Kecepatan internet cepat dan stabil"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "Garansi uang kembali 10 hari"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Pengembalian penuh jika tidak puas"
-  },
   "cleanerIpAddresses": {
     "message": "Alamat IP Lebih Bersih"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Lebih sedikit CAPTCHA dan situs yang diblokir"
-  },
   "choosePlan": {
     "message": "Pilih paket Anda"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Buka semua fitur dengan Premium"
   },
   "automatic": {
     "message": "Otomatis"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "Kota Ho Chi Minh"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Masukkan email dan kata sandi"
+  "blockedServersModalTitle": {
+    "message": "Beberapa server mungkin diblokir karena pembatasan pemerintah. Kami sedang berupaya mengatasi masalah ini. Terima kasih atas pengertian Anda."
   },
-  "loginInvalidCredentials": {
-    "message": "Kredensial tidak valid"
-  },
-  "loginTwoFaRequired": {
-    "message": "Kode 2FA diperlukan"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Tidak dapat menjangkau server. Coba lagi nanti."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Token 2FA tidak valid atau hilang"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Respons dari server tidak valid"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Tidak dapat memuat akun Anda. Coba lagi."
-  },
-  "loginNetworkError": {
-    "message": "Kesalahan jaringan"
-  },
-  "twoFaToken": {
-    "message": "Token 2FA"
+  "blockedServersModalButton": {
+    "message": "Lanjutkan"
   }
 }

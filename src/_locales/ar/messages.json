@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "ترقية"
   },
-  "signUp": {
-    "message": "التسجيل"
-  },
   "login": {
     "message": "تسجيل الدخول"
-  },
-  "continueText": {
-    "message": "أو الاستمرار بدون حساب"
-  },
-  "username": {
-    "message": "اسم المستخدم"
-  },
-  "password": {
-    "message": "كلمة المرور"
-  },
-  "loading": {
-    "message": "جاري التحميل..."
-  },
-  "resetPassword": {
-    "message": "إعادة تعيين كلمة المرور"
   },
   "primaryApiBlockedPart1": {
     "message": "النطاق الرئيسي محظور. يُستخدم "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "غير متصل"
   },
-  "goToOptionsPage": {
-    "message": "انتقل إلى صفحة الخيارات"
-  },
   "goToLocationsPage": {
     "message": "انتقل إلى صفحة المواقع"
-  },
-  "upgradeText1": {
-    "message": "تحديث"
-  },
-  "upgradeText2": {
-    "message": "لعرض المزيد من المواقع وسرعات أعلى"
-  },
-  "menu": {
-    "message": "القائمة"
   },
   "account": {
     "message": "الحساب"
@@ -74,23 +44,11 @@
   "options": {
     "message": "الخيارات"
   },
-  "contactUs": {
-    "message": "تواصل معنا"
-  },
-  "email": {
-    "message": "البريد الإلكتروني"
-  },
-  "plan": {
-    "message": "الخطة"
-  },
   "premium": {
     "message": "المميزة"
   },
   "free": {
     "message": "المجانية"
-  },
-  "editInfo": {
-    "message": "تعديل المعلومات"
   },
   "logout": {
     "message": "تسجيل الخروج"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "المواقع"
-  },
-  "reviewModalTitle": {
-    "message": "اترك مراجعة من 5 نجوم لفتح هذا الموقع"
   },
   "shareModalTitle": {
     "message": "شارك 1VPN لفتح هذا الموقع"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "تيليجرام"
   },
-  "upgradeLocation": {
-    "message": "حدث البرنامج للوصول إلى هذا الموقع"
-  },
   "installSuccess": {
     "message": "تم تثبيت 1VPN بنجاح"
   },
   "installInstructions": {
     "message": "انقر على أيقونة اللغز بجانب شريط العنوان. ثم انقر على أيقونة الدبوس لتثبيت الإضافة."
   },
-  "tryOurAndroidApp": {
-    "message": "جرّب تطبيق أندرويد الخاص بنا"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "امسح رمز الاستجابة السريعة أو انقر على الزر أدناه لتنزيل تطبيق أندرويد الخاص بنا."
-  },
   "scanOrClickQRCode": {
     "message": "امسح أو انقر على رمز الاستجابة السريعة"
-  },
-  "downloadApp": {
-    "message": "تحميل التطبيق"
-  },
-  "save33Percent": {
-    "message": "وفر 33%"
-  },
-  "deal": {
-    "message": "عرض"
-  },
-  "january": {
-    "message": "يناير"
-  },
-  "february": {
-    "message": "فبراير"
-  },
-  "march": {
-    "message": "مارس"
-  },
-  "april": {
-    "message": "أبريل"
-  },
-  "may": {
-    "message": "مايو"
-  },
-  "june": {
-    "message": "يونيو"
-  },
-  "july": {
-    "message": "يوليو"
-  },
-  "august": {
-    "message": "أغسطس"
-  },
-  "september": {
-    "message": "سبتمبر"
-  },
-  "october": {
-    "message": "أكتوبر"
-  },
-  "november": {
-    "message": "نوفمبر"
-  },
-  "december": {
-    "message": "ديسمبر"
-  },
-  "upgradeModalText": {
-    "message": "على الخطة السنوية. افتح المزيد من المواقع وسرعات أسرع مع ضمان استرداد لمدة 10 أيام."
-  },
-  "claimOffer": {
-    "message": "احصل على العرض"
-  },
-  "until": {
-    "message": "حتى"
-  },
-  "save33OnPremiumUntil": {
-    "message": "وفر 33% على بريميوم حتى"
-  },
-  "save33OnPremium": {
-    "message": "وفر 33% على بريميوم"
-  },
-  "installModalText": {
-    "message": "افتح هذا الموقع من خلال جعل مستخدم آخر يثبت الامتداد باستخدام هذا الرابط:"
   },
   "getAndroidApp": {
     "message": "احصل على تطبيق أندرويد"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "جرّب تطبيق أندرويد"
-  },
-  "get1VPNForAndroid": {
-    "message": "احصل على 1VPN لأندرويد"
   },
   "continueFree": {
     "message": "استمر مجانًا"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "المزيد من مواقع الخوادم"
   },
-  "accessServersWorldwide": {
-    "message": "وصول إلى الخوادم حول العالم"
-  },
   "fasterSpeeds": {
     "message": "سرعات أعلى"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "سرعات إنترنت ثابتة وسريعة"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "ضمان استعادة المال لمدة 10 أيام"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "استرداد كامل إذا لم تكن راضيًا"
-  },
   "cleanerIpAddresses": {
     "message": "عناوين IP أنظف"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "عدد أقل من اختبارات CAPTCHA والمواقع المحجوبة"
-  },
   "choosePlan": {
     "message": "اختر خطتك"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "افتح جميع الميزات مع بريميوم"
   },
   "automatic": {
     "message": "تلقائي"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "مدينة هو تشي منه"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "يرجى إدخال البريد الإلكتروني وكلمة المرور"
+  "blockedServersModalTitle": {
+    "message": "قد تكون بعض الخوادم محجوبة بسبب قيود حكومية. نحن نعمل على حل هذه المشكلة. شكرًا لتفهمكم."
   },
-  "loginInvalidCredentials": {
-    "message": "بيانات اعتماد غير صالحة"
-  },
-  "loginTwoFaRequired": {
-    "message": "الرمز الخاص بـ 2FA مطلوب"
-  },
-  "loginCouldNotReachServers": {
-    "message": "تعذر الاتصال بالخوادم. حاول مرة أخرى لاحقًا."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "رمز 2FA غير صالح أو مفقود"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "استجابة غير صالحة من الخادم"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "تعذر تحميل حسابك. حاول مرة أخرى."
-  },
-  "loginNetworkError": {
-    "message": "خطأ في الشبكة"
-  },
-  "twoFaToken": {
-    "message": "رمز 2FA"
+  "blockedServersModalButton": {
+    "message": "متابعة"
   }
 }

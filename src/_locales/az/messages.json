@@ -8,29 +8,8 @@
   "upgrade": {
     "message": "Yüksəlt"
   },
-  "signUp": {
-    "message": "Hesab yarat"
-  },
   "login": {
     "message": "Daxil ol"
-  },
-  "continueText": {
-    "message": "Və ya hesabsız davam et"
-  },
-  "username": {
-    "message": "İstifadəçi adı"
-  },
-  "password": {
-    "message": "Şifrə"
-  },
-  "twoFaToken": {
-    "message": "2FA kodu"
-  },
-  "loading": {
-    "message": "Yüklənir..."
-  },
-  "resetPassword": {
-    "message": "Şifrəni sıfırla"
   },
   "primaryApiBlockedPart1": {
     "message": "Əsas domen bloklanıb. Ehtiyat olaraq "
@@ -56,20 +35,8 @@
   "disconnected": {
     "message": "Ayrılıb"
   },
-  "goToOptionsPage": {
-    "message": "Parametrlər səhifəsinə keç"
-  },
   "goToLocationsPage": {
     "message": "Məkanlar səhifəsinə keç"
-  },
-  "upgradeText1": {
-    "message": "Yüksəldin"
-  },
-  "upgradeText2": {
-    "message": "daha çox məkan və daha yüksək sürət üçün"
-  },
-  "menu": {
-    "message": "Menyu"
   },
   "account": {
     "message": "Hesab"
@@ -77,23 +44,11 @@
   "options": {
     "message": "Parametrlər"
   },
-  "contactUs": {
-    "message": "Bizimlə əlaqə"
-  },
-  "email": {
-    "message": "E-poçt"
-  },
-  "plan": {
-    "message": "Plan"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Pulsuz"
-  },
-  "editInfo": {
-    "message": "Məlumatları redaktə et"
   },
   "logout": {
     "message": "Çıxış"
@@ -112,9 +67,6 @@
   },
   "locations": {
     "message": "Məkanlar"
-  },
-  "reviewModalTitle": {
-    "message": "Bu məkanı açmaq üçün 5 ulduzlu rəy yazın"
   },
   "shareModalTitle": {
     "message": "Bu məkanı açmaq üçün 1VPN-i paylaşın"
@@ -140,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Bu məkana giriş üçün yüksəldin"
-  },
   "installSuccess": {
     "message": "1VPN uğurla quraşdırıldı"
   },
   "installInstructions": {
     "message": "Ünvan sətrinin yanındakı pazl ikonuna klikləyin. Sonra genişləndirməni bərkitmək üçün sancaq ikonuna klikləyin."
   },
-  "tryOurAndroidApp": {
-    "message": "Android tətbiqimizi sınayın"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Android tətbiqimizi yükləmək üçün QR kodu skan edin və ya aşağıdakı düyməyə klikləyin."
-  },
   "scanOrClickQRCode": {
     "message": "QR kodu skan edin və ya klikləyin"
-  },
-  "downloadApp": {
-    "message": "Tətbiqi yüklə"
-  },
-  "deal": {
-    "message": "Təklif"
-  },
-  "january": {
-    "message": "Yanvar"
-  },
-  "february": {
-    "message": "Fevral"
-  },
-  "march": {
-    "message": "Mart"
-  },
-  "april": {
-    "message": "Aprel"
-  },
-  "may": {
-    "message": "May"
-  },
-  "june": {
-    "message": "İyun"
-  },
-  "july": {
-    "message": "İyul"
-  },
-  "august": {
-    "message": "Avqust"
-  },
-  "september": {
-    "message": "Sentyabr"
-  },
-  "october": {
-    "message": "Oktyabr"
-  },
-  "november": {
-    "message": "Noyabr"
-  },
-  "december": {
-    "message": "Dekabr"
-  },
-  "upgradeModalText": {
-    "message": "illik planda. 10 günlük pul geri qaytarma zəmanəti ilə daha çox məkan və daha yüksək sürət əldə edin."
-  },
-  "claimOffer": {
-    "message": "Təklifi əldə et"
-  },
-  "until": {
-    "message": "qədər"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Premium-da 33% endirim, son tarix:"
-  },
-  "save33OnPremium": {
-    "message": "Premium-da 33% endirim"
-  },
-  "save33Percent": {
-    "message": "33% endirim"
-  },
-  "installModalText": {
-    "message": "Bu məkanı açmaq üçün başqa bir istifadəçinin bu keçidlə genişləndirməni quraşdırmasını təmin edin:"
   },
   "getAndroidApp": {
     "message": "Android tətbiqini əldə et"
@@ -235,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Android tətbiqini sına"
-  },
-  "get1VPNForAndroid": {
-    "message": "Android üçün 1VPN əldə et"
   },
   "continueFree": {
     "message": "Pulsuz davam et"
@@ -257,32 +134,17 @@
   "moreServerLocations": {
     "message": "Daha çox server məkanı"
   },
-  "accessServersWorldwide": {
-    "message": "Dünyanın hər yerindəki serverlərə giriş"
-  },
   "fasterSpeeds": {
     "message": "Daha yüksək sürət"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Sabit və sürətli internet"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10 günlük pul geri qaytarma zəmanəti"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Razı qalmasanız, tam geri ödəniş"
-  },
   "cleanerIpAddresses": {
     "message": "Daha təmiz IP ünvanları"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Daha az CAPTCHA və bloklanmış sayt"
-  },
   "choosePlan": {
     "message": "Planınızı seçin"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Premium ilə bütün funksiyaları açın"
   },
   "au": {
     "message": "Avstraliya"
@@ -877,30 +739,6 @@
   },
   "sgn": {
     "message": "Hoşimin"
-  },
-  "loginEnterEmailAndPassword": {
-    "message": "Zəhmət olmasa e-poçt və şifrəni daxil edin"
-  },
-  "loginInvalidCredentials": {
-    "message": "Yanlış giriş məlumatları"
-  },
-  "loginTwoFaRequired": {
-    "message": "2FA kodu tələb olunur"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Serverlərə qoşulmaq mümkün olmadı. Daha sonra yenidən cəhd edin."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "2FA kodu yanlışdır və ya daxil edilməyib"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Serverdən yanlış cavab"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Hesabınızı yükləmək mümkün olmadı. Yenidən cəhd edin."
-  },
-  "loginNetworkError": {
-    "message": "Şəbəkə xətası"
   },
   "automatic": {
     "message": "Avtomatik"

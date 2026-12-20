@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Actualizar"
   },
-  "signUp": {
-    "message": "Registrarse"
-  },
   "login": {
     "message": "Iniciar sesión"
-  },
-  "continueText": {
-    "message": "O continuar sin cuenta"
-  },
-  "username": {
-    "message": "Nombre de usuario"
-  },
-  "password": {
-    "message": "Contraseña"
-  },
-  "loading": {
-    "message": "Cargando..."
-  },
-  "resetPassword": {
-    "message": "Restablecer contraseña"
   },
   "primaryApiBlockedPart1": {
     "message": "El dominio principal está bloqueado. Se utiliza "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Desconectado"
   },
-  "goToOptionsPage": {
-    "message": "Ir a la página de opciones"
-  },
   "goToLocationsPage": {
     "message": "Ir a la página de ubicaciones"
-  },
-  "upgradeText1": {
-    "message": "Actualizar"
-  },
-  "upgradeText2": {
-    "message": "para más ubicaciones y velocidades más altas"
-  },
-  "menu": {
-    "message": "Menú"
   },
   "account": {
     "message": "Cuenta"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Opciones"
   },
-  "contactUs": {
-    "message": "Contáctenos"
-  },
-  "email": {
-    "message": "Correo electrónico"
-  },
-  "plan": {
-    "message": "Plan"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Gratis"
-  },
-  "editInfo": {
-    "message": "Editar información"
   },
   "logout": {
     "message": "Cerrar sesión"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Ubicaciones"
-  },
-  "reviewModalTitle": {
-    "message": "Deja una reseña de 5 estrellas para desbloquear esta ubicación"
   },
   "shareModalTitle": {
     "message": "Comparte 1VPN para desbloquear esta ubicación"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Actualice para acceder a esta ubicación"
-  },
   "installSuccess": {
     "message": "1VPN se ha instalado correctamente"
   },
   "installInstructions": {
     "message": "Haz clic en el ícono de rompecabezas junto a la barra de direcciones. Luego, haz clic en el ícono de chincheta para anclar la extensión."
   },
-  "tryOurAndroidApp": {
-    "message": "Prueba la app de Android"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Escanea el código QR o haz clic en el botón para descargar la app."
-  },
   "scanOrClickQRCode": {
     "message": "Escanea o haz clic en el código QR"
-  },
-  "downloadApp": {
-    "message": "Descargar aplicación"
-  },
-  "save33Percent": {
-    "message": "Ahorra 33%"
-  },
-  "deal": {
-    "message": "Oferta"
-  },
-  "january": {
-    "message": "Enero"
-  },
-  "february": {
-    "message": "Febrero"
-  },
-  "march": {
-    "message": "Marzo"
-  },
-  "april": {
-    "message": "Abril"
-  },
-  "may": {
-    "message": "Mayo"
-  },
-  "june": {
-    "message": "Junio"
-  },
-  "july": {
-    "message": "Julio"
-  },
-  "august": {
-    "message": "Agosto"
-  },
-  "september": {
-    "message": "Septiembre"
-  },
-  "october": {
-    "message": "Octubre"
-  },
-  "november": {
-    "message": "Noviembre"
-  },
-  "december": {
-    "message": "Diciembre"
-  },
-  "upgradeModalText": {
-    "message": "en el plan anual. Desbloquea más ubicaciones y mayor velocidad con garantía de reembolso de 10 días."
-  },
-  "claimOffer": {
-    "message": "Reclamar oferta"
-  },
-  "until": {
-    "message": "hasta"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Ahorra 33% en premium hasta"
-  },
-  "save33OnPremium": {
-    "message": "Ahorra 33% en Premium"
-  },
-  "installModalText": {
-    "message": "Desbloquea esta ubicación haciendo que otro usuario instale la extensión con este enlace:"
   },
   "getAndroidApp": {
     "message": "Obtener app para Android"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Probar app para Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Obtener 1VPN para Android"
   },
   "continueFree": {
     "message": "Continuar gratis"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "Más ubicaciones de servidores"
   },
-  "accessServersWorldwide": {
-    "message": "Accede a servidores en todo el mundo"
-  },
   "fasterSpeeds": {
     "message": "Velocidades más rápidas"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Velocidades de internet rápidas y estables"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "Garantía de devolución de 10 días"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Reembolso completo si no estás satisfecho"
-  },
   "cleanerIpAddresses": {
     "message": "Direcciones IP más limpias"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Menos CAPTCHAs y sitios bloqueados"
-  },
   "choosePlan": {
     "message": "Elige tu plan"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Desbloquea todas las funciones con Premium"
   },
   "automatic": {
     "message": "Automático"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "Ciudad Ho Chi Minh"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Introduce tu correo electrónico y contraseña"
+  "blockedServersModalTitle": {
+    "message": "Es posible que algunos servidores estén bloqueados debido a restricciones gubernamentales. Estamos trabajando para resolver este problema. Gracias por tu comprensión."
   },
-  "loginInvalidCredentials": {
-    "message": "Credenciales inválidas"
-  },
-  "loginTwoFaRequired": {
-    "message": "Se requiere código 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "No se pudo conectar con los servidores. Inténtalo de nuevo más tarde."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Token 2FA inválido o ausente"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Respuesta inválida del servidor"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "No se pudo cargar tu cuenta. Inténtalo de nuevo."
-  },
-  "loginNetworkError": {
-    "message": "Error de red"
-  },
-  "twoFaToken": {
-    "message": "Token de 2FA"
+  "blockedServersModalButton": {
+    "message": "Continuar"
   }
 }

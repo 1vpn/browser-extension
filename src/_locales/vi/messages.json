@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Nâng cấp"
   },
-  "signUp": {
-    "message": "Đăng ký"
-  },
   "login": {
     "message": "Đăng nhập"
-  },
-  "continueText": {
-    "message": "Hoặc tiếp tục không cần tài khoản"
-  },
-  "username": {
-    "message": "Tên người dùng"
-  },
-  "password": {
-    "message": "Mật khẩu"
-  },
-  "loading": {
-    "message": "Đang tải..."
-  },
-  "resetPassword": {
-    "message": "Đặt lại mật khẩu"
   },
   "primaryApiBlockedPart1": {
     "message": "Tên miền chính bị chặn. Đang dùng "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Đã ngắt kết nối"
   },
-  "goToOptionsPage": {
-    "message": "Đi tới Trang Tùy chọn"
-  },
   "goToLocationsPage": {
     "message": "Đi tới Trang Địa điểm"
-  },
-  "upgradeText1": {
-    "message": "Nâng cấp"
-  },
-  "upgradeText2": {
-    "message": "để có thêm nhiều địa điểm và có tốc độ nhanh hơn"
-  },
-  "menu": {
-    "message": "Menu"
   },
   "account": {
     "message": "Tài khoản"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Tùy chọn"
   },
-  "contactUs": {
-    "message": "Liên hệ với chúng tôi"
-  },
-  "email": {
-    "message": "Email"
-  },
-  "plan": {
-    "message": "Gói"
-  },
   "premium": {
     "message": "Cao cấp"
   },
   "free": {
     "message": "Miễn phí"
-  },
-  "editInfo": {
-    "message": "Chỉnh sửa thông tin"
   },
   "logout": {
     "message": "Đăng xuất"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Địa điểm"
-  },
-  "reviewModalTitle": {
-    "message": "Để lại đánh giá 5 sao để mở khóa vị trí này"
   },
   "shareModalTitle": {
     "message": "Chia sẻ 1VPN để mở khóa vị trí này"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Hãy nâng cấp để truy cập địa điểm này"
-  },
   "installSuccess": {
     "message": "1VPN đã được cài đặt thành công"
   },
   "installInstructions": {
     "message": "Nhấp vào biểu tượng mảnh ghép bên cạnh thanh địa chỉ. Sau đó, nhấp vào biểu tượng ghim để ghim tiện ích."
   },
-  "tryOurAndroidApp": {
-    "message": "Thử app Android"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Quét mã QR hoặc nhấp vào nút bên dưới để tải ứng dụng Android của chúng tôi."
-  },
   "scanOrClickQRCode": {
     "message": "Quét hoặc nhấp vào mã QR"
-  },
-  "downloadApp": {
-    "message": "Tải ứng dụng"
-  },
-  "save33Percent": {
-    "message": "Tiết kiệm 33%"
-  },
-  "deal": {
-    "message": "Ưu đãi"
-  },
-  "january": {
-    "message": "Tháng Một"
-  },
-  "february": {
-    "message": "Tháng Hai"
-  },
-  "march": {
-    "message": "Tháng Ba"
-  },
-  "april": {
-    "message": "Tháng Tư"
-  },
-  "may": {
-    "message": "Tháng Năm"
-  },
-  "june": {
-    "message": "Tháng Sáu"
-  },
-  "july": {
-    "message": "Tháng Bảy"
-  },
-  "august": {
-    "message": "Tháng Tám"
-  },
-  "september": {
-    "message": "Tháng Chín"
-  },
-  "october": {
-    "message": "Tháng Mười"
-  },
-  "november": {
-    "message": "Tháng Mười Một"
-  },
-  "december": {
-    "message": "Tháng Mười Hai"
-  },
-  "upgradeModalText": {
-    "message": "trong gói năm. Mở khóa nhiều vị trí và tốc độ nhanh hơn với đảm bảo hoàn tiền 10 ngày."
-  },
-  "claimOffer": {
-    "message": "Nhận ưu đãi"
-  },
-  "until": {
-    "message": "Đến"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Tiết kiệm 33% cho premium đến"
-  },
-  "save33OnPremium": {
-    "message": "Tiết kiệm 33% cho Premium"
-  },
-  "installModalText": {
-    "message": "Mở khóa vị trí này bằng cách nhờ người dùng khác cài tiện ích bằng liên kết này:"
   },
   "getAndroidApp": {
     "message": "Tải ứng dụng Android"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Thử ứng dụng Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Tải 1VPN cho Android"
   },
   "continueFree": {
     "message": "Tiếp tục miễn phí"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "Nhiều vị trí máy chủ hơn"
   },
-  "accessServersWorldwide": {
-    "message": "Truy cập máy chủ trên toàn thế giới"
-  },
   "fasterSpeeds": {
     "message": "Tốc độ nhanh hơn"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Tốc độ internet ổn định và nhanh"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "Đảm bảo hoàn tiền trong 10 ngày"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Hoàn tiền đầy đủ nếu không hài lòng"
-  },
   "cleanerIpAddresses": {
     "message": "Địa chỉ IP sạch hơn"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Ít CAPTCHA và trang web bị chặn hơn"
-  },
   "choosePlan": {
     "message": "Chọn gói của bạn"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Mở khóa mọi tính năng với Premium"
   },
   "automatic": {
     "message": "Tự động"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "Thành phố Hồ Chí Minh"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Vui lòng nhập email và mật khẩu"
+  "blockedServersModalTitle": {
+    "message": "Một số máy chủ có thể bị chặn do các hạn chế của chính phủ. Chúng tôi đang nỗ lực khắc phục sự cố này. Cảm ơn bạn đã thông cảm."
   },
-  "loginInvalidCredentials": {
-    "message": "Thông tin đăng nhập không hợp lệ"
-  },
-  "loginTwoFaRequired": {
-    "message": "Cần mã 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Không thể kết nối tới máy chủ. Vui lòng thử lại sau."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Mã thông báo 2FA không hợp lệ hoặc bị thiếu"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Phản hồi không hợp lệ từ máy chủ"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Không thể tải tài khoản của bạn. Vui lòng thử lại."
-  },
-  "loginNetworkError": {
-    "message": "Lỗi mạng"
-  },
-  "twoFaToken": {
-    "message": "Mã thông báo 2FA"
+  "blockedServersModalButton": {
+    "message": "Tiếp tục"
   }
 }

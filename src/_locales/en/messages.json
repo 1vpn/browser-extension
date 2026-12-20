@@ -8,29 +8,8 @@
   "upgrade": {
     "message": "Upgrade"
   },
-  "signUp": {
-    "message": "Create Account"
-  },
   "login": {
     "message": "Login"
-  },
-  "continueText": {
-    "message": "Or continue without account"
-  },
-  "username": {
-    "message": "Username"
-  },
-  "password": {
-    "message": "Password"
-  },
-  "twoFaToken": {
-    "message": "2FA token"
-  },
-  "loading": {
-    "message": "Loading..."
-  },
-  "resetPassword": {
-    "message": "Reset Password"
   },
   "primaryApiBlockedPart1": {
     "message": "Main domain is blocked. Using "
@@ -56,20 +35,8 @@
   "disconnected": {
     "message": "Disconnected"
   },
-  "goToOptionsPage": {
-    "message": "Go to Options Page"
-  },
   "goToLocationsPage": {
     "message": "Go to Locations Page"
-  },
-  "upgradeText1": {
-    "message": "Upgrade"
-  },
-  "upgradeText2": {
-    "message": "for More Locations and Faster Speeds"
-  },
-  "menu": {
-    "message": "Menu"
   },
   "account": {
     "message": "Account"
@@ -77,23 +44,11 @@
   "options": {
     "message": "Options"
   },
-  "contactUs": {
-    "message": "Contact Us"
-  },
-  "email": {
-    "message": "Email"
-  },
-  "plan": {
-    "message": "Plan"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Free"
-  },
-  "editInfo": {
-    "message": "Edit Info"
   },
   "logout": {
     "message": "Logout"
@@ -112,9 +67,6 @@
   },
   "locations": {
     "message": "Locations"
-  },
-  "reviewModalTitle": {
-    "message": "Leave 5-Star Review To Unlock This Location"
   },
   "shareModalTitle": {
     "message": "Share 1VPN to Unlock This Location"
@@ -140,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Upgrade to access this location"
-  },
   "installSuccess": {
     "message": "1VPN Has Been Successfully Installed"
   },
   "installInstructions": {
     "message": "Click on the puzzle icon next to the address bar. Then click on the pushpin icon to pin the Extension."
   },
-  "tryOurAndroidApp": {
-    "message": "Try Our Android App"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Scan the QR code or click the button below to download our Android app."
-  },
   "scanOrClickQRCode": {
     "message": "Scan or click the QR code"
-  },
-  "downloadApp": {
-    "message": "Download App"
-  },
-  "deal": {
-    "message": "Deal"
-  },
-  "january": {
-    "message": "January"
-  },
-  "february": {
-    "message": "February"
-  },
-  "march": {
-    "message": "March"
-  },
-  "april": {
-    "message": "April"
-  },
-  "may": {
-    "message": "May"
-  },
-  "june": {
-    "message": "June"
-  },
-  "july": {
-    "message": "July"
-  },
-  "august": {
-    "message": "August"
-  },
-  "september": {
-    "message": "September"
-  },
-  "october": {
-    "message": "October"
-  },
-  "november": {
-    "message": "November"
-  },
-  "december": {
-    "message": "December"
-  },
-  "upgradeModalText": {
-    "message": "on the annual Plan. Unlock more locations and faster speeds with 10 day money-back guarantee."
-  },
-  "claimOffer": {
-    "message": "Claim Offer"
-  },
-  "until": {
-    "message": "until"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Save 33% on premium until"
-  },
-  "save33OnPremium": {
-    "message": "Save 33% on Premium"
-  },
-  "save33Percent": {
-    "message": "Save 33%"
-  },
-  "installModalText": {
-    "message": "Unlock this location by getting another user to install the extension using this link:"
   },
   "getAndroidApp": {
     "message": "Get Android App"
@@ -235,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Try Android App"
-  },
-  "get1VPNForAndroid": {
-    "message": "Get 1VPN for Android"
   },
   "continueFree": {
     "message": "Continue Free"
@@ -257,32 +134,17 @@
   "moreServerLocations": {
     "message": "More Server Locations"
   },
-  "accessServersWorldwide": {
-    "message": "Access servers worldwide"
-  },
   "fasterSpeeds": {
     "message": "Faster Speeds"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Consistent and fast internet speeds"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10-Day Money-Back Guarantee"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Full refund if not satisfied"
-  },
   "cleanerIpAddresses": {
     "message": "Cleaner IP Addresses"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Fewer CAPTCHAs and blocked sites"
-  },
   "choosePlan": {
     "message": "Choose Your Plan"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Unlock all features with premium"
   },
   "au": {
     "message": "Australia"
@@ -877,30 +739,6 @@
   },
   "sgn": {
     "message": "Ho Chi Minh City"
-  },
-  "loginEnterEmailAndPassword": {
-    "message": "Please enter email and password"
-  },
-  "loginInvalidCredentials": {
-    "message": "Invalid credentials"
-  },
-  "loginTwoFaRequired": {
-    "message": "2FA code required"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Could not reach servers. Try again later."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Invalid or missing 2FA token"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Invalid response from server"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Could not load your account. Try again."
-  },
-  "loginNetworkError": {
-    "message": "Network error"
   },
   "automatic": {
     "message": "Automatic"

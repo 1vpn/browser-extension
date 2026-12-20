@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Обновить"
   },
-  "signUp": {
-    "message": "Регистр"
-  },
   "login": {
     "message": "Войти"
-  },
-  "continueText": {
-    "message": "Или продолжить без учетной записи"
-  },
-  "username": {
-    "message": "Имя пользователя"
-  },
-  "password": {
-    "message": "Пароль"
-  },
-  "loading": {
-    "message": "Загрузка..."
-  },
-  "resetPassword": {
-    "message": "Сбросить пароль"
   },
   "primaryApiBlockedPart1": {
     "message": "Основной домен заблокирован. Используется "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Отключено"
   },
-  "goToOptionsPage": {
-    "message": "Перейти на страницу опций"
-  },
   "goToLocationsPage": {
     "message": "Перейти на страницу местоположений"
-  },
-  "upgradeText1": {
-    "message": "Обновить"
-  },
-  "upgradeText2": {
-    "message": "для большего количества местоположений и повышения скорости"
-  },
-  "menu": {
-    "message": "Меню"
   },
   "account": {
     "message": "Учетная запись"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Опции"
   },
-  "contactUs": {
-    "message": "Свяжитесь с нами"
-  },
-  "email": {
-    "message": "Электронная почта"
-  },
-  "plan": {
-    "message": "План"
-  },
   "premium": {
     "message": "Премиум"
   },
   "free": {
     "message": "Бесплатный"
-  },
-  "editInfo": {
-    "message": "Редактировать информацию"
   },
   "logout": {
     "message": "Выйти"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Местоположения"
-  },
-  "reviewModalTitle": {
-    "message": "Оставьте 5-звёздочный отзыв, чтобы разблокировать это местоположение"
   },
   "shareModalTitle": {
     "message": "Поделитесь 1VPN, чтобы разблокировать это местоположение"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Телеграм"
   },
-  "upgradeLocation": {
-    "message": "Для доступа к местоположению обновите план"
-  },
   "installSuccess": {
     "message": "1VPN успешно установлен"
   },
   "installInstructions": {
     "message": "Нажмите на значок пазла рядом со строкой адреса. Затем нажмите на значок булавки, чтобы закрепить расширение."
   },
-  "tryOurAndroidApp": {
-    "message": "Попробуйте Android-приложение"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Сканируйте QR-код или нажмите кнопку для загрузки."
-  },
   "scanOrClickQRCode": {
     "message": "Сканируйте или нажмите на QR-код"
-  },
-  "downloadApp": {
-    "message": "Скачать приложение"
-  },
-  "save33Percent": {
-    "message": "Экономьте 33%"
-  },
-  "deal": {
-    "message": "Предложение"
-  },
-  "january": {
-    "message": "Январь"
-  },
-  "february": {
-    "message": "Февраль"
-  },
-  "march": {
-    "message": "Март"
-  },
-  "april": {
-    "message": "Апрель"
-  },
-  "may": {
-    "message": "Май"
-  },
-  "june": {
-    "message": "Июнь"
-  },
-  "july": {
-    "message": "Июль"
-  },
-  "august": {
-    "message": "Август"
-  },
-  "september": {
-    "message": "Сентябрь"
-  },
-  "october": {
-    "message": "Октябрь"
-  },
-  "november": {
-    "message": "Ноябрь"
-  },
-  "december": {
-    "message": "Декабрь"
-  },
-  "upgradeModalText": {
-    "message": "на годовом плане. Разблокируйте больше локаций и более высокую скорость с 10-дневной гарантией возврата."
-  },
-  "claimOffer": {
-    "message": "Получить предложение"
-  },
-  "until": {
-    "message": "До"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Экономьте 33% на премиум до"
-  },
-  "save33OnPremium": {
-    "message": "Экономьте 33% на Премиум"
-  },
-  "installModalText": {
-    "message": "Разблокируйте это местоположение, попросив другого пользователя установить расширение по этой ссылке:"
   },
   "getAndroidApp": {
     "message": "Android приложение"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Попробовать приложение для Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Скачать 1VPN для Android"
   },
   "continueFree": {
     "message": "Продолжить бесплатно"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "Больше локаций серверов"
   },
-  "accessServersWorldwide": {
-    "message": "Доступ к серверам по всему миру"
-  },
   "fasterSpeeds": {
     "message": "Более высокая скорость"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Стабильная и быстрая скорость интернета"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10 дней возврата ден"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Полный возврат если не понравится"
-  },
   "cleanerIpAddresses": {
     "message": "Более чистые IP-адреса"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Меньше капч и заблокированных сайтов"
-  },
   "choosePlan": {
     "message": "Выберите свой план"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Разблокируйте все функции с Премиум"
   },
   "automatic": {
     "message": "Автоматически"
@@ -889,33 +754,6 @@
   },
   "sgn": {
     "message": "Хошимин"
-  },
-  "loginEnterEmailAndPassword": {
-    "message": "Пожалуйста, введите адрес электронной почты и пароль"
-  },
-  "loginInvalidCredentials": {
-    "message": "Неверные учетные данные"
-  },
-  "loginTwoFaRequired": {
-    "message": "Требуется код 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Не удалось подключиться к серверам. Повторите попытку позже."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Неверный или отсутствующий токен 2FA"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Неверный ответ от сервера"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Не удалось загрузить ваш аккаунт. Попробуйте еще раз."
-  },
-  "loginNetworkError": {
-    "message": "Ошибка сети"
-  },
-  "twoFaToken": {
-    "message": "Токен 2FA"
   },
   "blockedServersModalTitle": {
     "message": "Некоторые серверы могут быть заблокированы в России из-за государственных ограничений. Мы работаем над решением этой проблемы. Спасибо за понимание"

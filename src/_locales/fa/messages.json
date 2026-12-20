@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "ارتقاء"
   },
-  "signUp": {
-    "message": "ثبت نام"
-  },
   "login": {
     "message": "ورود"
-  },
-  "continueText": {
-    "message": "یا بدون حساب کاربری ادامه دهید"
-  },
-  "username": {
-    "message": "نام کاربری"
-  },
-  "password": {
-    "message": "کلمه عبور"
-  },
-  "loading": {
-    "message": "در حال بارگذاری..."
-  },
-  "resetPassword": {
-    "message": "بازنشانی رمز عبور"
   },
   "primaryApiBlockedPart1": {
     "message": "دامنه اصلی مسدود است. از "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "اتصال قطع شده"
   },
-  "goToOptionsPage": {
-    "message": "رفتن به صفحه تنظیمات"
-  },
   "goToLocationsPage": {
     "message": "رفتن به صفحه موقعیت‌های مکانی"
-  },
-  "upgradeText1": {
-    "message": "ارتقا"
-  },
-  "upgradeText2": {
-    "message": "برای دسترسی به موقعیت‌های مکانی بیشتر و سرعت بالاتر"
-  },
-  "menu": {
-    "message": "منو"
   },
   "account": {
     "message": "حساب کاربری"
@@ -74,23 +44,11 @@
   "options": {
     "message": "تنظیمات"
   },
-  "contactUs": {
-    "message": "تماس با ما"
-  },
-  "email": {
-    "message": "ایمیل"
-  },
-  "plan": {
-    "message": "طرح"
-  },
   "premium": {
     "message": "عضویت ویژه"
   },
   "free": {
     "message": "رایگان"
-  },
-  "editInfo": {
-    "message": "ویرایش اطلاعات"
   },
   "logout": {
     "message": "خروج"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "موقعیت‌های مکانی"
-  },
-  "reviewModalTitle": {
-    "message": "برای باز کردن این مکان، یک نظر ۵ ستاره بگذارید"
   },
   "shareModalTitle": {
     "message": "برای باز کردن این مکان، 1VPN را به اشتراک بگذارید"
@@ -137,80 +92,8 @@
   "telegram": {
     "message": "تلگرام"
   },
-  "upgradeLocation": {
-    "message": "برای دسترسی به این موقعیت مکانی می‌بایست عضویت خود را ارتقا دهید"
-  },
-  "tryOurAndroidApp": {
-    "message": "برنامه اندروید ما را امتحان کنید"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "کد QR را اسکن کنید یا روی دکمه زیر کلیک کنید تا برنامه اندروید ما را دانلود کنید."
-  },
   "scanOrClickQRCode": {
     "message": "کد QR را اسکن یا کلیک کنید"
-  },
-  "downloadApp": {
-    "message": "دانلود برنامه"
-  },
-  "save33Percent": {
-    "message": "۳۳٪ صرفه‌جویی"
-  },
-  "deal": {
-    "message": "پیشنهاد"
-  },
-  "january": {
-    "message": "ژانویه"
-  },
-  "february": {
-    "message": "فوریه"
-  },
-  "march": {
-    "message": "مارس"
-  },
-  "april": {
-    "message": "آوریل"
-  },
-  "may": {
-    "message": "مه"
-  },
-  "june": {
-    "message": "ژوئن"
-  },
-  "july": {
-    "message": "ژوئیه"
-  },
-  "august": {
-    "message": "اوت"
-  },
-  "september": {
-    "message": "سپتامبر"
-  },
-  "october": {
-    "message": "اکتبر"
-  },
-  "november": {
-    "message": "نوامبر"
-  },
-  "december": {
-    "message": "دسامبر"
-  },
-  "upgradeModalText": {
-    "message": "روی طرح سالانه. مکان‌های بیشتر و سرعت بالاتر با ضمانت بازگشت ۱۰ روزه."
-  },
-  "claimOffer": {
-    "message": "دریافت پیشنهاد"
-  },
-  "until": {
-    "message": "تا"
-  },
-  "save33OnPremiumUntil": {
-    "message": "۳۳٪ صرفه‌جویی روی پریمیوم تا"
-  },
-  "save33OnPremium": {
-    "message": "۳۳٪ صرفه‌جویی روی پریمیوم"
-  },
-  "installModalText": {
-    "message": "این موقعیت را با درخواست از کاربر دیگری برای نصب افزونه با این لینک باز کنید:"
   },
   "getAndroidApp": {
     "message": "دریافت اپ اندروید"
@@ -226,9 +109,6 @@
   },
   "tryAndroidApp": {
     "message": "امتحان اپ اندروید"
-  },
-  "get1VPNForAndroid": {
-    "message": "دریافت 1VPN برای اندروید"
   },
   "continueFree": {
     "message": "ادامه رایگان"
@@ -248,32 +128,17 @@
   "moreServerLocations": {
     "message": "موقعیت‌های سرور بیشتر"
   },
-  "accessServersWorldwide": {
-    "message": "دسترسی به سرورها در سراسر جهان"
-  },
   "fasterSpeeds": {
     "message": "سرعت‌های بالاتر"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "سرعت اینترنت پایدار و سریع"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "ضمانت ۱۰ روزه بازگشت وجه"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "در صورت نارضایتی بازگشت کامل وجه"
-  },
   "cleanerIpAddresses": {
     "message": "آدرس‌های IP تمیزتر"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "کپچا و سایت‌های مسدود کمتر"
-  },
   "choosePlan": {
     "message": "طرح خود را انتخاب کنید"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "باز کردن همه قابلیت‌ها با پرمیوم"
   },
   "automatic": {
     "message": "خودکار"
@@ -883,33 +748,6 @@
   },
   "sgn": {
     "message": "هوشی‌مین"
-  },
-  "loginEnterEmailAndPassword": {
-    "message": "لطفا ایمیل و رمز عبور را وارد کنید"
-  },
-  "loginInvalidCredentials": {
-    "message": "اعتبارنامه نامعتبر"
-  },
-  "loginTwoFaRequired": {
-    "message": "کد 2FA لازم است"
-  },
-  "loginCouldNotReachServers": {
-    "message": "امکان اتصال به سرورها وجود ندارد. لطفا بعدا دوباره تلاش کنید."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "توکن 2FA نامعتبر یا مفقود است"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "پاسخ نامعتبر از سرور"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "امکان بارگذاری حساب شما وجود ندارد. لطفا دوباره تلاش کنید."
-  },
-  "loginNetworkError": {
-    "message": "خطای شبکه"
-  },
-  "twoFaToken": {
-    "message": "توکن 2FA"
   },
   "installSuccess": {
     "message": "1VPN با موفقیت نصب شد"

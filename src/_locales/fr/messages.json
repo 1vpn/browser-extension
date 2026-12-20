@@ -8,29 +8,8 @@
   "upgrade": {
     "message": "Passer au Premium"
   },
-  "signUp": {
-    "message": "Créer un compte"
-  },
   "login": {
     "message": "Connexion"
-  },
-  "continueText": {
-    "message": "Ou continuer sans compte"
-  },
-  "username": {
-    "message": "Nom d'utilisateur"
-  },
-  "password": {
-    "message": "Mot de passe"
-  },
-  "twoFaToken": {
-    "message": "Jeton 2FA"
-  },
-  "loading": {
-    "message": "Chargement..."
-  },
-  "resetPassword": {
-    "message": "Réinitialiser le mot de passe"
   },
   "primaryApiBlockedPart1": {
     "message": "Le domaine principal est bloqué. Nous utilisons "
@@ -56,20 +35,8 @@
   "disconnected": {
     "message": "Déconnecté"
   },
-  "goToOptionsPage": {
-    "message": "Aller à la page Options"
-  },
   "goToLocationsPage": {
     "message": "Aller à la page des emplacements"
-  },
-  "upgradeText1": {
-    "message": "Passer au Premium"
-  },
-  "upgradeText2": {
-    "message": "pour plus d'emplacements et des vitesses plus rapides"
-  },
-  "menu": {
-    "message": "Menu"
   },
   "account": {
     "message": "Compte"
@@ -77,23 +44,11 @@
   "options": {
     "message": "Options"
   },
-  "contactUs": {
-    "message": "Nous contacter"
-  },
-  "email": {
-    "message": "Email"
-  },
-  "plan": {
-    "message": "Forfait"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Gratuit"
-  },
-  "editInfo": {
-    "message": "Modifier les informations"
   },
   "logout": {
     "message": "Déconnexion"
@@ -112,9 +67,6 @@
   },
   "locations": {
     "message": "Emplacements"
-  },
-  "reviewModalTitle": {
-    "message": "Laisser un avis 5 étoiles pour débloquer cet emplacement"
   },
   "shareModalTitle": {
     "message": "Partager 1VPN pour débloquer cet emplacement"
@@ -140,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Passer au Premium pour accéder à cet emplacement"
-  },
   "installSuccess": {
     "message": "1VPN a été installé avec succès"
   },
   "installInstructions": {
     "message": "Cliquez sur l'icône puzzle près de la barre d'adresse puis cliquez sur l'épingle pour afficher l'extension."
   },
-  "tryOurAndroidApp": {
-    "message": "Essayer notre application Android"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Scannez le QR code ou cliquez sur le bouton ci-dessous pour télécharger l'application Android."
-  },
   "scanOrClickQRCode": {
     "message": "Scanner ou cliquer sur le QR code"
-  },
-  "downloadApp": {
-    "message": "Télécharger l'application"
-  },
-  "save33Percent": {
-    "message": "Économisez 33 %"
-  },
-  "deal": {
-    "message": "Offre"
-  },
-  "january": {
-    "message": "Janvier"
-  },
-  "february": {
-    "message": "Février"
-  },
-  "march": {
-    "message": "Mars"
-  },
-  "april": {
-    "message": "Avril"
-  },
-  "may": {
-    "message": "Mai"
-  },
-  "june": {
-    "message": "Juin"
-  },
-  "july": {
-    "message": "Juillet"
-  },
-  "august": {
-    "message": "Août"
-  },
-  "september": {
-    "message": "Septembre"
-  },
-  "october": {
-    "message": "Octobre"
-  },
-  "november": {
-    "message": "Novembre"
-  },
-  "december": {
-    "message": "Décembre"
-  },
-  "upgradeModalText": {
-    "message": "sur le forfait annuel. Débloquez plus d'emplacements et des vitesses plus rapides avec garantie de remboursement de 10 jours."
-  },
-  "claimOffer": {
-    "message": "Profiter de l'offre"
-  },
-  "until": {
-    "message": "jusqu'à"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Économisez 33 % sur le premium jusqu'au"
-  },
-  "save33OnPremium": {
-    "message": "Économisez 33 % sur le Premium"
-  },
-  "installModalText": {
-    "message": "Débloquez cet emplacement en faisant installer l'extension par un autre utilisateur via ce lien :"
   },
   "getAndroidApp": {
     "message": "Obtenir l'application Android"
@@ -235,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Essayer l'application Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Obtenir 1VPN pour Android"
   },
   "continueFree": {
     "message": "Continuer gratuitement"
@@ -257,32 +134,17 @@
   "moreServerLocations": {
     "message": "Plus d'emplacements de serveurs"
   },
-  "accessServersWorldwide": {
-    "message": "Accéder aux serveurs dans le monde entier"
-  },
   "fasterSpeeds": {
     "message": "Vitesses plus rapides"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Vitesses internet rapides et stables"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "Remboursement sous 10 jours"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Remboursement complet si non satisfait"
-  },
   "cleanerIpAddresses": {
     "message": "Adresses IP plus propres"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Moins de CAPTCHA et de sites bloqués"
-  },
   "choosePlan": {
     "message": "Choisissez votre forfait"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Débloquez toutes les fonctions avec Premium"
   },
   "automatic": {
     "message": "Automatique"
@@ -893,28 +755,10 @@
   "sgn": {
     "message": "Hô Chi Minh-Ville"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Veuillez entrer votre e-mail et votre mot de passe"
+  "blockedServersModalTitle": {
+    "message": "Certains serveurs peuvent être bloqués en raison de restrictions gouvernementales. Nous travaillons à résoudre ce problème. Merci de votre compréhension."
   },
-  "loginInvalidCredentials": {
-    "message": "Informations d’identification invalides"
-  },
-  "loginTwoFaRequired": {
-    "message": "Code 2FA requis"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Impossible d’atteindre les serveurs. Veuillez réessayer plus tard."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Jeton 2FA invalide ou manquant"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Réponse invalide du serveur"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Impossible de charger votre compte. Veuillez réessayer."
-  },
-  "loginNetworkError": {
-    "message": "Erreur réseau"
+  "blockedServersModalButton": {
+    "message": "Continuer"
   }
 }

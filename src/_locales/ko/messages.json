@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "업그레이드"
   },
-  "signUp": {
-    "message": "회원가입하기"
-  },
   "login": {
     "message": "로그인"
-  },
-  "continueText": {
-    "message": "또는 계정 없이 계속하기"
-  },
-  "username": {
-    "message": "사용자 이름"
-  },
-  "password": {
-    "message": "비밀번호"
-  },
-  "loading": {
-    "message": "로딩 중..."
-  },
-  "resetPassword": {
-    "message": "비밀번호 재설정"
   },
   "primaryApiBlockedPart1": {
     "message": "기본 도메인이 차단되었습니다. 백업으로 "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "연결 끊김"
   },
-  "goToOptionsPage": {
-    "message": "옵션 페이지로 이동가기"
-  },
   "goToLocationsPage": {
     "message": "지역위치 페이지로 이동가기"
-  },
-  "upgradeText1": {
-    "message": "업그레이드"
-  },
-  "upgradeText2": {
-    "message": "더 많은 위치와 더 빠른 속도를 위해"
-  },
-  "menu": {
-    "message": "메뉴"
   },
   "account": {
     "message": "계정"
@@ -74,23 +44,11 @@
   "options": {
     "message": "옵션"
   },
-  "contactUs": {
-    "message": "문의하기"
-  },
-  "email": {
-    "message": "이메일"
-  },
-  "plan": {
-    "message": "플랜"
-  },
   "premium": {
     "message": "프리미엄"
   },
   "free": {
     "message": "무료"
-  },
-  "editInfo": {
-    "message": "정보 수정"
   },
   "logout": {
     "message": "로그아웃"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "지역위치"
-  },
-  "reviewModalTitle": {
-    "message": "이 위치를 잠금 해제하려면 별 5개 리뷰를 남겨주세요"
   },
   "shareModalTitle": {
     "message": "이 위치를 잠금 해제하려면 1VPN을 공유하세요"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "텔레그램"
   },
-  "upgradeLocation": {
-    "message": "이 지역위치에 접근하려면 업그레이드하세요"
-  },
   "installSuccess": {
     "message": "1VPN이 성공적으로 설치되었습니다"
   },
   "installInstructions": {
     "message": "주소창 옆의 퍼즐 아이콘을 클릭하세요. 그런 다음 확장 프로그램을 고정하기 위해 핀 아이콘을 클릭하세요."
   },
-  "tryOurAndroidApp": {
-    "message": "Android 앱 사용해 보세요"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "QR 코드를 스캔하거나 아래 버튼을 클릭하여 Android 앱을 다운로드하세요."
-  },
   "scanOrClickQRCode": {
     "message": "QR 코드 스캔 또는 클릭"
-  },
-  "downloadApp": {
-    "message": "앱 다운로드"
-  },
-  "save33Percent": {
-    "message": "33% 절약"
-  },
-  "deal": {
-    "message": "할인"
-  },
-  "january": {
-    "message": "1월"
-  },
-  "february": {
-    "message": "2월"
-  },
-  "march": {
-    "message": "3월"
-  },
-  "april": {
-    "message": "4월"
-  },
-  "may": {
-    "message": "5월"
-  },
-  "june": {
-    "message": "6월"
-  },
-  "july": {
-    "message": "7월"
-  },
-  "august": {
-    "message": "8월"
-  },
-  "september": {
-    "message": "9월"
-  },
-  "october": {
-    "message": "10월"
-  },
-  "november": {
-    "message": "11월"
-  },
-  "december": {
-    "message": "12월"
-  },
-  "upgradeModalText": {
-    "message": "연간 요금제에서. 더 많은 위치와 빠른 속도를 10일 환불 보장과 함께 이용하세요."
-  },
-  "claimOffer": {
-    "message": "혜택 받기"
-  },
-  "until": {
-    "message": "까지"
-  },
-  "save33OnPremiumUntil": {
-    "message": "프리미엄 33% 절약, 기한"
-  },
-  "save33OnPremium": {
-    "message": "프리미엄 33% 절약"
-  },
-  "installModalText": {
-    "message": "다른 사용자가 이 링크로 확장 프로그램을 설치하도록 하여 이 위치를 잠금 해제하세요:"
   },
   "getAndroidApp": {
     "message": "Android 앱 받기"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Android 앱 사용해 보기"
-  },
-  "get1VPNForAndroid": {
-    "message": "Android용 1VPN 받기"
   },
   "continueFree": {
     "message": "무료로 계속"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "더 많은 서버 위치"
   },
-  "accessServersWorldwide": {
-    "message": "전 세계 서버에 접속"
-  },
   "fasterSpeeds": {
     "message": "더 빠른 속도"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "안정적이고 빠른 인터넷 속도"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10일 환불 보장"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "만족하지 못하면 전액 환불"
-  },
   "cleanerIpAddresses": {
     "message": "더 깨끗한 IP 주소"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "CAPTCHA와 차단되는 사이트 감소"
-  },
   "choosePlan": {
     "message": "요금제를 선택하세요"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "프리미엄으로 모든 기능 잠금 해제"
   },
   "automatic": {
     "message": "자동"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "호찌민"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "이메일과 비밀번호를 입력하세요"
+  "blockedServersModalTitle": {
+    "message": "정부 규제로 인해 일부 서버가 차단될 수 있습니다. 이 문제를 해결하기 위해 노력하고 있습니다. 양해해 주셔서 감사합니다."
   },
-  "loginInvalidCredentials": {
-    "message": "잘못된 인증 정보"
-  },
-  "loginTwoFaRequired": {
-    "message": "2FA 코드가 필요합니다"
-  },
-  "loginCouldNotReachServers": {
-    "message": "서버에 연결할 수 없습니다. 잠시 후 다시 시도해 주세요."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "2FA 토큰이 올바르지 않거나 누락되었습니다"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "서버 응답이 올바르지 않습니다"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "계정을 불러올 수 없습니다. 다시 시도해 주세요."
-  },
-  "loginNetworkError": {
-    "message": "네트워크 오류"
-  },
-  "twoFaToken": {
-    "message": "2FA 토큰"
+  "blockedServersModalButton": {
+    "message": "계속"
   }
 }

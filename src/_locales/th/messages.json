@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "อัปเกรด"
   },
-  "signUp": {
-    "message": "สมัครสมาชิก"
-  },
   "login": {
     "message": "เข้าสู่ระบบ"
-  },
-  "continueText": {
-    "message": "หรือดำเนินการต่อโดยไม่มีบัญชี"
-  },
-  "username": {
-    "message": "ชื่อผู้ใช้"
-  },
-  "password": {
-    "message": "รหัสผ่าน"
-  },
-  "loading": {
-    "message": "กำลังโหลด..."
-  },
-  "resetPassword": {
-    "message": "รีเซ็ตรหัสผ่าน"
   },
   "primaryApiBlockedPart1": {
     "message": "โดเมนหลักถูกบล็อก กำลังใช้ "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "ยังไม่ได้เชื่อมต่อ"
   },
-  "goToOptionsPage": {
-    "message": "ไปที่หน้าตัวเลือก"
-  },
   "goToLocationsPage": {
     "message": "ไปที่หน้าสถานที่"
-  },
-  "upgradeText1": {
-    "message": "อัพเกรด"
-  },
-  "upgradeText2": {
-    "message": "เพื่อตัวเลือกสถานที่ตั้งที่มากขึ้นและความเร็วที่เร็วที่มากขึ้น"
-  },
-  "menu": {
-    "message": "เมนู"
   },
   "account": {
     "message": "บัญชี"
@@ -74,23 +44,11 @@
   "options": {
     "message": "ตัวเลือก"
   },
-  "contactUs": {
-    "message": "ติดต่อเรา"
-  },
-  "email": {
-    "message": "อีเมล"
-  },
-  "plan": {
-    "message": "แผน"
-  },
   "premium": {
     "message": "พรีเมียม"
   },
   "free": {
     "message": "ฟรี"
-  },
-  "editInfo": {
-    "message": "แก้ไขข้อมูล"
   },
   "logout": {
     "message": "ออกจากระบบ"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "สถานที่ตั้ง"
-  },
-  "reviewModalTitle": {
-    "message": "กรุณาให้รีวิว 5 ดาวเพื่อปลดล็อกตำแหน่งนี้"
   },
   "shareModalTitle": {
     "message": "แชร์ 1VPN เพื่อปลดล็อกตำแหน่งนี้"
@@ -137,80 +92,8 @@
   "telegram": {
     "message": "โทรแกรม"
   },
-  "upgradeLocation": {
-    "message": "อัพเกรดเพื่อเข้าถึงสถานที่ตั้งดังนี้"
-  },
-  "tryOurAndroidApp": {
-    "message": "ลองใช้แอป Android ของเรา"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "สแกนรหัส QR หรือคลิกปุ่มด้านล่างเพื่อดาวน์โหลดแอป Android ของเรา"
-  },
   "scanOrClickQRCode": {
     "message": "สแกนหรือคลิกที่รหัส QR"
-  },
-  "downloadApp": {
-    "message": "ดาวน์โหลดแอป"
-  },
-  "save33Percent": {
-    "message": "ประหยัด 33%"
-  },
-  "deal": {
-    "message": "ข้อเสนอ"
-  },
-  "january": {
-    "message": "มกราคม"
-  },
-  "february": {
-    "message": "กุมภาพันธ์"
-  },
-  "march": {
-    "message": "มีนาคม"
-  },
-  "april": {
-    "message": "เมษายน"
-  },
-  "may": {
-    "message": "พฤษภาคม"
-  },
-  "june": {
-    "message": "มิถุนายน"
-  },
-  "july": {
-    "message": "กรกฎาคม"
-  },
-  "august": {
-    "message": "สิงหาคม"
-  },
-  "september": {
-    "message": "กันยายน"
-  },
-  "october": {
-    "message": "ตุลาคม"
-  },
-  "november": {
-    "message": "พฤศจิกายน"
-  },
-  "december": {
-    "message": "ธันวาคม"
-  },
-  "upgradeModalText": {
-    "message": "ในแผนรายปี. ปลดล็อกตำแหน่งเซิร์ฟเวอร์เพิ่มและความเร็วสูงขึ้น พร้อมการรับประกันคืนเงิน 10 วัน."
-  },
-  "claimOffer": {
-    "message": "รับข้อเสนอ"
-  },
-  "until": {
-    "message": "ถึง"
-  },
-  "save33OnPremiumUntil": {
-    "message": "ประหยัด 33% สำหรับพรีเมียมถึง"
-  },
-  "save33OnPremium": {
-    "message": "ประหยัด 33% สำหรับพรีเมียม"
-  },
-  "installModalText": {
-    "message": "ปลดล็อกตำแหน่งนี้โดยให้ผู้ใช้อีกคนติดตั้งส่วนขยายผ่านลิงก์นี้:"
   },
   "getAndroidApp": {
     "message": "รับแอป Android"
@@ -226,9 +109,6 @@
   },
   "tryAndroidApp": {
     "message": "ลองใช้แอป Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "รับ 1VPN สำหรับ Android"
   },
   "continueFree": {
     "message": "ใช้แบบฟรีต่อไป"
@@ -248,32 +128,17 @@
   "moreServerLocations": {
     "message": "ตำแหน่งเซิร์ฟเวอร์มากขึ้น"
   },
-  "accessServersWorldwide": {
-    "message": "เข้าถึงเซิร์ฟเวอร์ทั่วโลก"
-  },
   "fasterSpeeds": {
     "message": "ความเร็วสูงขึ้น"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "อินเทอร์เน็ตเร็วและเสถียร"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "รับประกันคืนเงิน 10 วัน"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "คืนเงินเต็มจำนวนหากไม่พอใจ"
-  },
   "cleanerIpAddresses": {
     "message": "ที่อยู่ IP ที่สะอาดกว่า"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "เจอ CAPTCHA และเว็บไซต์ที่ถูกบล็อกน้อยลง"
-  },
   "choosePlan": {
     "message": "เลือกแพ็กเกจของคุณ"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "ปลดล็อกทุกฟีเจอร์ด้วยพรีเมียม"
   },
   "automatic": {
     "message": "อัตโนมัติ"
@@ -884,37 +749,16 @@
   "sgn": {
     "message": "นครโฮจิมินห์"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "กรุณาใส่อีเมลและรหัสผ่าน"
-  },
-  "loginInvalidCredentials": {
-    "message": "ข้อมูลรับรองไม่ถูกต้อง"
-  },
-  "loginTwoFaRequired": {
-    "message": "ต้องใช้รหัส 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ได้ กรุณาลองใหม่อีกครั้งภายหลัง"
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "โทเค็น 2FA ไม่ถูกต้องหรือหายไป"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "การตอบกลับจากเซิร์ฟเวอร์ไม่ถูกต้อง"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "ไม่สามารถโหลดบัญชีของคุณได้ กรุณาลองใหม่อีกครั้ง"
-  },
-  "loginNetworkError": {
-    "message": "ข้อผิดพลาดของเครือข่าย"
-  },
-  "twoFaToken": {
-    "message": "โทเค็น 2FA"
-  },
   "installSuccess": {
     "message": "ติดตั้ง 1VPN สำเร็จแล้ว"
   },
   "installInstructions": {
     "message": "คลิกที่ไอคอนรูปปริศนาข้างแถบที่อยู่ จากนั้นคลิกไอคอนรูปหมุดเพื่อปักส่วนขยายไว้"
+  },
+  "blockedServersModalTitle": {
+    "message": "เซิร์ฟเวอร์บางแห่งอาจถูกบล็อกเนื่องจากข้อจำกัดของรัฐบาล เรากำลังดำเนินการแก้ไขปัญหานี้ ขอขอบคุณที่เข้าใจ"
+  },
+  "blockedServersModalButton": {
+    "message": "ดำเนินการต่อ"
   }
 }

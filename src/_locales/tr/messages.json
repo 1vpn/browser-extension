@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Yükselt"
   },
-  "signUp": {
-    "message": "Kaydol"
-  },
   "login": {
     "message": "Giriş Yap"
-  },
-  "continueText": {
-    "message": "Veya hesapsız devam et"
-  },
-  "username": {
-    "message": "Kullanıcı Adı"
-  },
-  "password": {
-    "message": "Şifre"
-  },
-  "loading": {
-    "message": "Yükleniyor..."
-  },
-  "resetPassword": {
-    "message": "Şifreyi sıfırla"
   },
   "primaryApiBlockedPart1": {
     "message": "Ana alan adı engellendi. Yedek olarak "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Bağlantı Kesildi"
   },
-  "goToOptionsPage": {
-    "message": "Seçenekler Sayfasına Git"
-  },
   "goToLocationsPage": {
     "message": "Konumlar Sayfasına Git"
-  },
-  "upgradeText1": {
-    "message": "Yükselt"
-  },
-  "upgradeText2": {
-    "message": "daha fazla konum ve daha yüksek hızlar için"
-  },
-  "menu": {
-    "message": "Menü"
   },
   "account": {
     "message": "Hesap"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Seçenekler"
   },
-  "contactUs": {
-    "message": "Bize Ulaş"
-  },
-  "email": {
-    "message": "E-posta"
-  },
-  "plan": {
-    "message": "Plan"
-  },
   "premium": {
     "message": "Premium"
   },
   "free": {
     "message": "Ücretsiz"
-  },
-  "editInfo": {
-    "message": "Bilgileri Düzenle"
   },
   "logout": {
     "message": "Oturumu Kapat"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Konumlar"
-  },
-  "reviewModalTitle": {
-    "message": "Bu konumun kilidini açmak için 5 yıldızlı yorum bırakın"
   },
   "shareModalTitle": {
     "message": "Bu konumun kilidini açmak için 1VPN’i paylaşın"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "Bu konuma erişmek için planını yükselt"
-  },
   "installSuccess": {
     "message": "1VPN başarıyla kuruldu"
   },
   "installInstructions": {
     "message": "Adres çubuğunun yanındaki puzzle simgesine tıklayın. Ardından uzantıyı sabitlemek için raptiye simgesine tıklayın."
   },
-  "tryOurAndroidApp": {
-    "message": "Android Uygulamamızı Deneyin"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Android uygulamamızı indirmek için QR kodunu tarayın veya aşağıdaki butona tıklayın."
-  },
   "scanOrClickQRCode": {
     "message": "QR kodunu tarayın veya tıklayın"
-  },
-  "downloadApp": {
-    "message": "Uygulamayı indir"
-  },
-  "save33Percent": {
-    "message": "%33 tasarruf"
-  },
-  "deal": {
-    "message": "Teklif"
-  },
-  "january": {
-    "message": "Ocak"
-  },
-  "february": {
-    "message": "Şubat"
-  },
-  "march": {
-    "message": "Mart"
-  },
-  "april": {
-    "message": "Nisan"
-  },
-  "may": {
-    "message": "Mayıs"
-  },
-  "june": {
-    "message": "Haziran"
-  },
-  "july": {
-    "message": "Temmuz"
-  },
-  "august": {
-    "message": "Ağustos"
-  },
-  "september": {
-    "message": "Eylül"
-  },
-  "october": {
-    "message": "Ekim"
-  },
-  "november": {
-    "message": "Kasım"
-  },
-  "december": {
-    "message": "Aralık"
-  },
-  "upgradeModalText": {
-    "message": "yıllık planda. Daha fazla konum ve daha yüksek hız 10 gün para iade garantisiyle."
-  },
-  "claimOffer": {
-    "message": "Teklifi al"
-  },
-  "until": {
-    "message": "kadar"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Premium'da %33 tasarruf, süre"
-  },
-  "save33OnPremium": {
-    "message": "Premium'da %33 tasarruf"
-  },
-  "installModalText": {
-    "message": "Bu konumu açmak için başka bir kullanıcıdan bu bağlantıyla uzantıyı yüklemesini isteyin:"
   },
   "getAndroidApp": {
     "message": "Android uygulamasını indir"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "Android uygulamasını dene"
-  },
-  "get1VPNForAndroid": {
-    "message": "Android için 1VPN al"
   },
   "continueFree": {
     "message": "Ücretsiz devam et"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "Daha fazla sunucu konumu"
   },
-  "accessServersWorldwide": {
-    "message": "Dünya çapındaki sunuculara erişim"
-  },
   "fasterSpeeds": {
     "message": "Daha yüksek hızlar"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Kararlı ve hızlı internet"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10 gün para iadesi garantisi"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Memnun kalmazsanız tam geri ödeme"
-  },
   "cleanerIpAddresses": {
     "message": "Daha Temiz IP Adresleri"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Daha az CAPTCHA ve engellenen site"
-  },
   "choosePlan": {
     "message": "Paketinizi seçin"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Tüm özellikleri Premium ile aç"
   },
   "automatic": {
     "message": "Otomatik"
@@ -890,31 +755,10 @@
   "sgn": {
     "message": "Ho Chi Minh Kenti"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Lütfen e-posta adresinizi ve şifrenizi girin"
+  "blockedServersModalTitle": {
+    "message": "Bazı sunucular devlet kısıtlamaları nedeniyle engellenmiş olabilir. Bu sorunu çözmek için çalışıyoruz. Anlayışınız için teşekkür ederiz."
   },
-  "loginInvalidCredentials": {
-    "message": "Geçersiz kimlik bilgileri"
-  },
-  "loginTwoFaRequired": {
-    "message": "2FA kodu gerekli"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Sunuculara ulaşılamadı. Lütfen daha sonra tekrar deneyin."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Geçersiz veya eksik 2FA belirteci"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Sunucudan geçersiz yanıt"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Hesabınız yüklenemedi. Lütfen tekrar deneyin."
-  },
-  "loginNetworkError": {
-    "message": "Ağ hatası"
-  },
-  "twoFaToken": {
-    "message": "2FA belirteci"
+  "blockedServersModalButton": {
+    "message": "Devam et"
   }
 }

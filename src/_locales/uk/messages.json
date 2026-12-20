@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "Nâng cấp"
   },
-  "signUp": {
-    "message": "Реєстрація"
-  },
   "login": {
     "message": "Увійти"
-  },
-  "continueText": {
-    "message": "Або продовжити без акаунту"
-  },
-  "username": {
-    "message": "Ім'я користувача"
-  },
-  "password": {
-    "message": "Пароль"
-  },
-  "loading": {
-    "message": "Завантаження..."
-  },
-  "resetPassword": {
-    "message": "Скинути пароль"
   },
   "primaryApiBlockedPart1": {
     "message": "Основний домен заблоковано. Використовується "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "Відключено"
   },
-  "goToOptionsPage": {
-    "message": "Перейти до сторінки налаштувань"
-  },
   "goToLocationsPage": {
     "message": "Перейти до сторінки локацій"
-  },
-  "upgradeText1": {
-    "message": "Перейти на преміум-версію"
-  },
-  "upgradeText2": {
-    "message": "для більшої кількості локацій та кращої швидкості"
-  },
-  "menu": {
-    "message": "Меню"
   },
   "account": {
     "message": "Акаунт"
@@ -74,23 +44,11 @@
   "options": {
     "message": "Опції"
   },
-  "contactUs": {
-    "message": "Зв'язатися з нами"
-  },
-  "email": {
-    "message": "Електронна пошта"
-  },
-  "plan": {
-    "message": "План підписки"
-  },
   "premium": {
     "message": "Преміум"
   },
   "free": {
     "message": "Безкоштовно"
-  },
-  "editInfo": {
-    "message": "Редагувати інформацію"
   },
   "logout": {
     "message": "Вийти"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "Локації"
-  },
-  "reviewModalTitle": {
-    "message": "Залиште 5-зірковий відгук, щоб розблокувати це місце"
   },
   "shareModalTitle": {
     "message": "Поділіться 1VPN, щоб розблокувати це місце"
@@ -137,80 +92,8 @@
   "telegram": {
     "message": "Телеграм"
   },
-  "upgradeLocation": {
-    "message": "Перейдіть на преміум план підписки, щоб отримати доступ до цієї локації"
-  },
-  "tryOurAndroidApp": {
-    "message": "Спробуйте Android-додаток"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "Скануйте QR або натисніть кнопку, щоб завантажити додаток."
-  },
   "scanOrClickQRCode": {
     "message": "Скануйте або натисніть на QR-код"
-  },
-  "downloadApp": {
-    "message": "Завантажити додаток"
-  },
-  "save33Percent": {
-    "message": "Заощадь 33%"
-  },
-  "deal": {
-    "message": "Пропозиція"
-  },
-  "january": {
-    "message": "Січень"
-  },
-  "february": {
-    "message": "Лютий"
-  },
-  "march": {
-    "message": "Березень"
-  },
-  "april": {
-    "message": "Квітень"
-  },
-  "may": {
-    "message": "Травень"
-  },
-  "june": {
-    "message": "Червень"
-  },
-  "july": {
-    "message": "Липень"
-  },
-  "august": {
-    "message": "Серпень"
-  },
-  "september": {
-    "message": "Вересень"
-  },
-  "october": {
-    "message": "Жовтень"
-  },
-  "november": {
-    "message": "Листопад"
-  },
-  "december": {
-    "message": "Грудень"
-  },
-  "upgradeModalText": {
-    "message": "на річному плані. Відкрий більше локацій та швидше з’єднання з 10-денною гарантією повернення коштів."
-  },
-  "claimOffer": {
-    "message": "Отримати пропозицію"
-  },
-  "until": {
-    "message": "До"
-  },
-  "save33OnPremiumUntil": {
-    "message": "Заощадьте 33% на преміум до"
-  },
-  "save33OnPremium": {
-    "message": "Заощадьте 33% на Преміум"
-  },
-  "installModalText": {
-    "message": "Розблокуйте цю локацію, попросивши іншого користувача встановити розширення за цим посиланням:"
   },
   "getAndroidApp": {
     "message": "Для Android"
@@ -226,9 +109,6 @@
   },
   "tryAndroidApp": {
     "message": "Спробувати додаток для Android"
-  },
-  "get1VPNForAndroid": {
-    "message": "Отримати 1VPN для Android"
   },
   "continueFree": {
     "message": "Продовжити безкоштовно"
@@ -248,32 +128,17 @@
   "moreServerLocations": {
     "message": "Більше серверних локацій"
   },
-  "accessServersWorldwide": {
-    "message": "Доступ до серверів по всьому світу"
-  },
   "fasterSpeeds": {
     "message": "Вищі швидкості"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "Стабільний та швидкий інтернет"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "Повернення грошей за 10 днів"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "Повне повернення коштів"
-  },
   "cleanerIpAddresses": {
     "message": "Чистіші IP-адреси"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "Менше капч і заблокованих сайтів"
-  },
   "choosePlan": {
     "message": "Оберіть свій тариф"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "Розблокуйте всі функції з Premium"
   },
   "automatic": {
     "message": "Автоматично"
@@ -884,37 +749,16 @@
   "sgn": {
     "message": "Хошимін"
   },
-  "loginEnterEmailAndPassword": {
-    "message": "Введіть адресу електронної пошти та пароль"
-  },
-  "loginInvalidCredentials": {
-    "message": "Невірні облікові дані"
-  },
-  "loginTwoFaRequired": {
-    "message": "Потрібен код 2FA"
-  },
-  "loginCouldNotReachServers": {
-    "message": "Не вдалося підключитися до серверів. Спробуйте ще раз пізніше."
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "Невірний або відсутній токен 2FA"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "Невірна відповідь від сервера"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "Не вдалося завантажити ваш акаунт. Спробуйте ще раз."
-  },
-  "loginNetworkError": {
-    "message": "Помилка мережі"
-  },
-  "twoFaToken": {
-    "message": "Токен 2FA"
-  },
   "installSuccess": {
     "message": "1VPN було успішно встановлено"
   },
   "installInstructions": {
     "message": "Натисніть на значок головоломки поруч із адресним рядком. Потім натисніть на значок шпильки, щоб закріпити розширення."
+  },
+  "blockedServersModalTitle": {
+    "message": "Деякі сервери можуть бути заблоковані через державні обмеження. Ми працюємо над вирішенням цієї проблеми. Дякуємо за розуміння."
+  },
+  "blockedServersModalButton": {
+    "message": "Продовжити"
   }
 }

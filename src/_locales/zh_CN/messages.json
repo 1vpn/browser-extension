@@ -8,26 +8,8 @@
   "upgrade": {
     "message": "升级"
   },
-  "signUp": {
-    "message": "注册"
-  },
   "login": {
     "message": "登录"
-  },
-  "continueText": {
-    "message": "或继续无账号登录"
-  },
-  "username": {
-    "message": "用户名"
-  },
-  "password": {
-    "message": "密码"
-  },
-  "loading": {
-    "message": "加载中..."
-  },
-  "resetPassword": {
-    "message": "重置密码"
   },
   "primaryApiBlockedPart1": {
     "message": "主域名已被屏蔽，正在使用 "
@@ -53,20 +35,8 @@
   "disconnected": {
     "message": "未连接"
   },
-  "goToOptionsPage": {
-    "message": "前往选项页面"
-  },
   "goToLocationsPage": {
     "message": "前往位置页面"
-  },
-  "upgradeText1": {
-    "message": "升级"
-  },
-  "upgradeText2": {
-    "message": "以获得更多位置和更快速度。"
-  },
-  "menu": {
-    "message": "菜单"
   },
   "account": {
     "message": "账号"
@@ -74,23 +44,11 @@
   "options": {
     "message": "选项"
   },
-  "contactUs": {
-    "message": "联系我们"
-  },
-  "email": {
-    "message": "电子邮箱"
-  },
-  "plan": {
-    "message": "计划"
-  },
   "premium": {
     "message": "高级版"
   },
   "free": {
     "message": "免费版"
-  },
-  "editInfo": {
-    "message": "编辑信息"
   },
   "logout": {
     "message": "退出"
@@ -109,9 +67,6 @@
   },
   "locations": {
     "message": "位置"
-  },
-  "reviewModalTitle": {
-    "message": "留下五星好评以解锁此位置"
   },
   "shareModalTitle": {
     "message": "分享 1VPN 解锁此位置"
@@ -137,86 +92,14 @@
   "telegram": {
     "message": "Telegram"
   },
-  "upgradeLocation": {
-    "message": "升级以访问此位置 "
-  },
   "installSuccess": {
     "message": "1VPN已成功安装"
   },
   "installInstructions": {
     "message": "点击地址栏旁边的拼图图标。然后点击图钉图标以固定扩展程序。"
   },
-  "tryOurAndroidApp": {
-    "message": "试用我们的安卓应用"
-  },
-  "scanQrCodeOrClickButton": {
-    "message": "扫描二维码或点击下方按钮下载我们的安卓应用。"
-  },
   "scanOrClickQRCode": {
     "message": "扫描或点击二维码"
-  },
-  "downloadApp": {
-    "message": "下载应用"
-  },
-  "save33Percent": {
-    "message": "立省33%"
-  },
-  "deal": {
-    "message": "优惠"
-  },
-  "january": {
-    "message": "一月"
-  },
-  "february": {
-    "message": "二月"
-  },
-  "march": {
-    "message": "三月"
-  },
-  "april": {
-    "message": "四月"
-  },
-  "may": {
-    "message": "五月"
-  },
-  "june": {
-    "message": "六月"
-  },
-  "july": {
-    "message": "七月"
-  },
-  "august": {
-    "message": "八月"
-  },
-  "september": {
-    "message": "九月"
-  },
-  "october": {
-    "message": "十月"
-  },
-  "november": {
-    "message": "十一月"
-  },
-  "december": {
-    "message": "十二月"
-  },
-  "upgradeModalText": {
-    "message": "在年计划中。解锁更多节点和更快速度，享受10天退款保证。"
-  },
-  "claimOffer": {
-    "message": "领取优惠"
-  },
-  "until": {
-    "message": "截止"
-  },
-  "save33OnPremiumUntil": {
-    "message": "立省33%购买高级版，截止"
-  },
-  "save33OnPremium": {
-    "message": "立省33%购买高级版"
-  },
-  "installModalText": {
-    "message": "通过让其他用户使用此链接安装扩展来解锁此位置："
   },
   "getAndroidApp": {
     "message": "获取安卓应用"
@@ -232,9 +115,6 @@
   },
   "tryAndroidApp": {
     "message": "试用安卓应用"
-  },
-  "get1VPNForAndroid": {
-    "message": "获取安卓版 1VPN"
   },
   "continueFree": {
     "message": "继续免费使用"
@@ -254,32 +134,17 @@
   "moreServerLocations": {
     "message": "更多服务器节点"
   },
-  "accessServersWorldwide": {
-    "message": "访问全球服务器"
-  },
   "fasterSpeeds": {
     "message": "更快的速度"
-  },
-  "consistentAndFastInternetSpeeds": {
-    "message": "稳定且快速的网络速度"
   },
   "tenDayMoneyBackGuarantee": {
     "message": "10 天退款保证"
   },
-  "fullRefundIfNotSatisfied": {
-    "message": "不满意可全额退款"
-  },
   "cleanerIpAddresses": {
     "message": "更干净的 IP 地址"
   },
-  "fewerCaptchasAndBlockedSites": {
-    "message": "更少的验证码和网站屏蔽"
-  },
   "choosePlan": {
     "message": "选择您的套餐"
-  },
-  "unlockAllFeaturesWithPremium": {
-    "message": "使用高级版解锁全部功能"
   },
   "automatic": {
     "message": "自动"
@@ -889,33 +754,6 @@
   },
   "sgn": {
     "message": "胡志明市"
-  },
-  "loginEnterEmailAndPassword": {
-    "message": "请输入邮箱和密码"
-  },
-  "loginInvalidCredentials": {
-    "message": "无效的凭据"
-  },
-  "loginTwoFaRequired": {
-    "message": "需要 2FA 代码"
-  },
-  "loginCouldNotReachServers": {
-    "message": "无法连接到服务器。请稍后重试。"
-  },
-  "loginInvalidOrMissingTwoFaToken": {
-    "message": "2FA 令牌无效或缺失"
-  },
-  "loginInvalidResponseFromServer": {
-    "message": "服务器返回了无效的响应"
-  },
-  "loginCouldNotLoadAccount": {
-    "message": "无法加载你的账户。请再试一次。"
-  },
-  "loginNetworkError": {
-    "message": "网络错误"
-  },
-  "twoFaToken": {
-    "message": "2FA 令牌"
   },
   "blockedServersModalTitle": {
     "message": "由于政府限制，部分服务器在中国可能无法访问。我们正在努力解决此问题。感谢您的理解。"
