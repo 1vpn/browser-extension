@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Đã ngắt kết nối"
   },
+  "connecting": {
+    "message": "Đang kết nối…"
+  },
+  "connectionFailed": {
+    "message": "Kết nối không thành công"
+  },
   "goToLocationsPage": {
     "message": "Đi tới Trang Địa điểm"
   },

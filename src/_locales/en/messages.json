@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Disconnected"
   },
+  "connecting": {
+    "message": "Connecting…"
+  },
+  "connectionFailed": {
+    "message": "Connection Failed"
+  },
   "goToLocationsPage": {
     "message": "Go to Locations Page"
   },

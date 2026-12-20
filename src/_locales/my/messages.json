@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "ချိတ်ဆက်မှု ပြတ်တောက်နေသည်"
   },
+  "connecting": {
+    "message": "ချိတ်ဆက်နေသည်…"
+  },
+  "connectionFailed": {
+    "message": "ချိတ်ဆက်မှု မအောင်မြင်ပါ"
+  },
   "goToLocationsPage": {
     "message": "တည်နေရာများ စာမျက်နှာသို့ သွားရန်"
   },

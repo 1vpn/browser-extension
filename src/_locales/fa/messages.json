@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "اتصال قطع شده"
   },
+  "connecting": {
+    "message": "در حال اتصال…"
+  },
+  "connectionFailed": {
+    "message": "اتصال ناموفق بود"
+  },
   "goToLocationsPage": {
     "message": "رفتن به صفحه موقعیت‌های مکانی"
   },

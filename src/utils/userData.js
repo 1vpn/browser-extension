@@ -56,7 +56,7 @@ export const fetchUserData = () => {
           chrome.storage.local.get(['isConnected'], (connectionStorage) => {
             storeUserData(payload, () => {
               if (payload.isPremium && connectionStorage.isConnected) {
-                connect()
+                connect({ refresh: true })
               }
             })
           })

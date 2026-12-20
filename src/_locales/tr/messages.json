@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Bağlantı Kesildi"
   },
+  "connecting": {
+    "message": "Bağlanıyor…"
+  },
+  "connectionFailed": {
+    "message": "Bağlantı kurulamadı"
+  },
   "goToLocationsPage": {
     "message": "Konumlar Sayfasına Git"
   },

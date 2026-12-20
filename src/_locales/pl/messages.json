@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Rozłączono"
   },
+  "connecting": {
+    "message": "Łączenie…"
+  },
+  "connectionFailed": {
+    "message": "Nie udało się połączyć"
+  },
   "goToLocationsPage": {
     "message": "Przejdź do Strony Lokalizacji"
   },

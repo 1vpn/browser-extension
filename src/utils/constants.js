@@ -46,6 +46,8 @@ export const localeMessageKeys = [
   'disableOtherExtensionsButton',
   'connected',
   'disconnected',
+  'connecting',
+  'connectionFailed',
   'goToLocationsPage',
   'account',
   'options',

@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "接続解除"
   },
+  "connecting": {
+    "message": "接続中…"
+  },
+  "connectionFailed": {
+    "message": "接続に失敗しました"
+  },
   "goToLocationsPage": {
     "message": "位置情報ページへ"
   },

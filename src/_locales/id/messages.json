@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Terputus"
   },
+  "connecting": {
+    "message": "Menghubungkan…"
+  },
+  "connectionFailed": {
+    "message": "Gagal terhubung"
+  },
   "goToLocationsPage": {
     "message": "Pergi ke Halaman Lokasi"
   },

@@ -18,6 +18,7 @@ const MainPage = ({
   activeUrl,
   isPremium,
   isConnected,
+  connectionStatus,
   currentCityCode,
   automaticLocation,
   locations,
@@ -29,6 +30,22 @@ const MainPage = ({
   installDate,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
+  // The toggle has four states. A failed check keeps the proxy on and shows red.
+  const status =
+    connectionStatus === 'connecting'
+      ? 'connecting'
+      : !isConnected
+      ? 'disconnected'
+      : connectionStatus === 'failed'
+      ? 'failed'
+      : 'connected'
+  const isOn = status !== 'disconnected'
+  const statusLabel = {
+    disconnected: messages.disconnected,
+    connecting: messages.connecting,
+    connected: messages.connected,
+    failed: messages.connectionFailed,
+  }[status]
   const currentLocation = currentCityCode && locations[currentCityCode]
   // Automatic names the location it picked only while connected.
   const showAutomatic = automaticLocation && !(isConnected && currentLocation)
@@ -116,7 +133,7 @@ const MainPage = ({
           <Button
             id="proxyToggle"
             onClick={() => handleConnectionToggle()}
-            title={isConnected ? messages.connected : messages.disconnected}
+            title={statusLabel}
             sx={{
               appearance: 'none',
               cursor: 'pointer',
@@ -124,7 +141,12 @@ const MainPage = ({
               height: '100%',
               width: '100%',
               borderRadius: '70px',
-              backgroundColor: isConnected ? 'blue' : 'toggleGrey',
+              backgroundColor:
+                status === 'connected'
+                  ? 'blue'
+                  : status === 'failed'
+                  ? 'red'
+                  : 'toggleGrey',
               transition: 'all 0.2s ease-in-out',
             }}
           >
@@ -134,9 +156,9 @@ const MainPage = ({
                 width: '70px',
                 backgroundColor: '#fff',
                 borderRadius: '100%',
-                transform: `translateX(${isConnected ? '85px' : '0px'})`,
+                transform: `translateX(${isOn ? '85px' : '0px'})`,
                 '[dir="rtl"] &': {
-                  transform: `translateX(${isConnected ? '-85px' : '0px'})`,
+                  transform: `translateX(${isOn ? '-85px' : '0px'})`,
                 },
                 transition: 'all 0.2s ease-in-out',
               }}
@@ -149,7 +171,7 @@ const MainPage = ({
             fontSize: '18px',
           }}
         >
-          {isConnected ? messages.connected : messages.disconnected}
+          {statusLabel}
         </Box>
       </Flex>
       <Flex

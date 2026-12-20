@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Déconnecté"
   },
+  "connecting": {
+    "message": "Connexion en cours…"
+  },
+  "connectionFailed": {
+    "message": "Échec de la connexion"
+  },
   "goToLocationsPage": {
     "message": "Aller à la page des emplacements"
   },

@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "ยังไม่ได้เชื่อมต่อ"
   },
+  "connecting": {
+    "message": "กำลังเชื่อมต่อ…"
+  },
+  "connectionFailed": {
+    "message": "การเชื่อมต่อล้มเหลว"
+  },
   "goToLocationsPage": {
     "message": "ไปที่หน้าสถานที่"
   },

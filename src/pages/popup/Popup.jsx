@@ -4,7 +4,7 @@ import useLocalization from 'hooks/useLocalization'
 import useChromeStorage from 'hooks/useChromeStorage'
 import { Flex, Box } from 'theme-ui'
 import freeLocations from 'utils/freeLocations'
-import { connect, disconnect } from 'utils/manageProxy'
+import { connect, disconnect, checkConnection } from 'utils/manageProxy'
 import { localeMessageKeys, mainUrl } from 'utils/constants'
 import { fetchUserData } from 'utils/userData'
 import MainPage from './MainPage'
@@ -24,6 +24,7 @@ const Popup = () => {
   const [locations] = useChromeStorage('locations', freeLocations)
   const [isPremium] = useChromeStorage('isPremium', false)
   const [isConnected, setIsConnected] = useChromeStorage('isConnected', false)
+  const [connectionStatus] = useChromeStorage('connectionStatus', '')
   const [currentCityCode, setCurrentCityCode] = useChromeStorage(
     'currentLocation',
     ''
@@ -51,7 +52,15 @@ const Popup = () => {
   useEffect(() => {
     fetchUserData()
 
-    chrome.storage.local.get(['currentLocation'], (storage) => {
+    chrome.storage.local.get(['currentLocation', 'isConnected'], (storage) => {
+      // The stored state can be old: check a live connection again, and drop
+      // the state of a connect that never finished.
+      if (storage.isConnected) {
+        checkConnection()
+      } else {
+        chrome.storage.local.remove('connectionStatus')
+      }
+
       if (!storage.currentLocation) {
         const firstLocation = Object.values(locations)[0]
         if (firstLocation) {
@@ -63,7 +72,7 @@ const Popup = () => {
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleConnectionToggle = () => {
-    if (isConnected) {
+    if (isConnected || connectionStatus === 'connecting') {
       setIsConnected(false)
       disconnect()
     } else {
@@ -129,6 +138,7 @@ const Popup = () => {
             activeUrl={activeUrl}
             isPremium={isPremium}
             isConnected={isConnected}
+            connectionStatus={connectionStatus}
             currentCityCode={currentCityCode}
             automaticLocation={automaticLocation}
             locations={isPremium ? locations : freeLocations}

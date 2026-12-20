@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "غير متصل"
   },
+  "connecting": {
+    "message": "جارٍ الاتصال…"
+  },
+  "connectionFailed": {
+    "message": "فشل الاتصال"
+  },
   "goToLocationsPage": {
     "message": "انتقل إلى صفحة المواقع"
   },

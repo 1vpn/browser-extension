@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Отключено"
   },
+  "connecting": {
+    "message": "Подключение…"
+  },
+  "connectionFailed": {
+    "message": "Не удалось подключиться"
+  },
   "goToLocationsPage": {
     "message": "Перейти на страницу местоположений"
   },

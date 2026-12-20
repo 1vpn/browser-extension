@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "연결 끊김"
   },
+  "connecting": {
+    "message": "연결 중…"
+  },
+  "connectionFailed": {
+    "message": "연결 실패"
+  },
   "goToLocationsPage": {
     "message": "지역위치 페이지로 이동가기"
   },

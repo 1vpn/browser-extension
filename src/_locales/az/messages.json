@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Ayrılıb"
   },
+  "connecting": {
+    "message": "Qoşulur…"
+  },
+  "connectionFailed": {
+    "message": "Qoşulmaq alınmadı"
+  },
   "goToLocationsPage": {
     "message": "Məkanlar səhifəsinə keç"
   },

@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "Desconectado"
   },
+  "connecting": {
+    "message": "A ligar…"
+  },
+  "connectionFailed": {
+    "message": "Falha na ligação"
+  },
   "goToLocationsPage": {
     "message": "Ir para a página de locais"
   },

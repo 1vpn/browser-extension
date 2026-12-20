@@ -117,9 +117,79 @@ const connectStorageKeys = [
   'isConnected',
 ]
 
+const CHECK_TIMEOUT = 10000
+const FALLBACK_CHECK_TIMEOUT = 5000
+
+// Neutral addresses that answer with a tiny page, asked in this order. None is
+// on the direct list, so a request to one goes through the VPN.
+const fallbackCheckUrls = [
+  'https://captive.apple.com/hotspot-detect.html',
+  'https://cp.cloudflare.com/generate_204',
+]
+
+const fallbackAnswers = (url) =>
+  fetch(url, {
+    mode: 'no-cors',
+    cache: 'no-store',
+    credentials: 'omit',
+    signal: AbortSignal.timeout(FALLBACK_CHECK_TIMEOUT),
+  })
+
+// Whether a request through the VPN gets an answer. Our own address is asked
+// first. It can be down while the VPN works, so when it fails the fallback
+// addresses are asked one after the other.
+const vpnAnswers = async () => {
+  const ownAnswer = await fetch(`https://${proxyAuthUrl}/ping/`, {
+    cache: 'no-store',
+    signal: AbortSignal.timeout(CHECK_TIMEOUT),
+  })
+    .then((response) => response.ok)
+    .catch(() => false)
+
+  if (ownAnswer) return true
+
+  for (const url of fallbackCheckUrls) {
+    const answered = await fallbackAnswers(url).then(
+      () => true,
+      () => false
+    )
+    if (answered) return true
+  }
+
+  return false
+}
+
+// Counts connects and disconnects, so a connect or a check that was overtaken
+// by a newer connect or by a disconnect stops instead of finishing late.
+let attempt = 0
+
+// Stores whether the VPN answers: `connectionStatus` becomes 'connected' or
+// 'failed'. The proxy stays set either way.
+const checkConnection = async () => {
+  const thisAttempt = attempt
+
+  const works = await vpnAnswers()
+
+  const { isConnected } = await chrome.storage.local.get(['isConnected'])
+  if (thisAttempt !== attempt || !isConnected) return
+
+  chrome.storage.local.set({
+    connectionStatus: works ? 'connected' : 'failed',
+  })
+}
+
 // With Automatic on, a connect from disconnected picks the fastest location
-// first. `repick` picks again while already connected.
-const connect = ({ repick = false } = {}) => {
+// first. `repick` picks again while already connected. `refresh` re-applies
+// the settings of a connection that is already up, without the connecting
+// state or a new check.
+const connect = ({ repick = false, refresh = false } = {}) => {
+  if (!refresh) attempt += 1
+  const thisAttempt = attempt
+  const overtaken = () => thisAttempt !== attempt
+  const giveUp = () => chrome.storage.local.remove('connectionStatus')
+
+  if (!refresh) chrome.storage.local.set({ connectionStatus: 'connecting' })
+
   chrome.storage.local.get(connectStorageKeys, async (storage) => {
     const locations = storage.locations || freeLocations
     let cityCode = storage.currentLocation
@@ -138,48 +208,58 @@ const connect = ({ repick = false } = {}) => {
       }
 
       const fastest = await pickFastestLocation(targets)
+      if (overtaken()) return
+
       const candidates = targets.map((target) => target.cityCode)
       cityCode =
         fastest || (candidates.includes(cityCode) ? cityCode : candidates[0])
 
-      if (!cityCode) return
+      if (!cityCode) return giveUp()
       await chrome.storage.local.set({ currentLocation: cityCode })
     }
 
-    if (!cityCode) return
+    if (!cityCode) return giveUp()
 
     const location = locations[cityCode]
 
-    if (!location || !location.hosts) return
+    if (!location || !location.hosts) return giveUp()
+    if (overtaken()) return
 
     if (!isFirefox) {
       // Refuse to connect while another extension controls the proxy; the
       // flag opens ProxyConflictModal in the popup.
       const { levelOfControl } = await chrome.proxy.settings.get({})
+      if (overtaken()) return
       if (levelOfControl === 'controlled_by_other_extensions') {
         chrome.storage.local.set({
           isConnected: false,
           proxyControlledByOtherExtension: true,
         })
-        return
+        return giveUp()
       }
 
       const randomizedHosts = [...location.hosts].sort(
         () => Math.random() - 0.5
       )
 
-      setPacScript(randomizedHosts).then(() => {
-        fetch(`https://${proxyAuthUrl}/ping/`)
-        syncProxyControl()
-      })
+      await setPacScript(randomizedHosts)
+      if (overtaken()) return
+      syncProxyControl()
     }
 
-    chrome.storage.local.set({ isConnected: true })
+    await chrome.storage.local.set({ isConnected: true })
     setBadge()
+
+    if (refresh) {
+      fetch(`https://${proxyAuthUrl}/ping/`).catch(() => {})
+    } else {
+      checkConnection()
+    }
   })
 }
 
 const disconnect = () => {
+  attempt += 1
   if (!isFirefox) {
     chrome.proxy.settings.set({
       value: { mode: 'direct', rules: {} },
@@ -190,6 +270,7 @@ const disconnect = () => {
     isConnected: false,
     proxyControlledByOtherExtension: false,
   })
+  chrome.storage.local.remove('connectionStatus')
   chrome.action.setBadgeText({ text: '' })
 }
 
@@ -197,6 +278,7 @@ export {
   handleProxyRequest,
   connect,
   disconnect,
+  checkConnection,
   syncProxyControl,
   isOwnProxyHost,
 }

@@ -35,6 +35,12 @@
   "disconnected": {
     "message": "未連線"
   },
+  "connecting": {
+    "message": "正在連線…"
+  },
+  "connectionFailed": {
+    "message": "連線失敗"
+  },
   "goToLocationsPage": {
     "message": "前往位置頁面"
   },
