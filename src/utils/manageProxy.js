@@ -5,6 +5,20 @@ import { getProbeTargets, pickFastestLocation } from './automaticLocation'
 
 const whitelistDomains = ['localhost', '127.0.0.1', mainUrl, ...backupUrls]
 
+const shuffleHosts = (hosts) => [...hosts].sort(() => Math.random() - 0.5)
+
+// Firefox asks for the proxy on every request. The servers are returned in
+// the order picked at connect, so every request tries the same server first,
+// as with Chrome's PAC script. A server missing from that order goes last.
+const inConnectOrder = (hosts, hostOrder, cityCode) => {
+  const hostnames = hostOrder?.cityCode === cityCode ? hostOrder.hostnames : []
+  const rank = (host) => {
+    const index = hostnames.indexOf(host.hostname)
+    return index === -1 ? hostnames.length : index
+  }
+  return [...hosts].sort((a, b) => rank(a) - rank(b))
+}
+
 const handleProxyRequest = (details) => {
   return new Promise((resolve, reject) => {
     const url = new URL(details.url)
@@ -16,7 +30,7 @@ const handleProxyRequest = (details) => {
     }
 
     chrome.storage.local.get(
-      ['isConnected', 'currentLocation', 'locations'],
+      ['isConnected', 'currentLocation', 'locations', 'proxyHostOrder'],
       (storage) => {
         // Automatic times the servers themselves, outside the tunnel.
         if (isOwnProxyHost(hostname, storage.locations)) {
@@ -28,12 +42,18 @@ const handleProxyRequest = (details) => {
           const locations = storage.locations || freeLocations
           const location = locations[storage.currentLocation]
           if (location && location.hosts) {
-            const randomizedHosts = [...location.hosts].sort(() => Math.random() - 0.5)
-            resolve(randomizedHosts.map((host) => ({
-              type: 'https',
-              host: host.hostname,
-              port: host.port || 443,
-            })))
+            const hosts = inConnectOrder(
+              location.hosts,
+              storage.proxyHostOrder,
+              storage.currentLocation
+            )
+            resolve(
+              hosts.map((host) => ({
+                type: 'https',
+                host: host.hostname,
+                port: host.port || 443,
+              }))
+            )
           } else {
             resolve({ type: 'direct' })
           }
@@ -225,7 +245,17 @@ const connect = ({ repick = false, refresh = false } = {}) => {
     if (!location || !location.hosts) return giveUp()
     if (overtaken()) return
 
-    if (!isFirefox) {
+    const randomizedHosts = shuffleHosts(location.hosts)
+
+    if (isFirefox) {
+      await chrome.storage.local.set({
+        proxyHostOrder: {
+          cityCode,
+          hostnames: randomizedHosts.map((host) => host.hostname),
+        },
+      })
+      if (overtaken()) return
+    } else {
       // Refuse to connect while another extension controls the proxy; the
       // flag opens ProxyConflictModal in the popup.
       const { levelOfControl } = await chrome.proxy.settings.get({})
@@ -237,10 +267,6 @@ const connect = ({ repick = false, refresh = false } = {}) => {
         })
         return giveUp()
       }
-
-      const randomizedHosts = [...location.hosts].sort(
-        () => Math.random() - 0.5
-      )
 
       await setPacScript(randomizedHosts)
       if (overtaken()) return
