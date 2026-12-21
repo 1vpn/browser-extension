@@ -285,4 +285,14 @@ test.describe('manifests', () => {
   test('the Firefox build has an add-on id', () => {
     expect(firefox.browser_specific_settings.gecko.id).toBeTruthy()
   })
+
+  test('the Firefox build asks for a Firefox that can run it', () => {
+    // 127 gives a Manifest V3 extension its site access at install, and 128
+    // lets location spoofing run in the page's own world.
+    const [major] = firefox.browser_specific_settings.gecko.strict_min_version
+      .split('.')
+      .map(Number)
+
+    expect(major).toBeGreaterThanOrEqual(128)
+  })
 })
