@@ -12,7 +12,12 @@ const { test, expect, SRC, fakeChrome, load } = require('./support')
 const readJson = (file) =>
   JSON.parse(fs.readFileSync(path.join(SRC, file), 'utf8'))
 
-const localeNames = fs.readdirSync(path.join(SRC, '_locales'))
+// A folder without texts is not a locale yet, and the build leaves it out.
+const localeNames = fs
+  .readdirSync(path.join(SRC, '_locales'))
+  .filter((name) =>
+    fs.existsSync(path.join(SRC, '_locales', name, 'messages.json'))
+  )
 const locales = Object.fromEntries(
   localeNames.map((name) => [name, readJson(`_locales/${name}/messages.json`)])
 )

@@ -17,8 +17,13 @@ const text = (locale, key) => messages(locale)[key].message
 // The languages the dropdown offers: those the popup is translated into (the
 // others only have the two texts of the store listing), with Spanish and
 // Portuguese once each.
+const localesFolder = path.join(__dirname, '../../src/_locales')
 const offered = fs
-  .readdirSync(path.join(__dirname, '../../src/_locales'))
+  .readdirSync(localesFolder)
+  // A folder without texts is not a locale yet.
+  .filter((locale) =>
+    fs.existsSync(path.join(localesFolder, locale, 'messages.json'))
+  )
   .filter((locale) => Object.keys(messages(locale)).length > 2)
   .filter((locale) => !['es_419', 'pt_BR'].includes(locale))
 

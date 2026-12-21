@@ -16,7 +16,12 @@ const readJson = (...parts) =>
   JSON.parse(fs.readFileSync(path.join(...parts), 'utf8'))
 
 const base = readJson(SRC, 'manifest/base.json')
-const localeNames = fs.readdirSync(path.join(SRC, '_locales'))
+// A folder without texts is not a locale yet, and the build leaves it out.
+const localeNames = fs
+  .readdirSync(path.join(SRC, '_locales'))
+  .filter((name) =>
+    fs.existsSync(path.join(SRC, '_locales', name, 'messages.json'))
+  )
 
 const expected = {
   chrome: {
