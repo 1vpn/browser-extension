@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Another VPN",
+  "version": "1.0",
+  "permissions": ["proxy"],
+  "background": { "service_worker": "background.js" }
+}

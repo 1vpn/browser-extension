@@ -52,5 +52,21 @@ Other commands:
 
 ```bash
 yarn prettier      # Format code with Prettier
-yarn test         # Run Playwright tests
+yarn test         # Run the tests
 ```
+
+## Tests
+
+`yarn test` runs three sets of tests with Playwright. None of them needs the internet or touches `build/`:
+
+- `tests/unit`: the code of `src/` in Node, with a stand-in for the browser API. This is also where the Firefox-only code is tested.
+- `tests/build`: builds the extension for Chrome, Firefox and Edge and checks what comes out.
+- `tests/e2e`: the Chrome build in headless Chromium. The 1VPN site, its API and the VPN servers are played by a server on your machine.
+
+```bash
+yarn test --project=unit                  # One set
+yarn test tests/e2e/connection.test.js    # One file
+yarn test:live                            # The real site and VPN servers
+```
+
+`yarn test:live` opens browser windows and uses the real site and VPN servers. Its two login tests need `PREMIUM_USERNAME` and `PREMIUM_PASSWORD` in `.env`.

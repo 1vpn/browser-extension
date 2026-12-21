@@ -13,7 +13,8 @@
     "build-edge": "BROWSER=edge node scripts/build.js",
     "start-edge": "BROWSER=edge node scripts/webserver.js",
     "prettier": "prettier --write '**/*.{js,jsx,ts,tsx,json,css,scss,md}'",
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:live": "LIVE=1 playwright test --project=live"
   },
   "dependencies": {
     "@emotion/react": "^11.11.0",
@@ -58,6 +59,7 @@
     "react-refresh-typescript": "^2.0.7",
     "sass": "^1.57.1",
     "sass-loader": "^13.2.0",
+    "selfsigned": "^5.5.0",
     "source-map-loader": "^3.0.1",
     "style-loader": "^3.3.1",
     "terser-webpack-plugin": "^5.3.6",
