@@ -76,10 +76,9 @@ const MainPage = ({
     })
   }
 
-  const dismissRatingModal = () => {
-    chrome.storage.local.set({ rated: true })
-    setIsRatingModalOpen(false)
-  }
+  // Only Yes or No is an answer: a click next to the question closes it for
+  // now, and it comes back.
+  const closeRatingModal = () => setIsRatingModalOpen(false)
 
   return (
     <Flex
@@ -91,8 +90,8 @@ const MainPage = ({
     >
       <RatingModal
         isOpen={isRatingModalOpen}
-        onClose={dismissRatingModal}
-        onRate={() => setIsRatingModalOpen(false)}
+        onClose={closeRatingModal}
+        onRate={closeRatingModal}
         messages={messages}
       />
       {!isPremium && <BlockedServersWarningModal isConnected={isConnected} messages={messages} />}

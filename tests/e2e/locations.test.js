@@ -251,10 +251,22 @@ test.describe('the rating question on the main page', () => {
 
     await expect(question(popup)).toBeVisible()
 
-    // A click next to it counts as an answer.
+    // A click next to it is no answer: it closes, and the next popup asks
+    // again.
     await popup.mouse.click(10, 10)
     await expect(question(popup)).toHaveCount(0)
-    expect(await extension.stored('rated')).toBe(true)
+    expect(await extension.stored('rated')).toBeUndefined()
+    await popup.close()
+
+    const reopened = await openPopup()
+    await expect(question(reopened)).toBeVisible()
+    await reopened.locator('#ratingNoButton').click()
+    await expect.poll(() => extension.stored('rated')).toBe(true)
+    await reopened.close()
+
+    const afterwards = await openPopup()
+    await expect(afterwards.locator('#proxyToggle')).toBeVisible()
+    await expect(question(afterwards)).toHaveCount(0)
   })
 
   test('is not asked on the first day', async ({ extension, openPopup }) => {

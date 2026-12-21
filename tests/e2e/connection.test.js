@@ -176,7 +176,7 @@ test.describe('a free user on Amsterdam', () => {
       expect(context.pages()).toHaveLength(tabs)
     })
 
-    test('a click next to it closes it, and it stays away', async ({
+    test('a click next to it closes it, and it is asked again on the next disconnect', async ({
       popup,
       extension,
     }) => {
@@ -187,7 +187,13 @@ test.describe('a free user on Amsterdam', () => {
       await popup.mouse.click(10, 10)
 
       await expect(question(popup)).toHaveCount(0)
-      expect(await extension.stored('rated')).toBe(true)
+      expect(await extension.stored('rated')).toBeUndefined()
+      await connect(popup)
+      await disconnect(popup)
+      await expect(question(popup)).toBeVisible()
+
+      await popup.locator('#ratingNoButton').click()
+      await expect.poll(() => extension.stored('rated')).toBe(true)
       await connect(popup)
       await disconnect(popup)
       await expect(question(popup)).toHaveCount(0)
