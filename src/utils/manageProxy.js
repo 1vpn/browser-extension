@@ -5,7 +5,16 @@ import { getProbeTargets, pickFastestLocation } from './automaticLocation'
 
 const whitelistDomains = ['localhost', '127.0.0.1', mainUrl, ...backupUrls]
 
-const shuffleHosts = (hosts) => [...hosts].sort(() => Math.random() - 0.5)
+// Every order is as likely as any other. Sorting with a random answer is not:
+// in Firefox it mostly leaves the first servers of the list in front.
+const shuffleHosts = (hosts) => {
+  const shuffled = [...hosts]
+  for (let last = shuffled.length - 1; last > 0; last -= 1) {
+    const pick = Math.floor(Math.random() * (last + 1))
+    ;[shuffled[last], shuffled[pick]] = [shuffled[pick], shuffled[last]]
+  }
+  return shuffled
+}
 
 // Firefox asks for the proxy on every request. The servers are returned in
 // the order picked at connect, so every request tries the same server first,
@@ -140,45 +149,41 @@ const connectStorageKeys = [
 ]
 
 const CHECK_TIMEOUT = 10000
-const FALLBACK_CHECK_TIMEOUT = 5000
 
-// Neutral addresses that answer with a tiny page, asked in this order. None is
-// on the direct list, so a request to one goes through the VPN.
-const fallbackCheckUrls = [
+// Our own address, which is asked whether the VPN answers. It is not on the
+// direct list, so a request to it goes through the VPN.
+const pingUrl = `https://${proxyAuthUrl}/ping/`
+
+// Neutral addresses that answer with a tiny page. Our own address can be down
+// while the VPN works, so one of these is asked along with it.
+const neutralCheckUrls = [
   'https://captive.apple.com/hotspot-detect.html',
   'https://cp.cloudflare.com/generate_204',
 ]
 
-const fallbackAnswers = (url) =>
-  fetch(url, {
-    mode: 'no-cors',
-    cache: 'no-store',
-    credentials: 'omit',
-    signal: AbortSignal.timeout(FALLBACK_CHECK_TIMEOUT),
-  })
-
-// Whether a request through the VPN gets an answer. Our own address is asked
-// first. It can be down while the VPN works, so when it fails the fallback
-// addresses are asked one after the other.
-const vpnAnswers = async () => {
-  const ownAnswer = await fetch(`https://${proxyAuthUrl}/ping/`, {
+// Resolves when a request to `url` gets an answer in time, and rejects when
+// it does not. Only our own address lets the extension read its answer.
+const answers = (url) => {
+  const isOwn = url === pingUrl
+  return fetch(url, {
     cache: 'no-store',
     signal: AbortSignal.timeout(CHECK_TIMEOUT),
+    ...(isOwn ? {} : { mode: 'no-cors', credentials: 'omit' }),
+  }).then((response) => {
+    if (isOwn && !response.ok) throw new Error(`Status ${response.status}`)
   })
-    .then((response) => response.ok)
-    .catch(() => false)
+}
 
-  if (ownAnswer) return true
+// Whether the VPN answers. Our own address and one of the neutral ones,
+// picked at random, are asked at the same time, and one answer is enough.
+const vpnAnswers = () => {
+  const neutralUrl =
+    neutralCheckUrls[Math.floor(Math.random() * neutralCheckUrls.length)]
 
-  for (const url of fallbackCheckUrls) {
-    const answered = await fallbackAnswers(url).then(
-      () => true,
-      () => false
-    )
-    if (answered) return true
-  }
-
-  return false
+  return Promise.any([answers(pingUrl), answers(neutralUrl)]).then(
+    () => true,
+    () => false
+  )
 }
 
 // Counts connects and disconnects, so a connect or a check that was overtaken
@@ -187,17 +192,57 @@ let attempt = 0
 
 // Stores whether the VPN answers: `connectionStatus` becomes 'connected' or
 // 'failed'. The proxy stays set either way.
-const checkConnection = async () => {
+//
+// The server in use is asked. With `moveOn`, as at a connect, a server that
+// does not answer goes to the end of the order and the next server of the
+// location is asked, until one answers or all were asked: the browser does
+// not move on by itself from a server that takes the connection and then
+// stays silent.
+const checkConnection = async ({ moveOn = false } = {}) => {
   const thisAttempt = attempt
+  const stillOn = async () => {
+    const { isConnected } = await chrome.storage.local.get(['isConnected'])
+    return thisAttempt === attempt && isConnected
+  }
+  const store = (connectionStatus) =>
+    chrome.storage.local.set({ connectionStatus })
 
-  const works = await vpnAnswers()
+  const storage = await chrome.storage.local.get([
+    'currentLocation',
+    'locations',
+    'proxyHostOrder',
+  ])
+  const cityCode = storage.currentLocation
+  const location = (storage.locations || freeLocations)[cityCode]
+  let hosts = inConnectOrder(
+    location?.hosts || [],
+    storage.proxyHostOrder,
+    cityCode
+  )
 
-  const { isConnected } = await chrome.storage.local.get(['isConnected'])
-  if (thisAttempt !== attempt || !isConnected) return
+  // Puts the next server of the location first. After the last one the order
+  // is the one it started with.
+  const moveToNextServer = async () => {
+    hosts = [...hosts.slice(1), hosts[0]]
+    await chrome.storage.local.set({
+      proxyHostOrder: {
+        cityCode,
+        hostnames: hosts.map((host) => host.hostname),
+      },
+    })
+    if (!isFirefox) await setPacScript(hosts)
+  }
 
-  chrome.storage.local.set({
-    connectionStatus: works ? 'connected' : 'failed',
-  })
+  const servers = moveOn && hosts.length > 1 ? hosts.length : 1
+  for (let asked = 1; asked <= servers; asked += 1) {
+    const works = await vpnAnswers()
+    if (!(await stillOn())) return
+    if (works) return store('connected')
+
+    if (servers > 1) await moveToNextServer()
+  }
+
+  store('failed')
 }
 
 // With Automatic on, a connect from disconnected picks the fastest location
@@ -284,9 +329,9 @@ const connect = ({ repick = false, refresh = false } = {}) => {
     setBadge()
 
     if (refresh) {
-      fetch(`https://${proxyAuthUrl}/ping/`).catch(() => {})
+      fetch(pingUrl).catch(() => {})
     } else {
-      checkConnection()
+      checkConnection({ moveOn: true })
     }
   })
 }

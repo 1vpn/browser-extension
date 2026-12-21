@@ -16,7 +16,8 @@ const {
 
 const amsHostnames = locations.ams.hosts.map((host) => host.hostname)
 
-const PING = 'https://cloudflaircdn.com/ping/'
+const { proxyAuthUrl } = load('utils/constants', fakeChrome())
+const PING = `https://${proxyAuthUrl}/ping/`
 const FALLBACKS = [
   'https://captive.apple.com/hotspot-detect.html',
   'https://cp.cloudflare.com/generate_204',
@@ -60,6 +61,27 @@ const serversOf = (location) =>
 
 const status = (chrome) => eventually(() => chrome.store.connectionStatus)
 
+// The check asks a server two addresses at the same time: our own and one of
+// the neutral ones. How many times a server was asked.
+const timesAsked = (requests) => {
+  const asked = requests.map((request) => request.url)
+  for (let index = 0; index < asked.length; index += 2) {
+    expect(asked[index]).toBe(PING)
+    expect(FALLBACKS).toContain(asked[index + 1])
+  }
+  return asked.length / 2
+}
+
+// A network in which the servers in `silent` take the connection and say
+// nothing: a request gets an answer only when the server that is tried first
+// is another one.
+const silentServers = (chrome, silent) =>
+  stubFetch(() =>
+    silent.includes(chrome.store.proxyHostOrder?.hostnames[0])
+      ? unreachable()
+      : {}
+  )
+
 test.describe('connect', () => {
   test('goes from connecting to connected and shows the country on the badge', async () => {
     const chrome = fakeChrome({ currentLocation: 'ams' })
@@ -77,7 +99,7 @@ test.describe('connect', () => {
       textColor: '#fff',
       backgroundColor: '#22c774',
     })
-    expect(requests.map((request) => request.url)).toEqual([PING])
+    expect(timesAsked(requests)).toBe(1)
   })
 
   test('in Chrome sets one PAC script that lists every server once', async () => {
@@ -118,7 +140,7 @@ test.describe('connect', () => {
       expect(findProxy(pacScript, host), host).toBe('DIRECT')
     }
     // The address of the connection check has to go through the VPN.
-    expect(findProxy(pacScript, 'cloudflaircdn.com')).not.toBe('DIRECT')
+    expect(findProxy(pacScript, proxyAuthUrl)).not.toBe('DIRECT')
   })
 
   test('uses the servers the API sent a paying user', async () => {
@@ -145,24 +167,107 @@ test.describe('connect', () => {
     await status(chrome).toBe('failed')
 
     expect(chrome.store.isConnected).toBe(true)
-    expect(chrome.proxySettings).toHaveLength(1)
-    expect(chrome.proxySettings[0].value.mode).toBe('pac_script')
-    // Our own address first, then the neutral ones, one after the other.
-    expect(requests.map((request) => request.url)).toEqual([PING, ...FALLBACKS])
+    expect(chrome.proxySettings.at(-1).value.mode).toBe('pac_script')
+    // Each of the five servers was asked once.
+    expect(timesAsked(requests)).toBe(5)
+    const triedFirst = chrome.proxySettings.map(
+      (details) =>
+        findProxy(details.value.pacScript.data, 'example.com').split(';')[0]
+    )
+    expect(new Set(triedFirst).size).toBe(5)
+    // In the end the servers are in the order the connect picked.
+    expect(triedFirst.at(-1)).toBe(triedFirst[0])
   })
 
-  for (const address of FALLBACKS) {
-    test(`is connected when only ${
+  for (const browser of ['chrome', 'firefox']) {
+    test(`in ${browser} moves on from a silent server to the next one of the location`, async () => {
+      const silent = ['ams-1.example', 'ams-3.example']
+      const chrome = fakeChrome({ currentLocation: 'ams' })
+      const { connect, disconnect } = load('utils/manageProxy', chrome, browser)
+      const requests = silentServers(chrome, silent)
+
+      for (let connects = 1; connects <= 15; connects += 1) {
+        requests.length = 0
+        connect()
+        await status(chrome).toBe('connected')
+
+        const { hostnames } = chrome.store.proxyHostOrder
+        expect(silent).not.toContain(hostnames[0])
+        expect([...hostnames].sort()).toEqual(amsHostnames)
+        // At most the two silent servers, then one that answers.
+        expect(timesAsked(requests)).toBeLessThanOrEqual(3)
+        if (browser === 'chrome') {
+          expect(pacServers(chrome)).toEqual(
+            hostnames.map(
+              (hostname) =>
+                `HTTPS ${hostname}:${hostname === 'ams-5.example' ? 8443 : 443}`
+            )
+          )
+        }
+        disconnect()
+      }
+    })
+  }
+
+  // Which neutral address is asked is left to chance: 0 is the first one.
+  FALLBACKS.forEach((address, index) => {
+    test(`is connected when our own address is down and ${
       new URL(address).hostname
     } answers`, async () => {
       const chrome = fakeChrome({ currentLocation: 'ams' })
       const { connect } = load('utils/manageProxy', chrome)
-      network({ answering: [address] })
+      const requests = network({ answering: [address] })
+      const realRandom = Math.random
+      Math.random = () => index / FALLBACKS.length
 
+      try {
+        connect()
+        await status(chrome).toBe('connected')
+      } finally {
+        Math.random = realRandom
+      }
+
+      // The first server already counts as working: no other one is tried.
+      expect(requests.map((request) => request.url)).toEqual([PING, address])
+      expect(chrome.proxySettings).toHaveLength(1)
+    })
+  })
+
+  test('does not wait for our own address when the neutral one has answered', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams' })
+    const { connect } = load('utils/manageProxy', chrome)
+    // Our own address hangs until the request is given up.
+    const requests = stubFetch((url, { signal }) =>
+      url === PING
+        ? new Promise((resolve, reject) => {
+            signal.addEventListener('abort', () => reject(signal.reason))
+          })
+        : {}
+    )
+
+    const started = Date.now()
+    connect()
+    await status(chrome).toBe('connected')
+
+    expect(Date.now() - started).toBeLessThan(2000)
+    expect(timesAsked(requests)).toBe(1)
+    expect(chrome.proxySettings).toHaveLength(1)
+  })
+
+  test('asks either neutral address, not always the same one', async () => {
+    const chrome = fakeChrome({ currentLocation: 'sgp' })
+    const { connect, disconnect } = load('utils/manageProxy', chrome)
+    const requests = network({ answering: FALLBACKS })
+
+    for (let connects = 1; connects <= 40; connects += 1) {
       connect()
       await status(chrome).toBe('connected')
-    })
-  }
+      disconnect()
+    }
+
+    const asked = requests.map((request) => request.url)
+    for (const address of FALLBACKS) expect(asked).toContain(address)
+  })
 
   test('does not count an error page from our own address as an answer', async () => {
     const chrome = fakeChrome({ currentLocation: 'ams' })
@@ -357,6 +462,35 @@ test.describe('connect', () => {
     expect(triedFirst.size).toBeGreaterThan(1)
   })
 
+  test('every server is tried first about as often as the others', async () => {
+    const hosts = Array.from({ length: 25 }, (_, index) => ({
+      hostname: `ams-${index + 1}.example`,
+    }))
+    const chrome = fakeChrome({
+      currentLocation: 'ams',
+      locations: { ams: { ...locations.ams, hosts } },
+    })
+    const { connect, disconnect } = load('utils/manageProxy', chrome, 'firefox')
+    network()
+
+    const connects = 1000
+    const timesFirst = {}
+    for (let count = 0; count < connects; count += 1) {
+      connect()
+      await status(chrome).toBe('connected')
+      const [first] = chrome.store.proxyHostOrder.hostnames
+      timesFirst[first] = (timesFirst[first] || 0) + 1
+      disconnect()
+    }
+
+    // 40 each when even. Sorting with a random answer gave the first server
+    // of the list about 100.
+    for (const { hostname } of hosts) {
+      expect(timesFirst[hostname], hostname).toBeGreaterThan(12)
+      expect(timesFirst[hostname], hostname).toBeLessThan(80)
+    }
+  })
+
   test('a check that a newer connect has overtaken reports nothing', async () => {
     const chrome = fakeChrome({ currentLocation: 'ams' })
     const { connect } = load('utils/manageProxy', chrome)
@@ -499,7 +633,7 @@ test.describe('connect with Automatic on', () => {
     await status(chrome).toBe('connected')
 
     expect(chrome.store.currentLocation).toBe('ams')
-    expect(requests.map((request) => request.url)).toEqual([PING])
+    expect(timesAsked(requests)).toBe(1)
   })
 
   test('picks again while connected when asked to, timing the servers outside the VPN', async () => {
@@ -587,6 +721,103 @@ test.describe('checkConnection', () => {
     await checkConnection()
 
     expect(chrome.store.connectionStatus).toBe('failed')
+  })
+
+  const onSilentServer = () =>
+    fakeChrome({
+      currentLocation: 'ams',
+      isConnected: true,
+      connectionStatus: 'connected',
+      proxyHostOrder: {
+        cityCode: 'ams',
+        hostnames: ['ams-2.example', 'ams-4.example', 'ams-1.example'],
+      },
+    })
+
+  test('stays on its server, also when that one went silent', async () => {
+    const chrome = onSilentServer()
+    const before = chrome.store.proxyHostOrder
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const requests = silentServers(chrome, ['ams-2.example'])
+
+    await checkConnection()
+
+    expect(chrome.store.connectionStatus).toBe('failed')
+    expect(chrome.store.proxyHostOrder).toEqual(before)
+    expect(chrome.proxySettings).toEqual([])
+    expect(timesAsked(requests)).toBe(1)
+  })
+
+  test('when told to move on, leaves a silent server for the next one', async () => {
+    const chrome = onSilentServer()
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const requests = silentServers(chrome, ['ams-2.example'])
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('connected')
+    expect(chrome.store.proxyHostOrder).toEqual({
+      cityCode: 'ams',
+      hostnames: [
+        'ams-4.example',
+        'ams-1.example',
+        'ams-3.example',
+        'ams-5.example',
+        'ams-2.example',
+      ],
+    })
+    expect(pacServers(chrome)[0]).toBe('HTTPS ams-4.example:443')
+    expect(timesAsked(requests)).toBe(2)
+  })
+
+  test('leaves the servers as they are while the VPN answers', async () => {
+    const order = { cityCode: 'ams', hostnames: [...amsHostnames].reverse() }
+    const chrome = fakeChrome({
+      currentLocation: 'ams',
+      isConnected: true,
+      proxyHostOrder: order,
+    })
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const requests = network()
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('connected')
+    expect(chrome.store.proxyHostOrder).toEqual(order)
+    expect(chrome.proxySettings).toEqual([])
+    expect(timesAsked(requests)).toBe(1)
+  })
+
+  test('with one server asks that server once', async () => {
+    const chrome = fakeChrome({ currentLocation: 'sgp', isConnected: true })
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const requests = network({ answering: [] })
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('failed')
+    expect(chrome.proxySettings).toEqual([])
+    expect(timesAsked(requests)).toBe(1)
+  })
+
+  test('gives each address ten seconds', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams', isConnected: true })
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const waits = []
+    const realTimeout = AbortSignal.timeout
+    AbortSignal.timeout = (delay) => {
+      waits.push(delay)
+      return realTimeout.call(AbortSignal, delay)
+    }
+    network({ answering: [] })
+
+    try {
+      await checkConnection()
+    } finally {
+      AbortSignal.timeout = realTimeout
+    }
+
+    expect(waits).toEqual([10000, 10000])
   })
 
   test('says nothing while disconnected', async () => {
@@ -832,9 +1063,7 @@ test.describe('the Firefox request handler', () => {
       expect(await route(handleProxyRequest, url), url).toBe('direct')
     }
     // The address of the connection check has to go through the VPN.
-    expect(
-      await route(handleProxyRequest, 'https://cloudflaircdn.com/ping/')
-    ).toEqual(amsHostnames)
+    expect(await route(handleProxyRequest, PING)).toEqual(amsHostnames)
   })
 
   test('an address that only ends like one of ours goes through the VPN', async () => {

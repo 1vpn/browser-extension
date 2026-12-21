@@ -198,15 +198,7 @@ const connect = async (popup) => {
 }
 
 // The username and password for the free servers, as the source has them.
-// The file reads the browser API once when it loads.
-const freeCredentials = (() => {
-  global.chrome = { i18n: { getUILanguage: () => 'en' } }
-  try {
-    return require('../../src/utils/constants').freeCredentials
-  } finally {
-    delete global.chrome
-  }
-})()
+const { freeCredentials } = require('../constants')
 
 module.exports = {
   test,

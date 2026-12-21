@@ -6,10 +6,11 @@ const {
   freeCredentials,
   connect,
 } = require('./fixtures')
+const { proxyAuthUrl } = require('../constants')
 
 // The toggle on the main page, and where the traffic of the browser goes.
 
-const CHECK = 'cloudflaircdn.com'
+const CHECK = proxyAuthUrl
 const FALLBACK_CHECKS = ['captive.apple.com', 'cp.cloudflare.com']
 const AMSTERDAM = /^ams-\d\.vpn\.test$/
 
@@ -17,6 +18,29 @@ const label = (popup, text) => popup.getByText(text, { exact: true })
 
 test.describe('a free user on Amsterdam', () => {
   test.use({ stored: manualLocation })
+
+  test('never ends up on a server that takes the connection and stays silent', async ({
+    popup,
+    server,
+    visit,
+  }) => {
+    // The browser does not move on from such a server by itself.
+    server.silent.add('ams-1.vpn.test').add('ams-2.vpn.test')
+
+    for (let connects = 1; connects <= 6; connects += 1) {
+      await popup.locator('#proxyToggle').click()
+      await expect(label(popup, 'Connected')).toBeVisible()
+      expect(await visit('https://example.com/')).toBe('ams-3.vpn.test')
+
+      await popup.bringToFront()
+      await popup.locator('#proxyToggle').click()
+      await expect(label(popup, 'Disconnected')).toBeVisible()
+      // The rating question, the first time.
+      if (await popup.locator('#ratingNoButton').count()) {
+        await popup.locator('#ratingNoButton').click()
+      }
+    }
+  })
 
   test('starts disconnected', async ({ popup, extension, visit }) => {
     await expect(label(popup, 'Disconnected')).toBeVisible()
@@ -284,7 +308,10 @@ test.describe('a free user on Amsterdam', () => {
 
     const asked = server.tunnels.map((tunnel) => tunnel.target)
     expect(asked).toContain(CHECK)
-    expect(asked).toContain(FALLBACK_CHECKS[0])
+    // One of the neutral addresses, whichever.
+    expect(asked.filter((host) => FALLBACK_CHECKS.includes(host))).toHaveLength(
+      1
+    )
   })
 
   test('a popup that is opened later checks the connection again', async ({

@@ -17,6 +17,8 @@ const { SSL_OP_NO_TICKET } = require('crypto').constants
 //   down         hosts that cannot be reached, directly or through the VPN
 //                (takeDown(host) also cuts the connections that are open)
 //   failing      hosts that answer every request with a 503 page
+//   silent       VPN servers that take the connection and then close it
+//                without a word, for a request to them and for a tunnel
 //   delay        (host) => milliseconds before that host answers
 // What a test can read:
 //   requests     every request: { host, method, path, via, headers, body },
@@ -35,6 +37,7 @@ const startServer = async ({ key, cert }) => {
     apiStatus: 200,
     down: new Set(),
     failing: new Set(),
+    silent: new Set(),
     delay: () => 0,
     requests: [],
     tunnels: [],
@@ -61,6 +64,8 @@ const startServer = async ({ key, cert }) => {
     const host = (request.headers.host || '').replace(/:\d+$/, '')
     const path = request.url
     const via = request.socket.vpnServer || null
+
+    if (!via && server.silent.has(host)) return request.socket.destroy()
 
     let body = ''
     for await (const chunk of request) body += chunk
@@ -120,6 +125,8 @@ const startServer = async ({ key, cert }) => {
     const vpnServer = request.socket.servername
     const target = request.url.replace(/:\d+$/, '')
     const credentials = request.headers['proxy-authorization']
+
+    if (server.silent.has(vpnServer)) return socket.destroy()
 
     if (!credentials) {
       socket.end(

@@ -111,7 +111,8 @@ test.describe('when the browser starts', () => {
     await eventually(() => chrome.store.proxyControlledByOtherExtension).toBe(
       true
     )
-    expect(urls(requests)).toEqual(['https://cloudflaircdn.com/ping/'])
+    const { proxyAuthUrl } = source('utils/constants')
+    expect(urls(requests)).toEqual([`https://${proxyAuthUrl}/ping/`])
   })
 
   test('left disconnected: no badge and no request', async () => {

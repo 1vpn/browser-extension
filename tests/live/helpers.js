@@ -1,4 +1,5 @@
 const { expect } = require('./fixtures')
+const { proxyAuthUrl } = require('../constants')
 require('dotenv').config()
 
 const CONNECT_TIMEOUT = 30000
@@ -69,14 +70,14 @@ async function getGeolocation(page) {
 // The IP address the internet sees. Asked from an address that goes through
 // the VPN: 1vpn.org itself never does.
 async function checkIP(page) {
-  return page.evaluate(async () => {
-    const response = await fetch('https://cloudflaircdn.com/ip/', {
+  return page.evaluate(async (host) => {
+    const response = await fetch(`https://${host}/ip/`, {
       cache: 'no-store',
       signal: AbortSignal.timeout(10000),
     })
     const data = await response.json()
     return data.ip
-  })
+  }, proxyAuthUrl)
 }
 
 // Waits until the IP address is another one than `previousIP`, and gives the
