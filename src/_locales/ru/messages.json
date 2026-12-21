@@ -66,10 +66,10 @@
     "message": "Отключить WebRTC"
   },
   "spoofGeolocationSubTitle": {
-    "message": "Подделка API геолокации HTML5, чтобы соответствовать вашему текущему местоположению VPN."
+    "message": "Подстройте геолокацию HTML5 под местоположение VPN"
   },
   "disableWebRtcSubTitle": {
-    "message": "Отключите WebRTC, чтобы предотвратить утечку вашего реального IP-адреса."
+    "message": "Предотвратите утечку IP-адреса через WebRTC"
   },
   "language": {
     "message": "Язык"
@@ -156,7 +156,7 @@
     "message": "Выберите свой план"
   },
   "automatic": {
-    "message": "Автоматически"
+    "message": "Авто"
   },
   "fastestAvailable": {
     "message": "Самый быстрый из доступных"

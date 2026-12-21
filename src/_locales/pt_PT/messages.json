@@ -66,7 +66,7 @@
     "message": "Desativar WebRTC"
   },
   "spoofGeolocationSubTitle": {
-    "message": "Falsifique a API de Geolocalização HTML5 para coincidir com sua localização atual de VPN."
+    "message": "Ajuste a geolocalização HTML5 à localização da VPN"
   },
   "disableWebRtcSubTitle": {
     "message": "Desative o WebRTC para evitar que seu endereço IP real vaze."
