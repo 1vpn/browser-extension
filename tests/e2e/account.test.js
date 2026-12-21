@@ -176,6 +176,57 @@ test.describe('a user with a paid plan', () => {
   })
 })
 
+test.describe('a user with a paid plan on a location with many servers', () => {
+  const servers = [1, 2, 3, 4, 5, 6].map((n) => `nrt-${n}.vpn.test`)
+
+  test.use({
+    stored: { ...choseFree, automaticLocation: false, currentLocation: 'nrt' },
+    user: {
+      ...paidUser,
+      locations: Object.values({
+        ...premiumLocations,
+        nrt: {
+          ...premiumLocations.nrt,
+          hosts: servers.map((hostname) => ({ hostname })),
+        },
+      }),
+    },
+  })
+
+  test('stays on the same server when the popup is opened again', async ({
+    popup,
+    openPopup,
+    extension,
+    server,
+    visit,
+  }) => {
+    await expect.poll(() => extension.stored('isPremium')).toBe(true)
+    await connect(popup)
+    const order = async () => {
+      const { data } = (await extension.proxy()).value.pacScript
+      return [...data.matchAll(/HTTPS ([^:]+):/g)].map(([, host]) => host)
+    }
+    const atConnect = await order()
+    expect([...atConnect].sort()).toEqual(servers)
+    expect(await visit('https://example.com/')).toBe(atConnect[0])
+
+    for (let opens = 1; opens <= 4; opens++) {
+      const asked = userDataRequests(server).length
+      const again = await openPopup()
+      // The popup asks the API, and its answer sets the servers again.
+      await expect
+        .poll(() => userDataRequests(server).length)
+        .toBeGreaterThan(asked)
+      await expect(label(again, 'Connected')).toBeVisible()
+      await again.waitForTimeout(500)
+
+      expect(await order()).toEqual(atConnect)
+      expect(await visit('https://example.com/')).toBe(atConnect[0])
+      await again.close()
+    }
+  })
+})
+
 test.describe('a logged-in user without a paid plan', () => {
   test.use({
     stored: choseFree,

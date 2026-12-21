@@ -10,6 +10,7 @@ const shuffleHosts = (hosts) => [...hosts].sort(() => Math.random() - 0.5)
 // Firefox asks for the proxy on every request. The servers are returned in
 // the order picked at connect, so every request tries the same server first,
 // as with Chrome's PAC script. A server missing from that order goes last.
+// A refresh puts the servers in that order too, in both browsers.
 const inConnectOrder = (hosts, hostOrder, cityCode) => {
   const hostnames = hostOrder?.cityCode === cityCode ? hostOrder.hostnames : []
   const rank = (host) => {
@@ -135,6 +136,7 @@ const connectStorageKeys = [
   'locations',
   'automaticLocation',
   'isConnected',
+  'proxyHostOrder',
 ]
 
 const CHECK_TIMEOUT = 10000
@@ -245,17 +247,22 @@ const connect = ({ repick = false, refresh = false } = {}) => {
     if (!location || !location.hosts) return giveUp()
     if (overtaken()) return
 
-    const randomizedHosts = shuffleHosts(location.hosts)
+    // A refresh keeps the order of the connection it refreshes, so the
+    // server in use stays the same. A connect picks a new order.
+    const keepsOrder = refresh && storage.proxyHostOrder?.cityCode === cityCode
+    const orderedHosts = keepsOrder
+      ? inConnectOrder(location.hosts, storage.proxyHostOrder, cityCode)
+      : shuffleHosts(location.hosts)
 
-    if (isFirefox) {
-      await chrome.storage.local.set({
-        proxyHostOrder: {
-          cityCode,
-          hostnames: randomizedHosts.map((host) => host.hostname),
-        },
-      })
-      if (overtaken()) return
-    } else {
+    await chrome.storage.local.set({
+      proxyHostOrder: {
+        cityCode,
+        hostnames: orderedHosts.map((host) => host.hostname),
+      },
+    })
+    if (overtaken()) return
+
+    if (!isFirefox) {
       // Refuse to connect while another extension controls the proxy; the
       // flag opens ProxyConflictModal in the popup.
       const { levelOfControl } = await chrome.proxy.settings.get({})
@@ -268,7 +275,7 @@ const connect = ({ repick = false, refresh = false } = {}) => {
         return giveUp()
       }
 
-      await setPacScript(randomizedHosts)
+      await setPacScript(orderedHosts)
       if (overtaken()) return
       syncProxyControl()
     }

@@ -264,6 +264,84 @@ test.describe('connect', () => {
     expect(requests.map((request) => request.url)).toEqual([PING])
   })
 
+  test('a refresh keeps the servers in the order picked at connect', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams' })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect()
+    await status(chrome).toBe('connected')
+    const atConnect = pacServers(chrome)
+    expect([...atConnect].sort()).toEqual(serversOf(locations.ams).sort())
+
+    for (let refreshes = 1; refreshes <= 5; refreshes++) {
+      connect({ refresh: true })
+      await eventually(() => chrome.proxySettings.length).toBe(1 + refreshes)
+      await settled()
+
+      expect(pacServers(chrome)).toEqual(atConnect)
+    }
+  })
+
+  test('a refresh puts a new server last and leaves out one that is gone', async () => {
+    const chrome = fakeChrome({
+      currentLocation: 'ams',
+      isConnected: true,
+      connectionStatus: 'connected',
+      proxyHostOrder: {
+        cityCode: 'ams',
+        hostnames: ['ams-3.example', 'ams-1.example', 'ams-2.example'],
+      },
+      locations: {
+        ams: {
+          ...locations.ams,
+          hosts: [
+            { hostname: 'ams-9.example' },
+            { hostname: 'ams-1.example' },
+            { hostname: 'ams-3.example' },
+          ],
+        },
+      },
+    })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect({ refresh: true })
+    await eventually(() => chrome.proxySettings.length).toBe(1)
+    await settled()
+
+    const hostnames = ['ams-3.example', 'ams-1.example', 'ams-9.example']
+    expect(pacServers(chrome)).toEqual(
+      hostnames.map((hostname) => `HTTPS ${hostname}:443`)
+    )
+    expect(chrome.store.proxyHostOrder).toEqual({ cityCode: 'ams', hostnames })
+  })
+
+  test('in Firefox a refresh keeps the saved order too', async () => {
+    const hostnames = [...amsHostnames].reverse()
+    const chrome = fakeChrome({
+      currentLocation: 'ams',
+      isConnected: true,
+      connectionStatus: 'connected',
+      proxyHostOrder: { cityCode: 'ams', hostnames },
+    })
+    const { connect, handleProxyRequest } = load(
+      'utils/manageProxy',
+      chrome,
+      'firefox'
+    )
+    const requests = network()
+
+    connect({ refresh: true })
+    await eventually(() => requests.length).toBe(1)
+    await settled()
+
+    expect(chrome.store.proxyHostOrder).toEqual({ cityCode: 'ams', hostnames })
+    expect(await route(handleProxyRequest, 'https://example.com/')).toEqual(
+      hostnames
+    )
+  })
+
   test('in Chrome the server that is tried first changes from one connect to the next', async () => {
     const chrome = fakeChrome({ currentLocation: 'ams' })
     const { connect } = load('utils/manageProxy', chrome)
