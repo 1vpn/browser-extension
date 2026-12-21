@@ -222,97 +222,24 @@ test.describe('with Automatic on and connected', () => {
   })
 })
 
-// Singapore is the location that asks for a rating first.
-test.describe('the question before connecting to Singapore', () => {
+test.describe('the rating question', () => {
   test.use({ stored: manualLocation })
 
-  const question = (popup) => popup.getByText('Are You Enjoying 1VPN?')
-
-  test('is asked the first time, before anything connects', async ({
+  test('is not asked before connecting to Singapore', async ({
     popup,
     extension,
   }) => {
     await openLocations(popup)
+
     await popup.locator('#sgp').click()
-
-    await expect(question(popup)).toBeVisible()
-    await expect(popup.locator('#ratingYesButton')).toHaveText('Yes')
-    await expect(popup.locator('#ratingNoButton')).toHaveText('No')
-    expect(await extension.stored('ratingPromptShown')).toBe(true)
-    expect(await extension.stored('isConnected')).toBeFalsy()
-  })
-
-  test('Yes opens the reviews in the store', async ({
-    popup,
-    context,
-    extension,
-  }) => {
-    await openLocations(popup)
-    await popup.locator('#sgp').click()
-
-    const [store] = await Promise.all([
-      context.waitForEvent('page'),
-      popup.locator('#ratingYesButton').click(),
-    ])
-
-    await expect(store).toHaveURL(
-      'https://chromewebstore.google.com/detail/akcocjjpkmlniicdeemdceeajlmoabhg/reviews?hl=en-US'
-    )
-    await expect(question(popup)).toHaveCount(0)
-    expect(await extension.stored('rated')).toBe(true)
-  })
-
-  test('No closes it and opens nothing', async ({
-    popup,
-    context,
-    extension,
-  }) => {
-    await openLocations(popup)
-    await popup.locator('#sgp').click()
-    const tabs = context.pages().length
-
-    await popup.locator('#ratingNoButton').click()
-
-    await expect(question(popup)).toHaveCount(0)
-    await expect.poll(() => extension.stored('rated')).toBe(true)
-    expect(context.pages()).toHaveLength(tabs)
-  })
-
-  test('a click next to it connects to Singapore', async ({
-    popup,
-    extension,
-  }) => {
-    await openLocations(popup)
-    await popup.locator('#sgp').click()
-    await expect(question(popup)).toBeVisible()
-
-    await popup.mouse.click(10, 10)
 
     await expect(label(popup, 'Connected')).toBeVisible()
-    await expect(popup.locator('#locationsPageButton')).toContainText(
-      'Singapore'
-    )
+    await expect(popup.getByText('Are You Enjoying 1VPN?')).toHaveCount(0)
     expect(await extension.stored('currentLocation')).toBe('sgp')
   })
-
-  for (const answered of ['ratingPromptShown', 'rated']) {
-    test(`is not asked again once ${answered} is stored`, async ({
-      popup,
-      extension,
-    }) => {
-      await extension.store({ [answered]: true })
-      await openLocations(popup)
-
-      await popup.locator('#sgp').click()
-
-      await expect(label(popup, 'Connected')).toBeVisible()
-      await expect(question(popup)).toHaveCount(0)
-      expect(await extension.stored('currentLocation')).toBe('sgp')
-    })
-  }
 })
 
-test.describe('the same question on the main page', () => {
+test.describe('the rating question on the main page', () => {
   const DAY = 24 * 60 * 60 * 1000
   const question = (popup) => popup.getByText('Are You Enjoying 1VPN?')
 

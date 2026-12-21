@@ -146,8 +146,7 @@ const freeLocations = {
       }
     ],
     "latitude": 1.314,
-    "longitude": 103.6831,
-    "ratingPrompt": true
+    "longitude": 103.6831
   },
   "lax": {
     "city": "Los Angeles",

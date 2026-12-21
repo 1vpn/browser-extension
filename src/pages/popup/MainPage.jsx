@@ -64,6 +64,18 @@ const MainPage = ({
     })
   }, [installDate])
 
+  // Switching a working connection off brings up the same question, every
+  // time until it is answered.
+  const handleToggleClick = () => {
+    handleConnectionToggle()
+    if (status !== 'connected') return
+    chrome.storage.local.get(['rated', 'ratingPromptShown'], (storage) => {
+      if (!storage.rated && !storage.ratingPromptShown) {
+        setIsRatingModalOpen(true)
+      }
+    })
+  }
+
   const dismissRatingModal = () => {
     chrome.storage.local.set({ rated: true })
     setIsRatingModalOpen(false)
@@ -132,7 +144,7 @@ const MainPage = ({
         >
           <Button
             id="proxyToggle"
-            onClick={() => handleConnectionToggle()}
+            onClick={handleToggleClick}
             title={statusLabel}
             sx={{
               appearance: 'none',

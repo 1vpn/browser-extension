@@ -22,7 +22,6 @@ const locations = {
     countryCode: 'sg',
     latitude: 1.314,
     longitude: 103.6831,
-    ratingPrompt: true,
     hosts: [{ hostname: 'sgp-1.vpn.test' }, { hostname: 'sgp-2.vpn.test' }],
   },
   lax: {

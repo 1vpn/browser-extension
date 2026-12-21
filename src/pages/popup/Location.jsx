@@ -15,7 +15,6 @@ const Location = ({
   isPremium,
   location,
   handleLocationToggle,
-  setRatingPromptLocation,
 }) => {
   const handleClick = async () => {
     if (link) {
@@ -33,15 +32,6 @@ const Location = ({
     if (location.isPremium) {
       chrome.tabs.create({
         url: `https://${activeUrl}/select_plan`,
-      })
-    } else if (location.ratingPrompt) {
-      chrome.storage.local.get(['rated', 'ratingPromptShown'], (result) => {
-        if (result.rated || result.ratingPromptShown) {
-          handleLocationToggle(location)
-        } else {
-          chrome.storage.local.set({ ratingPromptShown: true })
-          setRatingPromptLocation(location)
-        }
       })
     } else {
       handleLocationToggle(location)

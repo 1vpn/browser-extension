@@ -1,11 +1,10 @@
-import { Fragment, useState, useContext } from 'react'
+import { Fragment, useContext } from 'react'
 import { Flex, Text } from 'theme-ui'
 import { PageContext } from 'context/PageContext'
 import flags from 'utils/flags'
 import PageHeader from './PageHeader'
 import Location from './Location'
 import AutomaticIcon from './AutomaticIcon'
-import RatingModal from './RatingModal'
 import Arrow from 'assets/arrow.svg'
 
 const LocationsPage = ({
@@ -19,7 +18,6 @@ const LocationsPage = ({
   isPremium,
 }) => {
   const { goBackPage } = useContext(PageContext)
-  const [ratingPromptLocation, setRatingPromptLocation] = useState(null)
 
   const sortedLocations = Object.values(locations).sort((a, b) => {
     if (!isPremium) {
@@ -38,16 +36,6 @@ const LocationsPage = ({
         left={<Text sx={{ fontSize: '20px' }}>{messages.locations}</Text>}
         rightIcon={Arrow}
         onRightClick={goBackPage}
-      />
-      <RatingModal
-        messages={messages}
-        isOpen={!!ratingPromptLocation}
-        onClose={() => {
-          const location = ratingPromptLocation
-          setRatingPromptLocation(null)
-          handleLocationToggle(location)
-        }}
-        onRate={() => setRatingPromptLocation(null)}
       />
       <Flex
         sx={{
@@ -97,7 +85,6 @@ const LocationsPage = ({
                   }
                   location={location}
                   handleLocationToggle={handleLocationToggle}
-                  setRatingPromptLocation={setRatingPromptLocation}
                   icon={flags[location.cityCode]}
                   isPremium={location.isPremium}
                 />

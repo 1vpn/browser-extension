@@ -37,16 +37,13 @@ test.describe('VPN Browser Extension - Free Account Features', () => {
   }) => {
     const initialIP = await toggleProxyAndCheckIP(page)
 
-    // Automatic picked a location. Take another free one, and not the one
-    // that asks for a rating first.
+    // Automatic picked a location. Take another free one.
     const { currentLocation } = await background.evaluate(() =>
       chrome.storage.local.get('currentLocation')
     )
     const other = Object.values(freeLocations).find(
       (location) =>
-        location.hosts &&
-        !location.ratingPrompt &&
-        location.cityCode !== currentLocation
+        location.hosts && location.cityCode !== currentLocation
     )
 
     await page.locator('#locationsPageButton').click()

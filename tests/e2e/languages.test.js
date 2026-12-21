@@ -135,7 +135,9 @@ for (const [language, locale] of [
         popup.getByText(text(locale, 'connected'), { exact: true })
       ).toBeVisible()
 
-      // Not on the next connect.
+      // Not on the next connect. The rating question that the first
+      // disconnect would bring up is not what this is about.
+      await extension.store({ rated: true })
       await popup.locator('#proxyToggle').click()
       await expect(
         popup.getByText(text(locale, 'disconnected'), { exact: true })

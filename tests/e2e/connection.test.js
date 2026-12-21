@@ -118,6 +118,134 @@ test.describe('a free user on Amsterdam', () => {
     expect(await visit('https://example.com/')).toBe('direct')
   })
 
+  test.describe('the rating question', () => {
+    const question = (popup) => popup.getByText('Are You Enjoying 1VPN?')
+    const disconnect = async (popup) => {
+      await popup.locator('#proxyToggle').click()
+      await expect(label(popup, 'Disconnected')).toBeVisible()
+    }
+
+    test('is asked on the first disconnect, not on connecting', async ({
+      popup,
+      extension,
+    }) => {
+      await connect(popup)
+      await expect(question(popup)).toHaveCount(0)
+
+      await disconnect(popup)
+
+      await expect(question(popup)).toBeVisible()
+      await expect(popup.locator('#ratingYesButton')).toHaveText('Yes')
+      await expect(popup.locator('#ratingNoButton')).toHaveText('No')
+      expect(await extension.stored('isConnected')).toBe(false)
+    })
+
+    test('Yes opens the reviews in the store', async ({
+      popup,
+      context,
+      extension,
+    }) => {
+      await connect(popup)
+      await disconnect(popup)
+
+      const [store] = await Promise.all([
+        context.waitForEvent('page'),
+        popup.locator('#ratingYesButton').click(),
+      ])
+
+      await expect(store).toHaveURL(
+        'https://chromewebstore.google.com/detail/akcocjjpkmlniicdeemdceeajlmoabhg/reviews?hl=en-US'
+      )
+      await expect(question(popup)).toHaveCount(0)
+      expect(await extension.stored('rated')).toBe(true)
+    })
+
+    test('No closes it and opens nothing', async ({
+      popup,
+      context,
+      extension,
+    }) => {
+      await connect(popup)
+      await disconnect(popup)
+      const tabs = context.pages().length
+
+      await popup.locator('#ratingNoButton').click()
+
+      await expect(question(popup)).toHaveCount(0)
+      await expect.poll(() => extension.stored('rated')).toBe(true)
+      expect(context.pages()).toHaveLength(tabs)
+    })
+
+    test('a click next to it closes it, and it stays away', async ({
+      popup,
+      extension,
+    }) => {
+      await connect(popup)
+      await disconnect(popup)
+      await expect(question(popup)).toBeVisible()
+
+      await popup.mouse.click(10, 10)
+
+      await expect(question(popup)).toHaveCount(0)
+      expect(await extension.stored('rated')).toBe(true)
+      await connect(popup)
+      await disconnect(popup)
+      await expect(question(popup)).toHaveCount(0)
+    })
+
+    test('is asked again on the next disconnect when the popup was closed without an answer', async ({
+      popup,
+      openPopup,
+      extension,
+    }) => {
+      await connect(popup)
+      await disconnect(popup)
+      await expect(question(popup)).toBeVisible()
+      await popup.close()
+
+      const reopened = await openPopup()
+      await expect(reopened.locator('#proxyToggle')).toBeVisible()
+      await expect(question(reopened)).toHaveCount(0)
+      await connect(reopened)
+      await disconnect(reopened)
+
+      await expect(question(reopened)).toBeVisible()
+      await reopened.locator('#ratingNoButton').click()
+      await expect.poll(() => extension.stored('rated')).toBe(true)
+      await connect(reopened)
+      await disconnect(reopened)
+      await expect(question(reopened)).toHaveCount(0)
+    })
+
+    for (const answered of ['ratingPromptShown', 'rated']) {
+      test(`is not asked once ${answered} is stored`, async ({
+        popup,
+        extension,
+      }) => {
+        await extension.store({ [answered]: true })
+        await connect(popup)
+
+        await disconnect(popup)
+
+        await expect(question(popup)).toHaveCount(0)
+      })
+    }
+
+    test('is not asked when a failed connection is switched off', async ({
+      popup,
+      extension,
+      server,
+    }) => {
+      for (const host of [CHECK, ...FALLBACK_CHECKS]) server.down.add(host)
+      await popup.locator('#proxyToggle').click()
+      await expect(label(popup, 'Connection Failed')).toBeVisible()
+
+      await disconnect(popup)
+
+      await expect(question(popup)).toHaveCount(0)
+    })
+  })
+
   test('says Connection Failed when nothing answers through the VPN, and leaves the proxy on', async ({
     popup,
     extension,
