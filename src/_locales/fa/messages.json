@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "WebRTC را غیرفعال کنید تا از نشت آدرس IP واقعی خود جلوگیری کنید."
   },
+  "language": {
+    "message": "زبان"
+  },
   "locations": {
     "message": "موقعیت‌های مکانی"
   },

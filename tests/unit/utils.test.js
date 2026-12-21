@@ -87,6 +87,22 @@ test.describe('text direction', () => {
       expect(global.document.documentElement).toEqual(expected)
     })
   }
+
+  for (const [chosen, expected] of [
+    ['fa', { lang: 'fa', dir: 'rtl' }],
+    ['de', { lang: 'de', dir: 'ltr' }],
+    ['pt_PT', { lang: 'pt-PT', dir: 'ltr' }],
+  ]) {
+    test(`with "${chosen}" chosen the page gets lang="${expected.lang}" and dir="${expected.dir}", whatever the browser is in`, () => {
+      const chrome = fakeChrome({}, { language: 'ar' })
+      const { applyDocumentDirection } = load('utils/direction', chrome)
+      global.document = { documentElement: {} }
+
+      applyDocumentDirection(chosen)
+
+      expect(global.document.documentElement).toEqual(expected)
+    })
+  }
 })
 
 test.describe('addresses per browser', () => {

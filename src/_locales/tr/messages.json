@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Gerçek IP adresinizin sızmasını önlemek için WebRTC'yi devre dışı bırakın."
   },
+  "language": {
+    "message": "Dil"
+  },
   "locations": {
     "message": "Konumlar"
   },

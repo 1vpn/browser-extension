@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Tắt WebRTC để ngăn địa chỉ IP thực của bạn bị rò rỉ."
   },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
   "locations": {
     "message": "Địa điểm"
   },

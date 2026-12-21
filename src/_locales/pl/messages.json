@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Wyłącz WebRTC, aby zapobiec wyciekowi Twojego prawdziwego adresu IP."
   },
+  "language": {
+    "message": "Język"
+  },
   "locations": {
     "message": "Lokalizacje"
   },

@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "WebRTC မှတစ်ဆင့် IP လိပ်စာ ပေါက်ကြားခြင်းကို ကာကွယ်ရန်"
   },
+  "language": {
+    "message": "ဘာသာစကား"
+  },
   "locations": {
     "message": "တည်နေရာများ"
   },

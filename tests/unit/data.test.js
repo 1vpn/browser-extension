@@ -26,6 +26,7 @@ const translated = localeNames.filter(
 )
 
 const { localeMessageKeys } = load('utils/constants', fakeChrome())
+const { languages } = load('utils/languages', fakeChrome())
 const flags = load('utils/flags', fakeChrome()).default
 
 // src/utils/freeLocations.js as it is on disk. `load` puts a stand-in in its
@@ -73,6 +74,19 @@ test.describe('translations', () => {
     }
 
     expect(problems).toEqual([])
+  })
+
+  test('the language dropdown offers the languages the popup is translated into, Spanish and Portuguese once each', () => {
+    const variants = ['es_419', 'pt_BR']
+    expect(Object.keys(languages).sort()).toEqual(
+      translated.filter((name) => !variants.includes(name)).sort()
+    )
+
+    const names = Object.values(languages)
+    expect(names.filter((name) => !name.trim())).toEqual([])
+    expect(
+      names.filter((name, index) => names.indexOf(name) !== index)
+    ).toEqual([])
   })
 
   test('every language has the name and description for the store listing', () => {

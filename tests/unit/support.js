@@ -100,6 +100,7 @@ const event = () => {
 //   proxySettings    every chrome.proxy.settings.set, oldest first
 //   levelOfControl   who controls the proxy, as chrome.proxy.settings.get says
 //   badge            the badge on the toolbar icon
+//   browserTexts     what chrome.i18n.getMessage answers, by key
 //   openedTabs, createdAlarms, uninstallUrl, injectedScripts
 const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
   const store = structuredClone(stored)
@@ -116,12 +117,16 @@ const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
     proxySettings: [],
     levelOfControl: 'controlled_by_this_extension',
     badge: {},
+    browserTexts: {},
     openedTabs: [],
     createdAlarms: {},
     uninstallUrl: undefined,
     injectedScripts: [],
 
-    i18n: { getUILanguage: () => language },
+    i18n: {
+      getUILanguage: () => language,
+      getMessage: (key) => chrome.browserTexts[key] || '',
+    },
     action: {
       setBadgeText: ({ text }) => void (chrome.badge.text = text),
       setBadgeTextColor: ({ color }) => void (chrome.badge.textColor = color),

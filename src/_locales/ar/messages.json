@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "تعطيل WebRTC لمنع تسرب عنوان IP الحقيقي الخاص بك."
   },
+  "language": {
+    "message": "اللغة"
+  },
   "locations": {
     "message": "المواقع"
   },

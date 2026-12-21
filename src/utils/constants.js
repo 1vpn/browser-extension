@@ -58,6 +58,7 @@ export const localeMessageKeys = [
   'disableWebRtc',
   'spoofGeolocationSubTitle',
   'disableWebRtcSubTitle',
+  'language',
   'locations',
   'shareModalTitle',
   'shareText',

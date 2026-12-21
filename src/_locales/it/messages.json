@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Disabilita WebRTC per prevenire la perdita del tuo vero indirizzo IP."
   },
+  "language": {
+    "message": "Lingua"
+  },
   "locations": {
     "message": "Località"
   },

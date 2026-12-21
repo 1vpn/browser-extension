@@ -213,6 +213,7 @@ test.describe('logout', () => {
     spoofGeolocation: true,
     disableWebRtc: true,
     automaticLocation: true,
+    language: 'de',
     rated: true,
     ratingPromptShown: true,
     shownBlockedServersWarningModal: true,

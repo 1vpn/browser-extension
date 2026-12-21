@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Desative o WebRTC para evitar que seu endereço IP real vaze."
   },
+  "language": {
+    "message": "Idioma"
+  },
   "locations": {
     "message": "Locais"
   },

@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "禁用WebRTC以防止泄露您的真实IP地址。"
   },
+  "language": {
+    "message": "语言"
+  },
   "locations": {
     "message": "位置"
   },

@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Отключите WebRTC, чтобы предотвратить утечку вашего реального IP-адреса."
   },
+  "language": {
+    "message": "Язык"
+  },
   "locations": {
     "message": "Местоположения"
   },

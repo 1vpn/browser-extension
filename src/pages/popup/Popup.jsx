@@ -48,6 +48,7 @@ const Popup = () => {
   const [proxyControlledByOtherExtension, setProxyControlledByOtherExtension] =
     useChromeStorage('proxyControlledByOtherExtension', false)
   const [activeUrl] = useChromeStorage('activeUrl', mainUrl)
+  const [language, setLanguage] = useChromeStorage('language', '')
 
   useEffect(() => {
     fetchUserData()
@@ -122,6 +123,8 @@ const Popup = () => {
             setSpoofGeolocation={setSpoofGeolocation}
             disableWebRtc={disableWebRtc}
             setDisableWebRtc={setDisableWebRtc}
+            language={language}
+            setLanguage={setLanguage}
             messages={messages}
           />
         )
@@ -153,7 +156,8 @@ const Popup = () => {
     }
   }
 
-  if (!isLoaded) {
+  // The texts of a chosen language are read from a file, which takes a moment.
+  if (!isLoaded || !Object.keys(messages).length) {
     return <Box sx={{ width: 0, height: 0 }} />
   }
 

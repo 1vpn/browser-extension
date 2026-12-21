@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Prevent IP address leaks through WebRTC"
   },
+  "language": {
+    "message": "Language"
+  },
   "locations": {
     "message": "Locations"
   },

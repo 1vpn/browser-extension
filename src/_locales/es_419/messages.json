@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Desactiva WebRTC para evitar que se filtre tu dirección IP real."
   },
+  "language": {
+    "message": "Idioma"
+  },
   "locations": {
     "message": "Ubicaciones"
   },

@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "実際のIPアドレスの漏洩を防ぐためにWebRTCを無効にします。"
   },
+  "language": {
+    "message": "言語"
+  },
   "locations": {
     "message": "位置情報"
   },

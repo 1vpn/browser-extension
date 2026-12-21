@@ -71,6 +71,9 @@
   "disableWebRtcSubTitle": {
     "message": "Nonaktifkan WebRTC untuk mencegah alamat IP asli Anda bocor."
   },
+  "language": {
+    "message": "Bahasa"
+  },
   "locations": {
     "message": "Lokasi"
   },

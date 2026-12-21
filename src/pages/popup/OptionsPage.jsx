@@ -1,10 +1,11 @@
 import { useContext } from 'react'
-import { Flex, Link, Box, Text, Button } from 'theme-ui'
+import { Flex, Link, Text, Button } from 'theme-ui'
 import { isFirefox } from 'utils/constants'
 import logout from 'utils/logout'
 import { PageContext } from 'context/PageContext'
 import PageHeader from './PageHeader'
 import Option from './Option'
+import LanguageSelect from './LanguageSelect'
 import Arrow from 'assets/arrow.svg'
 
 const OptionsPage = ({
@@ -15,6 +16,8 @@ const OptionsPage = ({
   setSpoofGeolocation,
   disableWebRtc,
   setDisableWebRtc,
+  language,
+  setLanguage,
   messages,
 }) => {
   const { goBackPage, setCurrentPage } = useContext(PageContext)
@@ -160,12 +163,19 @@ const OptionsPage = ({
             id="tryAndroidApp"
             onClick={() => setCurrentPage('android')}
           />
-          <Box
+          <Flex
             sx={{
-              p: '12px',
-              textAlign: 'center',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              gap: '16px',
+              p: '12px 22px',
             }}
           >
+            <LanguageSelect
+              language={language}
+              setLanguage={setLanguage}
+              messages={messages}
+            />
             <Text
               sx={{
                 fontSize: '12px',
@@ -175,7 +185,7 @@ const OptionsPage = ({
             >
               v{chrome.runtime.getManifest().version}
             </Text>
-          </Box>
+          </Flex>
         </Flex>
       </Flex>
     </>

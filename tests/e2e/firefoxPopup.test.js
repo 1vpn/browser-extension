@@ -43,7 +43,11 @@ const browserApi = ({ messages, manifest, stored }) => {
       getUILanguage: () => 'en-US',
       getMessage: (key) => messages[key]?.message || '',
     },
-    runtime: { id: 'popup', getManifest: () => manifest },
+    runtime: {
+      id: 'popup',
+      getManifest: () => manifest,
+      getURL: (file) => `/${file}`,
+    },
     storage: {
       onChanged: {
         addListener: (listener) => listeners.push(listener),
@@ -197,6 +201,19 @@ test('Disable WebRTC sets the policy Firefox knows', async ({ page }) => {
   await page.locator('#disableWebRtcToggle').click()
 
   expect((await calls(page)).webRtcPolicy).toEqual(['proxy_only', 'default'])
+})
+
+test('a language picked from the dropdown changes the texts', async ({
+  page,
+}) => {
+  await openPopup(page, choseFree)
+  await page.locator('#optionsPageButton').click()
+
+  await page.locator('#languageSelect').selectOption('de')
+
+  await expect(page.getByLabel('Sprache')).toBeVisible()
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  expect((await stored(page)).language).toBe('de')
 })
 
 test('the rating question leads to the Firefox add-ons site', async ({

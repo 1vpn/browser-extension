@@ -24,7 +24,7 @@ test.use({ stored: manualLocation })
 for (const [language, locale, direction] of [
   ['de', 'de', 'ltr'],
   ['ja', 'ja', 'ltr'],
-  ['pt-BR', 'pt_BR', 'ltr'],
+  ['pt-PT', 'pt_PT', 'ltr'],
   ['zh-CN', 'zh_CN', 'ltr'],
   ['ar', 'ar', 'rtl'],
   ['fa', 'fa', 'rtl'],
