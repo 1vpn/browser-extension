@@ -4,7 +4,12 @@ import useLocalization from 'hooks/useLocalization'
 import useChromeStorage from 'hooks/useChromeStorage'
 import { Flex, Box } from 'theme-ui'
 import freeLocations from 'utils/freeLocations'
-import { connect, disconnect, checkConnection } from 'utils/manageProxy'
+import {
+  connect,
+  disconnect,
+  checkConnection,
+  syncProxyControl,
+} from 'utils/manageProxy'
 import { localeMessageKeys, mainUrl } from 'utils/constants'
 import { fetchUserData } from 'utils/userData'
 import MainPage from './MainPage'
@@ -45,8 +50,10 @@ const Popup = () => {
     'primaryApiUnreachable',
     false
   )
-  const [proxyControlledByOtherExtension, setProxyControlledByOtherExtension] =
-    useChromeStorage('proxyControlledByOtherExtension', false)
+  const [proxyControlledByOtherExtension] = useChromeStorage(
+    'proxyControlledByOtherExtension',
+    false
+  )
   const [activeUrl] = useChromeStorage('activeUrl', mainUrl)
   const [language, setLanguage] = useChromeStorage('language', '')
 
@@ -55,8 +62,10 @@ const Popup = () => {
 
     chrome.storage.local.get(['currentLocation', 'isConnected'], (storage) => {
       // The stored state can be old: check a live connection again, and drop
-      // the state of a connect that never finished.
+      // the state of a connect that never finished. Another extension may
+      // have taken the proxy since, which the connection check cannot tell.
       if (storage.isConnected) {
+        syncProxyControl()
         checkConnection()
       } else {
         chrome.storage.local.remove('connectionStatus')
@@ -79,6 +88,13 @@ const Popup = () => {
     } else {
       connect()
     }
+  }
+
+  // Closing the conflict notice leaves the proxy with the other extension, so
+  // the VPN goes off instead of staying on "Connected".
+  const handleProxyConflictDismiss = () => {
+    setIsConnected(false)
+    disconnect()
   }
 
   const handleLocationToggle = (location) => {
@@ -150,7 +166,7 @@ const Popup = () => {
             messages={messages}
             primaryApiUnreachable={primaryApiUnreachable}
             proxyControlledByOtherExtension={proxyControlledByOtherExtension}
-            setProxyControlledByOtherExtension={setProxyControlledByOtherExtension}
+            handleProxyConflictDismiss={handleProxyConflictDismiss}
           />
         )
     }

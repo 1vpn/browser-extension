@@ -26,7 +26,7 @@ const MainPage = ({
   messages,
   primaryApiUnreachable,
   proxyControlledByOtherExtension,
-  setProxyControlledByOtherExtension,
+  handleProxyConflictDismiss,
   installDate,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
@@ -98,7 +98,7 @@ const MainPage = ({
       {!isPremium && <BlockedServersWarningModal isConnected={isConnected} messages={messages} />}
       <ProxyConflictModal
         isOpen={proxyControlledByOtherExtension}
-        onClose={() => setProxyControlledByOtherExtension(false)}
+        onClose={handleProxyConflictDismiss}
         messages={messages}
       />
       <PageHeader

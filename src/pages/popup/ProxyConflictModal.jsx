@@ -36,9 +36,10 @@ const ProxyConflictModal = ({ isOpen, onClose, messages }) => {
     await Promise.allSettled(
       extensions.map((ext) => chrome.management.setEnabled(ext.id, false))
     )
+    // Clears the stored flag, which closes the notice. `onClose` is for
+    // closing it without this button, and switches the VPN off.
     await syncProxyControl()
     setIsDisabling(false)
-    onClose()
     connect()
   }
 

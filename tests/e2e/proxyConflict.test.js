@@ -86,6 +86,49 @@ test('a click next to the notice closes it and stays disconnected', async ({
   expect(await otherIsEnabled(extension, otherExtension.id)).toBe(true)
 })
 
+test('a click next to the notice during a connection switches the VPN off', async ({
+  popup,
+  extension,
+  otherExtension,
+  visit,
+}) => {
+  await connect(popup)
+  await otherExtension.takeProxy()
+  await expect(notice(popup)).toBeVisible()
+
+  await popup.mouse.click(10, 10)
+
+  await expect(notice(popup)).toHaveCount(0)
+  await expect(label(popup, 'Disconnected')).toBeVisible()
+  expect(await extension.stored('isConnected')).toBe(false)
+  expect(await extension.stored('proxyControlledByOtherExtension')).toBe(false)
+  expect(await extension.badge()).toBe('')
+  expect(await otherIsEnabled(extension, otherExtension.id)).toBe(true)
+  expect(await visit('https://example.com/')).toBe('direct')
+})
+
+test('opening the popup notices that the other extension has the proxy', async ({
+  popup,
+  openPopup,
+  extension,
+  otherExtension,
+}) => {
+  await connect(popup)
+  await popup.close()
+  await otherExtension.takeProxy()
+  await expect
+    .poll(() => extension.stored('proxyControlledByOtherExtension'))
+    .toBe(true)
+  // As stored by a version that kept the connection on when the notice was
+  // closed.
+  await extension.store({ proxyControlledByOtherExtension: false })
+
+  const reopened = await openPopup()
+
+  await expect(notice(reopened)).toBeVisible()
+  expect(await extension.stored('proxyControlledByOtherExtension')).toBe(true)
+})
+
 test('says so when the other extension takes the proxy during a connection', async ({
   popup,
   extension,
