@@ -18,6 +18,11 @@ import LocationsPage from './LocationsPage'
 import UpgradePage from './UpgradePage'
 import AndroidPage from './AndroidPage'
 
+// Firefox for Android shows the popup over the whole width of the screen. On
+// a computer the browser makes the popup as wide as its content, so there the
+// width is fixed: a long text wraps instead of widening the popup.
+const isAndroid = /Android/.test(navigator.userAgent)
+
 const Popup = () => {
   const { currentPage, setCurrentPage } = useContext(PageContext)
   const messages = useLocalization(localeMessageKeys)
@@ -180,7 +185,7 @@ const Popup = () => {
   return (
     <Flex
       sx={{
-        width: '100%',
+        width: isAndroid ? '100%' : '375px',
         minWidth: '375px',
         flexDirection: 'column',
         backgroundColor: 'white',
