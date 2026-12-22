@@ -4,7 +4,6 @@ import { PageContext } from 'context/PageContext'
 import { freeMonthlyPrice, premiumMonthlyPrice } from 'utils/constants'
 import PageHeader from './PageHeader'
 import PlanCard from './PlanCard'
-import PaymentMethods from './PaymentMethods'
 
 const withPrice = (message = '', price) =>
   message.replace('{price}', () => price)
@@ -55,7 +54,6 @@ const UpgradePage = ({ activeUrl, messages }) => {
           title={messages.premium}
           price={withPrice(messages.pricePerMonth, premiumMonthlyPrice)}
           features={premiumFeatures}
-          footer={<PaymentMethods messages={messages} />}
           button={
             <Link
               id="upgradeButton"

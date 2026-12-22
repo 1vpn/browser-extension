@@ -48,10 +48,7 @@ test('the popup first asks to choose a plan', async ({ popup }) => {
     await expect(popup.getByText(feature)).toBeVisible()
   }
   await expect(popup.locator('#upgradeButton')).toHaveText('Get Premium')
-  await expect(popup.locator('#paymentMethods > div')).toHaveCount(7)
-  await expect(popup.locator('#paymentMethods svg')).toHaveCount(7)
-  await expect(popup.getByTitle('Credit Card')).toBeVisible()
-  await expect(popup.getByTitle('Cryptocurrency')).toBeVisible()
+  await expect(popup.locator('#paymentMethods')).toHaveCount(0)
 
   await expect(popup.getByText('Free', { exact: true })).toBeVisible()
   await expect(popup.getByText('$0.00 / month')).toBeVisible()

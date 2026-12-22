@@ -6,7 +6,6 @@ const PlanCard = ({
   price,
   features = [],
   button,
-  footer,
   highlighted = false,
 }) => {
   return (
@@ -65,7 +64,6 @@ const PlanCard = ({
         </Flex>
       )}
       <Box sx={{ mt: features.length > 0 ? '24px' : '20px' }}>{button}</Box>
-      {footer && <Box sx={{ mt: '20px' }}>{footer}</Box>}
     </Flex>
   )
 }

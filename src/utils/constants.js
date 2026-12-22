@@ -83,8 +83,6 @@ export const localeMessageKeys = [
   'cleanerIpAddresses',
   'tenDayMoneyBackGuarantee',
   'pricePerMonth',
-  'creditCard',
-  'cryptocurrency',
   'choosePlan',
   'automatic',
   'fastestAvailable',
