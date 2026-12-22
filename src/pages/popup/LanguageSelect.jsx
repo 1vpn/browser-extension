@@ -27,7 +27,7 @@ const LanguageSelect = ({ language, setLanguage, messages }) => {
           color: 'grey',
           bg: 'white',
           border: '1px solid',
-          borderColor: 'borderGrey',
+          borderColor: 'darkBorderGrey',
           borderRadius: '6px',
           textOverflow: 'ellipsis',
           cursor: 'pointer',
