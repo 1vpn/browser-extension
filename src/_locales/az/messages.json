@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Android tətbiqi"
   },
+  "support": {
+    "message": "Dəstək"
+  },
+  "faq": {
+    "message": "Tez-tez verilən suallar"
+  },
+  "contactUs": {
+    "message": "Bizimlə əlaqə"
+  },
+  "privacyPolicy": {
+    "message": "Məxfilik siyasəti"
+  },
+  "termsOfService": {
+    "message": "Xidmət şərtləri"
+  },
+  "refundPolicy": {
+    "message": "Geri ödəniş siyasəti"
+  },
   "continueFree": {
     "message": "Pulsuz davam et"
   },

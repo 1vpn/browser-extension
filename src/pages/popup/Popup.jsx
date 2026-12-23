@@ -14,6 +14,7 @@ import { localeMessageKeys, mainUrl } from 'utils/constants'
 import { fetchUserData } from 'utils/userData'
 import MainPage from './MainPage'
 import SettingsPage from './SettingsPage'
+import SupportPage from './SupportPage'
 import LocationsPage from './LocationsPage'
 import UpgradePage from './UpgradePage'
 import AndroidPage from './AndroidPage'
@@ -151,9 +152,9 @@ const Popup = () => {
           />
         )
       case 'upgrade':
-        return (
-          <UpgradePage activeUrl={activeUrl} messages={messages} />
-        )
+        return <UpgradePage activeUrl={activeUrl} messages={messages} />
+      case 'support':
+        return <SupportPage activeUrl={activeUrl} messages={messages} />
       case 'android':
         return <AndroidPage messages={messages} />
       case 'main':

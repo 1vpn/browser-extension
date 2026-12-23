@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Android 앱"
   },
+  "support": {
+    "message": "지원"
+  },
+  "faq": {
+    "message": "자주 묻는 질문"
+  },
+  "contactUs": {
+    "message": "문의하기"
+  },
+  "privacyPolicy": {
+    "message": "개인정보처리방침"
+  },
+  "termsOfService": {
+    "message": "서비스 약관"
+  },
+  "refundPolicy": {
+    "message": "환불 정책"
+  },
   "continueFree": {
     "message": "무료로 계속"
   },

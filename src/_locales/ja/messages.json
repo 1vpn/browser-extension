@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Androidアプリ"
   },
+  "support": {
+    "message": "サポート"
+  },
+  "faq": {
+    "message": "よくある質問"
+  },
+  "contactUs": {
+    "message": "お問い合わせ"
+  },
+  "privacyPolicy": {
+    "message": "プライバシーポリシー"
+  },
+  "termsOfService": {
+    "message": "利用規約"
+  },
+  "refundPolicy": {
+    "message": "返金ポリシー"
+  },
   "continueFree": {
     "message": "無料のまま続行"
   },

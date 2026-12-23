@@ -13,6 +13,7 @@ import LogIn from 'assets/logIn.svg'
 import UserPlus from 'assets/userPlus.svg'
 import Settings from 'assets/settings.svg'
 import Smartphone from 'assets/smartphone.svg'
+import LifeBuoy from 'assets/lifeBuoy.svg'
 import LogOut from 'assets/logOut.svg'
 
 // The menu of the main page. As in the app, it is a sheet that drops down
@@ -183,6 +184,15 @@ const Menu = ({
             onClick={() => {
               onClose()
               setCurrentPage('android')
+            }}
+          />
+          <MenuItem
+            id="supportPageButton"
+            icon={LifeBuoy}
+            title={messages.support}
+            onClick={() => {
+              onClose()
+              setCurrentPage('support')
             }}
           />
           {sessionAuthToken && (

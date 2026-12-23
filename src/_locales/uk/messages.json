@@ -128,6 +128,24 @@
   "androidApp": {
     "message": "Додаток для Android"
   },
+  "support": {
+    "message": "Підтримка"
+  },
+  "faq": {
+    "message": "Поширені запитання"
+  },
+  "contactUs": {
+    "message": "Зв'яжіться з нами"
+  },
+  "privacyPolicy": {
+    "message": "Політика конфіденційності"
+  },
+  "termsOfService": {
+    "message": "Умови використання"
+  },
+  "refundPolicy": {
+    "message": "Політика повернення коштів"
+  },
   "continueFree": {
     "message": "Продовжити безкоштовно"
   },

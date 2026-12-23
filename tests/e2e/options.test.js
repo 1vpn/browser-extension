@@ -88,18 +88,18 @@ test.describe('the menu', () => {
       'id',
       'optionsPageButton'
     )
+    const card = await popup.locator('#upgradeLink').boundingBox()
 
     await openOptions(popup)
     const menu = popup.locator('#optionsMenu')
 
     // Once it has slid in, it hangs from the top edge and is as tall as its
-    // rows: the lower part of the main page shows below it.
+    // rows: the bottom of the main page shows below it.
     await expect.poll(async () => (await menu.boundingBox()).y).toBe(0)
     const box = await menu.boundingBox()
     expect(box.x).toBe(0)
     expect(box.width).toBe(375)
-    const card = await popup.locator('#upgradeLink').boundingBox()
-    expect(box.height).toBeLessThan(card.y)
+    expect(box.height).toBeLessThan(card.y + card.height)
 
     await expect(menu.getByText('Menu', { exact: true })).toBeVisible()
     await expect(popup.locator('#optionsMenuClose')).toBeVisible()
@@ -110,14 +110,15 @@ test.describe('the menu', () => {
       'Sign Up',
       'Settings',
       'Android App',
+      'Support',
     ])
     expect(
       await popup
         .getByRole('menuitem')
         .evaluateAll((rows) => rows.map((row) => row.tagName))
-    ).toEqual(['A', 'A', 'A', 'BUTTON', 'BUTTON'])
+    ).toEqual(['A', 'A', 'A', 'BUTTON', 'BUTTON', 'BUTTON'])
     // Each row has its icon.
-    await expect(popup.getByRole('menuitem').locator('svg')).toHaveCount(5)
+    await expect(popup.getByRole('menuitem').locator('svg')).toHaveCount(6)
     // Upgrade stands out on a light blue bar, the other rows are plain.
     await expect(popup.locator('#upgradeButton')).toHaveCSS(
       'background-color',
@@ -169,9 +170,15 @@ test.describe('the menu', () => {
       'pointer'
     )
 
-    // On the upgrade card of the main page, which is below the menu.
+    // On the upgrade card of the main page, where it shows below the menu.
+    await expect
+      .poll(async () => (await popup.locator('#optionsMenu').boundingBox()).y)
+      .toBe(0)
+    const menu = await popup.locator('#optionsMenu').boundingBox()
     const card = await popup.locator('#upgradeLink').boundingBox()
-    await popup.mouse.click(card.x + card.width / 2, card.y + card.height / 2)
+    const bottom = card.y + card.height
+    expect(bottom - menu.height).toBeGreaterThan(20)
+    await popup.mouse.click(card.x + card.width / 2, (menu.height + bottom) / 2)
 
     await expect(popup.locator('#optionsMenu')).toHaveCount(0)
     await expect(popup.locator('#proxyToggle')).toBeVisible()
@@ -429,6 +436,61 @@ test.describe('Bypass Local Network', () => {
       expect(await visit(url), url).toBe('direct')
     }
     expect(await visit('https://example.com/')).toMatch(AMSTERDAM)
+  })
+})
+
+test.describe('Support', () => {
+  const links = {
+    faqLink: ['FAQ', 'https://1vpn.org/#faq'],
+    contactUsLink: ['Contact Us', 'https://1vpn.org/contact-us/'],
+    privacyPolicyLink: ['Privacy Policy', 'https://1vpn.org/privacy-policy/'],
+    termsOfServiceLink: [
+      'Terms of Service',
+      'https://1vpn.org/terms-of-service/',
+    ],
+    refundPolicyLink: ['Refund Policy', 'https://1vpn.org/refund-policy/'],
+  }
+
+  const openSupport = async (popup) => {
+    await openOptions(popup)
+    await popup.locator('#supportPageButton').click()
+    await expect(popup.getByText('Support', { exact: true })).toBeVisible()
+  }
+
+  test('is a row of the menu that opens the page with the links of the app', async ({
+    popup,
+  }) => {
+    await openSupport(popup)
+
+    for (const [id, [text, href]] of Object.entries(links)) {
+      await expect(popup.locator(`#${id}`)).toHaveText(text)
+      await expect(popup.locator(`#${id}`)).toHaveAttribute('href', href)
+    }
+    await expect(popup.locator('a[target="_blank"]')).toHaveCount(
+      Object.keys(links).length
+    )
+  })
+
+  test('a link opens its page of the site in a new tab', async ({
+    popup,
+    context,
+  }) => {
+    await openSupport(popup)
+
+    const [site] = await Promise.all([
+      context.waitForEvent('page'),
+      popup.locator('#contactUsLink').click(),
+    ])
+
+    await expect(site).toHaveURL('https://1vpn.org/contact-us/')
+  })
+
+  test('the arrow goes back to the main page', async ({ popup }) => {
+    await openSupport(popup)
+
+    await back(popup).click()
+
+    await expect(popup.locator('#proxyToggle')).toBeVisible()
   })
 })
 

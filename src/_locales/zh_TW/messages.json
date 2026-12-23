@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "安卓應用程式"
   },
+  "support": {
+    "message": "支援"
+  },
+  "faq": {
+    "message": "常見問題"
+  },
+  "contactUs": {
+    "message": "聯絡我們"
+  },
+  "privacyPolicy": {
+    "message": "隱私政策"
+  },
+  "termsOfService": {
+    "message": "服務條款"
+  },
+  "refundPolicy": {
+    "message": "退款政策"
+  },
   "continueFree": {
     "message": "繼續免費使用"
   },

@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "تطبيق أندرويد"
   },
+  "support": {
+    "message": "الدعم"
+  },
+  "faq": {
+    "message": "الأسئلة الشائعة"
+  },
+  "contactUs": {
+    "message": "اتصل بنا"
+  },
+  "privacyPolicy": {
+    "message": "سياسة الخصوصية"
+  },
+  "termsOfService": {
+    "message": "شروط الخدمة"
+  },
+  "refundPolicy": {
+    "message": "سياسة استرداد الأموال"
+  },
   "continueFree": {
     "message": "استمر مجانًا"
   },

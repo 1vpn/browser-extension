@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Aplikasi Android"
   },
+  "support": {
+    "message": "Dukungan"
+  },
+  "faq": {
+    "message": "FAQ"
+  },
+  "contactUs": {
+    "message": "Hubungi Kami"
+  },
+  "privacyPolicy": {
+    "message": "Kebijakan privasi"
+  },
+  "termsOfService": {
+    "message": "Persyaratan layanan"
+  },
+  "refundPolicy": {
+    "message": "Kebijakan pengembalian dana"
+  },
   "continueFree": {
     "message": "Lanjutkan gratis"
   },

@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Ứng dụng Android"
   },
+  "support": {
+    "message": "Hỗ trợ"
+  },
+  "faq": {
+    "message": "Câu hỏi thường gặp"
+  },
+  "contactUs": {
+    "message": "Liên hệ với chúng tôi"
+  },
+  "privacyPolicy": {
+    "message": "Chính sách quyền riêng tư"
+  },
+  "termsOfService": {
+    "message": "Điều khoản dịch vụ"
+  },
+  "refundPolicy": {
+    "message": "Chính sách hoàn tiền"
+  },
   "continueFree": {
     "message": "Tiếp tục miễn phí"
   },

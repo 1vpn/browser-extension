@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "App para Android"
   },
+  "support": {
+    "message": "Ayuda"
+  },
+  "faq": {
+    "message": "Preguntas frecuentes"
+  },
+  "contactUs": {
+    "message": "Contáctanos"
+  },
+  "privacyPolicy": {
+    "message": "Política de privacidad"
+  },
+  "termsOfService": {
+    "message": "Condiciones de servicio"
+  },
+  "refundPolicy": {
+    "message": "Política de reembolsos"
+  },
   "continueFree": {
     "message": "Continuar gratis"
   },

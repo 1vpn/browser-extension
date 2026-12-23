@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Android uygulaması"
   },
+  "support": {
+    "message": "Destek"
+  },
+  "faq": {
+    "message": "SSS"
+  },
+  "contactUs": {
+    "message": "Bize Ulaşın"
+  },
+  "privacyPolicy": {
+    "message": "Gizlilik politikası"
+  },
+  "termsOfService": {
+    "message": "Hizmet şartları"
+  },
+  "refundPolicy": {
+    "message": "İade politikası"
+  },
   "continueFree": {
     "message": "Ücretsiz devam et"
   },

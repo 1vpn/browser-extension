@@ -128,6 +128,24 @@
   "androidApp": {
     "message": "แอป Android"
   },
+  "support": {
+    "message": "ความช่วยเหลือ"
+  },
+  "faq": {
+    "message": "คำถามที่พบบ่อย"
+  },
+  "contactUs": {
+    "message": "ติดต่อเรา"
+  },
+  "privacyPolicy": {
+    "message": "นโยบายความเป็นส่วนตัว"
+  },
+  "termsOfService": {
+    "message": "ข้อกำหนดในการให้บริการ"
+  },
+  "refundPolicy": {
+    "message": "นโยบายการคืนเงิน"
+  },
   "continueFree": {
     "message": "ใช้แบบฟรีต่อไป"
   },

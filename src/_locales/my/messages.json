@@ -134,6 +134,24 @@
   "androidApp": {
     "message": "Android အက်ပ်"
   },
+  "support": {
+    "message": "ပံ့ပိုးကူညီမှု"
+  },
+  "faq": {
+    "message": "အမေးများသောမေးခွန်းများ"
+  },
+  "contactUs": {
+    "message": "ဆက်သွယ်ရန်"
+  },
+  "privacyPolicy": {
+    "message": "ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ မူဝါဒ"
+  },
+  "termsOfService": {
+    "message": "ဝန်ဆောင်မှုစည်းမျဉ်းများ"
+  },
+  "refundPolicy": {
+    "message": "ငွေပြန်အမ်းခြင်း မူဝါဒ"
+  },
   "continueFree": {
     "message": "အခမဲ့ ဆက်သုံးရန်"
   },
