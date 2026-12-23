@@ -149,7 +149,11 @@ test.describe('a free user on Amsterdam', () => {
     await expect(label(popup, 'Disconnected')).toBeVisible()
     expect(await extension.stored('isConnected')).toBe(false)
     expect(await extension.badge()).toBe('')
-    expect((await extension.proxy()).value.mode).toBe('direct')
+    // The proxy setting is the browser's again, as before the first connect:
+    // the extension does not hold on to it while it is off.
+    const proxy = await extension.proxy()
+    expect(proxy.value.mode).toBe('system')
+    expect(proxy.levelOfControl).toBe('controllable_by_this_extension')
     expect(await visit('https://example.com/')).toBe('direct')
   })
 

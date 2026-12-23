@@ -311,7 +311,10 @@ test.describe('the six-hourly alarm', () => {
     await eventually(() => chrome.store.sessionAuthToken).toBeUndefined()
     await eventually(() => urls(requests)).toContain('https://1vpn.org/logout/')
     expect(chrome.store.isPremium).toBeUndefined()
-    expect(chrome.proxySettings.at(-1).value.mode).toBe('direct')
+    expect(chrome.proxySettings.at(-1)).toEqual({
+      cleared: true,
+      scope: 'regular',
+    })
   })
 
   test('ignores an alarm with another name', async () => {

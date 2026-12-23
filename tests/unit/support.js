@@ -97,7 +97,8 @@ const event = () => {
 // The part of the `chrome` API the extension uses. Next to the API it holds
 // what the tests look at:
 //   store            the local storage
-//   proxySettings    every chrome.proxy.settings.set, oldest first
+//   proxySettings    every chrome.proxy.settings.set, oldest first; a
+//                    chrome.proxy.settings.clear is in it as { cleared: true }
 //   levelOfControl   who controls the proxy, as chrome.proxy.settings.get says
 //   badge            the badge on the toolbar icon
 //   browserTexts     what chrome.i18n.getMessage answers, by key
@@ -170,6 +171,8 @@ const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
         onChange: event(),
         get: async () => ({ levelOfControl: chrome.levelOfControl }),
         set: async (details) => void chrome.proxySettings.push(details),
+        clear: async (details) =>
+          void chrome.proxySettings.push({ cleared: true, ...details }),
       },
     },
     runtime: {

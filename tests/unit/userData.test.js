@@ -171,7 +171,10 @@ test.describe('fetchUserData', () => {
       expect(chrome.store.sessionAuthToken).toBeUndefined()
       expect(chrome.store.isPremium).toBeUndefined()
       expect(chrome.store.isConnected).toBeUndefined()
-      expect(chrome.proxySettings.at(-1).value.mode).toBe('direct')
+      expect(chrome.proxySettings.at(-1)).toEqual({
+        cleared: true,
+        scope: 'regular',
+      })
       expect(urls(requests)).toContain('https://1vpn.org/logout/')
     })
   }
@@ -263,7 +266,7 @@ test.describe('logout', () => {
     }
   })
 
-  test('in Chrome switches the proxy off and clears the badge', async () => {
+  test('in Chrome gives the proxy setting back and clears the badge', async () => {
     api({})
     const chrome = fakeChrome({ ...loggedIn, isConnected: true })
     chrome.badge.text = 'JP'
@@ -271,9 +274,7 @@ test.describe('logout', () => {
     load('utils/logout', chrome).default()
     await eventually(() => chrome.store.username).toBeUndefined()
 
-    expect(chrome.proxySettings).toEqual([
-      { value: { mode: 'direct', rules: {} }, scope: 'regular' },
-    ])
+    expect(chrome.proxySettings).toEqual([{ cleared: true, scope: 'regular' }])
     expect(chrome.badge.text).toBe('')
   })
 

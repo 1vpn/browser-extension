@@ -429,9 +429,8 @@ test.describe('connect', () => {
 
     expect(chrome.store.isConnected).toBe(false)
     expect(chrome.store.connectionStatus).toBeUndefined()
-    expect(chrome.proxySettings.map((details) => details.value.mode)).toEqual([
-      'direct',
-    ])
+    // The connect writes no proxy script after it: the setting stays cleared.
+    expect(chrome.proxySettings).toEqual([{ cleared: true, scope: 'regular' }])
   })
 
   test('a second connect replaces the first', async () => {
@@ -953,16 +952,16 @@ test.describe('disconnect', () => {
     proxyControlledByOtherExtension: true,
   }
 
-  test('in Chrome switches the proxy off and clears the state', async () => {
+  test('in Chrome gives the proxy setting back and clears the state', async () => {
     const chrome = fakeChrome(connectedState)
     chrome.badge.text = 'NL'
     const { disconnect } = load('utils/manageProxy', chrome)
 
     disconnect()
 
-    expect(chrome.proxySettings).toEqual([
-      { value: { mode: 'direct', rules: {} }, scope: 'regular' },
-    ])
+    // The setting is given back, not set to a direct connection: that would
+    // override the proxy of the system and of other extensions while off.
+    expect(chrome.proxySettings).toEqual([{ cleared: true, scope: 'regular' }])
     expect(chrome.store.isConnected).toBe(false)
     expect(chrome.store.proxyControlledByOtherExtension).toBe(false)
     expect(chrome.store.connectionStatus).toBeUndefined()

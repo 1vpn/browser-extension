@@ -389,10 +389,7 @@ const connect = ({ repick = false, refresh = false } = {}) => {
 const disconnect = () => {
   attempt += 1
   if (!isFirefox) {
-    chrome.proxy.settings.set({
-      value: { mode: 'direct', rules: {} },
-      scope: 'regular',
-    })
+    chrome.proxy.settings.clear({ scope: 'regular' })
   }
   chrome.storage.local.set({
     isConnected: false,
