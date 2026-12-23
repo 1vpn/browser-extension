@@ -6,7 +6,7 @@ const {
   freeCredentials,
   connect,
 } = require('./fixtures')
-const { proxyAuthUrl } = require('../constants')
+const { proxyAuthUrl, mainUrl, backupUrls } = require('../constants')
 
 // The toggle on the main page, and where the traffic of the browser goes.
 
@@ -125,6 +125,17 @@ test.describe('a free user on Amsterdam', () => {
       'onevpn.com',
     ]) {
       expect(await visit(`https://${host}/`), host).toBe('direct')
+    }
+  })
+
+  test('an address that only ends like one of ours goes through the VPN', async ({
+    popup,
+    visit,
+  }) => {
+    await connect(popup)
+
+    for (const domain of [mainUrl, ...backupUrls]) {
+      expect(await visit(`https://not${domain}/`), domain).toMatch(AMSTERDAM)
     }
   })
 

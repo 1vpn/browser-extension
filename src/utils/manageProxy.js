@@ -95,7 +95,9 @@ const getPacScript = (hosts, directHosts = []) => {
   )
 
   const whitelistChecks = [
-    ...whitelistDomains.map((domain) => `dnsDomainIs(host, "${domain}")`),
+    ...whitelistDomains.map(
+      (domain) => `host === "${domain}" || dnsDomainIs(host, ".${domain}")`
+    ),
     ...directHosts.map(
       (hostname) => `host === ${JSON.stringify(hostname.toLowerCase())}`
     ),

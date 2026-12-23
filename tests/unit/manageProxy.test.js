@@ -16,7 +16,10 @@ const {
 
 const amsHostnames = locations.ams.hosts.map((host) => host.hostname)
 
-const { proxyAuthUrl } = load('utils/constants', fakeChrome())
+const { proxyAuthUrl, mainUrl, backupUrls } = load(
+  'utils/constants',
+  fakeChrome()
+)
 const PING = `https://${proxyAuthUrl}/ping/`
 const FALLBACKS = [
   'https://captive.apple.com/hotspot-detect.html',
@@ -141,6 +144,21 @@ test.describe('connect', () => {
     }
     // The address of the connection check has to go through the VPN.
     expect(findProxy(pacScript, proxyAuthUrl)).not.toBe('DIRECT')
+  })
+
+  test('in Chrome an address that only ends like one of ours goes through the VPN', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams' })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect()
+    await status(chrome).toBe('connected')
+
+    for (const domain of [mainUrl, ...backupUrls, 'localhost']) {
+      expect(pacServers(chrome, `not${domain}`).sort(), domain).toEqual(
+        serversOf(locations.ams)
+      )
+    }
   })
 
   test('uses the servers the API sent a paying user', async () => {
