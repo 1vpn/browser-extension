@@ -79,6 +79,24 @@ const freeLocations = {
       },
       {
         "hostname": "free-amsterdam-https-7-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-8-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-8-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-8-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-9-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-9-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-amsterdam-https-9-1.cloudwidecdn.com"
       }
     ],
     "latitude": 52.3891,
@@ -143,6 +161,24 @@ const freeLocations = {
       },
       {
         "hostname": "free-singapore-https-6-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-7-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-7-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-7-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-8-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-8-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-singapore-https-8-1.cloudwidecdn.com"
       }
     ],
     "latitude": 1.314,
@@ -222,6 +258,24 @@ const freeLocations = {
       },
       {
         "hostname": "free-los-angeles-https-7-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-8-1.cloudwidecdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-8-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-8-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-9-1.cloudfabriccdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-9-1.cloudfoodcdn.com"
+      },
+      {
+        "hostname": "free-los-angeles-https-9-1.cloudwidecdn.com"
       }
     ],
     "latitude": 34.0609,
