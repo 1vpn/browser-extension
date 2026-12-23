@@ -253,6 +253,16 @@ test.describe('logout', () => {
     await eventually(() => chrome.store.currentLocation).toBe('ams')
   })
 
+  test('goes back to Automatic, whether a location was picked by hand or never', async () => {
+    api({})
+
+    for (const automaticLocation of [false, undefined]) {
+      const chrome = logoutWith({ ...loggedIn, automaticLocation })
+
+      await eventually(() => chrome.store.automaticLocation).toBe(true)
+    }
+  })
+
   test('in Chrome switches the proxy off and clears the badge', async () => {
     api({})
     const chrome = fakeChrome({ ...loggedIn, isConnected: true })

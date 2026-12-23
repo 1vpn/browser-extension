@@ -128,7 +128,8 @@ test.describe('a user with a paid plan', () => {
     expect(stored.isPremium).toBeUndefined()
     expect(stored.locations).toBeUndefined()
     expect(stored.isConnected).toBeUndefined()
-    // Back on the first free location.
+    // Back on Automatic, with the first free location behind it.
+    expect(stored.automaticLocation).toBe(true)
     expect(stored.currentLocation).toBe('ams')
     expect(await extension.badge()).toBe('')
     expect(
@@ -144,8 +145,12 @@ test.describe('a user with a paid plan', () => {
     await expect(popup.locator('#optionsMenu')).toHaveCount(0)
     await expect(label(popup, 'Disconnected')).toBeVisible()
     await expect(popup.locator('#upgradeLink')).toBeVisible()
+    // The location picked by hand is gone: it is on Automatic again.
     await expect(popup.locator('#locationsPageButton')).toContainText(
-      'Amsterdam'
+      'Automatic'
+    )
+    await expect(popup.locator('#locationsPageButton')).toContainText(
+      'Fastest available'
     )
   })
 
@@ -313,10 +318,12 @@ test.describe('a session that has ended on the site', () => {
       const popup = await openPopup()
 
       await expect(popup.locator('#upgradeLink')).toBeVisible()
+      // As after any logout, the location is on Automatic again.
       await expect(popup.locator('#locationsPageButton')).toContainText(
-        'Amsterdam'
+        'Automatic'
       )
       const stored = await extension.stored()
+      expect(stored.automaticLocation).toBe(true)
       expect(stored.username).toBeUndefined()
       expect(stored.sessionAuthToken).toBeUndefined()
       expect(stored.isPremium).toBeUndefined()

@@ -19,7 +19,6 @@ const logout = () => {
     'spoofGeolocation',
     'disableWebRtc',
     'bypassLocalNetwork',
-    'automaticLocation',
     'language',
     'rated',
     'ratingPromptShown',
@@ -33,6 +32,7 @@ const logout = () => {
     if (keysToRemove.length) {
       chrome.storage.local.remove(keysToRemove)
     }
+    chrome.storage.local.set({ automaticLocation: true })
     const firstLocation = Object.values(freeLocations)[0]
     if (firstLocation) {
       chrome.storage.local.set({ currentLocation: firstLocation.cityCode })
