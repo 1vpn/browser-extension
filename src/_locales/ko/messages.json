@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "업그레이드"
   },
+  "upgradeSaving": {
+    "message": "{percent}% 할인"
+  },
   "login": {
     "message": "로그인"
   },

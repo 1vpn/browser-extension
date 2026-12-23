@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "升級"
   },
+  "upgradeSaving": {
+    "message": "節省 {percent}%"
+  },
   "login": {
     "message": "登入"
   },

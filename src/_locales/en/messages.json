@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Upgrade"
   },
+  "upgradeSaving": {
+    "message": "Save {percent}%"
+  },
   "login": {
     "message": "Login"
   },

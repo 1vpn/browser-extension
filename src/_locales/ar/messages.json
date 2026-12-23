@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "ترقية"
   },
+  "upgradeSaving": {
+    "message": "وفّر ⁦{percent}%‎⁩"
+  },
   "login": {
     "message": "تسجيل الدخول"
   },

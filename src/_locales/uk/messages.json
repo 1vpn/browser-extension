@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Nâng cấp"
   },
+  "upgradeSaving": {
+    "message": "Зекономте {percent}%"
+  },
   "login": {
     "message": "Увійти"
   },

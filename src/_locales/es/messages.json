@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Actualizar"
   },
+  "upgradeSaving": {
+    "message": "Ahorra un {percent} %"
+  },
   "login": {
     "message": "Iniciar sesión"
   },

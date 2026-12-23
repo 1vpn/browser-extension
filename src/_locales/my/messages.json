@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "အဆင့်မြှင့်ရန်"
   },
+  "upgradeSaving": {
+    "message": "{percent}% သက်သာ"
+  },
   "login": {
     "message": "ဝင်ရောက်ရန်"
   },

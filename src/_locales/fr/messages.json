@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Passer au Premium"
   },
+  "upgradeSaving": {
+    "message": "Économisez {percent} %"
+  },
   "login": {
     "message": "Connexion"
   },

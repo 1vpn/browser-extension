@@ -4,7 +4,8 @@ import { mirrorInRtl } from 'utils/direction'
 // A row of the menu: an icon and a title. With `href` it is a link that
 // opens in a new tab, otherwise a button. Every row is a rounded bar set in
 // from the edges: a highlighted row shows it in light blue all the time, the
-// other rows in grey while the pointer is on them.
+// other rows in grey while the pointer is on them. A `badge` is a short text
+// on a blue label at the end of the row.
 const MenuItem = ({
   id,
   icon,
@@ -13,6 +14,7 @@ const MenuItem = ({
   onClick,
   mirrorIcon,
   highlighted,
+  badge,
 }) => {
   return (
     <Flex
@@ -26,10 +28,10 @@ const MenuItem = ({
       sx={{
         alignItems: 'center',
         gap: '16px',
-        width: 'calc(100% - 24px)',
+        width: 'calc(100% - 20px)',
         boxSizing: 'border-box',
-        mx: '12px',
-        p: '12px 10px',
+        mx: '10px',
+        p: '12px 14px',
         border: 0,
         borderRadius: '8px',
         fontFamily: 'inherit',
@@ -71,6 +73,27 @@ const MenuItem = ({
         }}
       />
       <Box sx={{ flex: 1, minWidth: 0 }}>{title}</Box>
+      {badge && (
+        <Box
+          className="menuItemBadge"
+          sx={{
+            flexShrink: 0,
+            // Taller than the line of the title: it must not make the row
+            // taller than the others.
+            my: '-2px',
+            p: '4px 11px',
+            borderRadius: '8px',
+            bg: 'blue',
+            fontSize: '12px',
+            fontWeight: 500,
+            lineHeight: '16px',
+            color: 'white',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {badge}
+        </Box>
+      )}
     </Flex>
   )
 }

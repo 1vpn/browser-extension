@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "อัปเกรด"
   },
+  "upgradeSaving": {
+    "message": "ประหยัด {percent}%"
+  },
   "login": {
     "message": "เข้าสู่ระบบ"
   },

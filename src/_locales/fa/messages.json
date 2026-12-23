@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "ارتقاء"
   },
+  "upgradeSaving": {
+    "message": "صرفه‌جویی ⁦{percent}٪‎⁩"
+  },
   "login": {
     "message": "ورود"
   },

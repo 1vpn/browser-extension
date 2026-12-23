@@ -2,6 +2,7 @@ import { useContext, useEffect, useState } from 'react'
 import { keyframes } from '@emotion/react'
 import { Box, Flex, Text } from 'theme-ui'
 import logout from 'utils/logout'
+import { upgradeSavingPercent } from 'utils/constants'
 import { PageContext } from 'context/PageContext'
 import PageHeader from './PageHeader'
 import MenuItem from './MenuItem'
@@ -137,6 +138,10 @@ const Menu = ({
               icon={Star}
               highlighted
               title={messages.upgrade}
+              badge={(messages.upgradeSaving || '').replace(
+                '{percent}',
+                upgradeSavingPercent
+              )}
               href={
                 `https://${activeUrl}` +
                 `/referral_redirect?from=options_page&url=${encodeURIComponent(

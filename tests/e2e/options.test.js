@@ -47,7 +47,7 @@ const realPlace = { latitude: 1, longitude: 1 }
 test('a visitor can upgrade, log in or sign up', async ({ popup, context }) => {
   await openOptions(popup)
 
-  await expect(popup.locator('#upgradeButton')).toHaveText('Upgrade')
+  await expect(popup.locator('#upgradeButton')).toHaveText('UpgradeSave 70%')
   await expect(popup.locator('#upgradeButton')).toHaveAttribute(
     'href',
     'https://1vpn.org/referral_redirect?from=options_page&url=https%3A%2F%2F1vpn.org%2Fselect_plan%2F'
@@ -112,7 +112,7 @@ test.describe('the menu', () => {
     await expect(popup.locator('#optionsMenuClose')).toBeVisible()
     // It is no native dropdown: its rows are links and buttons of the page.
     await expect(popup.getByRole('menuitem')).toHaveText([
-      'Upgrade',
+      'UpgradeSave 70%',
       'Login',
       'Sign Up',
       'Settings',
@@ -126,6 +126,21 @@ test.describe('the menu', () => {
     ).toEqual(['A', 'A', 'A', 'BUTTON', 'BUTTON', 'BUTTON'])
     // Each row has its icon.
     await expect(popup.getByRole('menuitem').locator('svg')).toHaveCount(6)
+    // Upgrade ends in a blue pill with what the yearly plan saves.
+    const pill = popup.locator('#upgradeButton .menuItemBadge')
+    await expect(pill).toHaveText('Save 70%')
+    await expect(pill).toHaveCSS('background-color', 'rgb(16, 108, 213)')
+    await expect(popup.locator('.menuItemBadge')).toHaveCount(1)
+    const pillBox = await pill.boundingBox()
+    const upgradeBox = await popup.locator('#upgradeButton').boundingBox()
+    const titleBox = await popup
+      .locator('#upgradeButton')
+      .getByText('Upgrade', { exact: true })
+      .boundingBox()
+    expect(pillBox.x).toBeGreaterThan(titleBox.x + 100)
+    expect(pillBox.x + pillBox.width).toBeLessThanOrEqual(
+      upgradeBox.x + upgradeBox.width
+    )
     // Upgrade stands out on a light blue bar, the other rows are plain.
     await expect(popup.locator('#upgradeButton')).toHaveCSS(
       'background-color',

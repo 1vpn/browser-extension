@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Yüksəlt"
   },
+  "upgradeSaving": {
+    "message": "{percent}% qənaət"
+  },
   "login": {
     "message": "Daxil ol"
   },

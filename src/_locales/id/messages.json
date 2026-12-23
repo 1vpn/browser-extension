@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Tingkatkan"
   },
+  "upgradeSaving": {
+    "message": "Hemat {percent}%"
+  },
   "login": {
     "message": "Masuk"
   },

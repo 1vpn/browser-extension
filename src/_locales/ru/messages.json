@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Обновить"
   },
+  "upgradeSaving": {
+    "message": "Экономия {percent}%"
+  },
   "login": {
     "message": "Войти"
   },

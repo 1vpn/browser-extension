@@ -21,6 +21,8 @@ export const TWELVE_HOURS = 12 * 60 * 60 * 1000
 export const TWENTY_FOUR_HOURS = 24 * 60 * 60 * 1000
 export const freeMonthlyPrice = '$0.00'
 export const premiumMonthlyPrice = '$1.99'
+// What the yearly plan saves, in percent, as the site's plan page says it.
+export const upgradeSavingPercent = 70
 
 export const FIVE_DAYS = 5 * 24 * 60 * 60 * 1000
 export const SEVENTY_TWO_HOURS = 72 * 60 * 60 * 1000
@@ -37,6 +39,7 @@ export const reviewUrl =
 
 export const localeMessageKeys = [
   'upgrade',
+  'upgradeSaving',
   'login',
   'signUp',
   'primaryApiBlockedPart1',

@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Nâng cấp"
   },
+  "upgradeSaving": {
+    "message": "Tiết kiệm {percent}%"
+  },
   "login": {
     "message": "Đăng nhập"
   },

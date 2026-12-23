@@ -8,6 +8,9 @@
   "upgrade": {
     "message": "Yükselt"
   },
+  "upgradeSaving": {
+    "message": "%{percent} Tasarruf"
+  },
   "login": {
     "message": "Giriş Yap"
   },
