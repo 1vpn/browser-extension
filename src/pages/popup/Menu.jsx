@@ -179,7 +179,7 @@ const Menu = ({
           <MenuItem
             id="tryAndroidApp"
             icon={Smartphone}
-            title={messages.tryAndroidApp}
+            title={messages.androidApp}
             onClick={() => {
               onClose()
               setCurrentPage('android')

@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "Escaneie ou clique no código QR"
   },
-  "getAndroidApp": {
-    "message": "Baixar app para Android"
-  },
   "installAndroidToUnlock": {
     "message": "Instale o app Android para desbloquear"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "Mais locais e mais velocidade"
   },
-  "tryAndroidApp": {
-    "message": "Experimente o app Android"
+  "androidApp": {
+    "message": "App Android"
   },
   "continueFree": {
     "message": "Continuar grátis"

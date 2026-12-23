@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "Pindai atau klik kode QR"
   },
-  "getAndroidApp": {
-    "message": "Dapatkan Aplikasi Android"
-  },
   "installAndroidToUnlock": {
     "message": "Instal Aplikasi Android untuk Membuka"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "Lebih banyak lokasi & lebih cepat"
   },
-  "tryAndroidApp": {
-    "message": "Coba Aplikasi Android"
+  "androidApp": {
+    "message": "Aplikasi Android"
   },
   "continueFree": {
     "message": "Lanjutkan gratis"

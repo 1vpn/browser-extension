@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "Quét hoặc nhấp vào mã QR"
   },
-  "getAndroidApp": {
-    "message": "Tải ứng dụng Android"
-  },
   "installAndroidToUnlock": {
     "message": "Cài đặt ứng dụng Android để mở khóa"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "Nhiều vị trí hơn và tốc độ nhanh hơn"
   },
-  "tryAndroidApp": {
-    "message": "Thử ứng dụng Android"
+  "androidApp": {
+    "message": "Ứng dụng Android"
   },
   "continueFree": {
     "message": "Tiếp tục miễn phí"

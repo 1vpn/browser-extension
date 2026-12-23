@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "QR kodu skan edin və ya klikləyin"
   },
-  "getAndroidApp": {
-    "message": "Android tətbiqini əldə et"
-  },
   "installAndroidToUnlock": {
     "message": "Açmaq üçün Android tətbiqini quraşdırın"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "Daha çox məkan və daha yüksək sürət"
   },
-  "tryAndroidApp": {
-    "message": "Android tətbiqini sına"
+  "androidApp": {
+    "message": "Android tətbiqi"
   },
   "continueFree": {
     "message": "Pulsuz davam et"

@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "QR 코드 스캔 또는 클릭"
   },
-  "getAndroidApp": {
-    "message": "Android 앱 받기"
-  },
   "installAndroidToUnlock": {
     "message": "Android 앱 설치하여 잠금 해제"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "더 많은 위치와 더 빠른 속도"
   },
-  "tryAndroidApp": {
-    "message": "Android 앱 사용해 보기"
+  "androidApp": {
+    "message": "Android 앱"
   },
   "continueFree": {
     "message": "무료로 계속"

@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "امسح أو انقر على رمز الاستجابة السريعة"
   },
-  "getAndroidApp": {
-    "message": "احصل على تطبيق أندرويد"
-  },
   "installAndroidToUnlock": {
     "message": "ثبّت تطبيق أندرويد للفتح"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "مواقع أكثر وسرعات أعلى"
   },
-  "tryAndroidApp": {
-    "message": "جرّب تطبيق أندرويد"
+  "androidApp": {
+    "message": "تطبيق أندرويد"
   },
   "continueFree": {
     "message": "استمر مجانًا"

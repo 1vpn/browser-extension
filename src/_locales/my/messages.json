@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "QR ကုဒ်ကို စကင်ဖတ်ပါ သို့မဟုတ် နှိပ်ပါ"
   },
-  "getAndroidApp": {
-    "message": "Android အက်ပ် ရယူရန်"
-  },
   "installAndroidToUnlock": {
     "message": "ဖွင့်ရန် Android အက်ပ် ထည့်သွင်းပါ"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "တည်နေရာ ပိုများ၊ ပိုမြန်သည်"
   },
-  "tryAndroidApp": {
-    "message": "Android အက်ပ် စမ်းသုံးရန်"
+  "androidApp": {
+    "message": "Android အက်ပ်"
   },
   "continueFree": {
     "message": "အခမဲ့ ဆက်သုံးရန်"

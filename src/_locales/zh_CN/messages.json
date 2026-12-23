@@ -122,9 +122,6 @@
   "scanOrClickQRCode": {
     "message": "扫描或点击二维码"
   },
-  "getAndroidApp": {
-    "message": "获取安卓应用"
-  },
   "installAndroidToUnlock": {
     "message": "安装 Android 应用以解锁"
   },
@@ -134,8 +131,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "更多节点 更快速度"
   },
-  "tryAndroidApp": {
-    "message": "试用安卓应用"
+  "androidApp": {
+    "message": "安卓应用"
   },
   "continueFree": {
     "message": "继续免费使用"

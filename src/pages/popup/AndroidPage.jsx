@@ -17,7 +17,7 @@ const AndroidPage = ({ messages }) => {
       }}
     >
       <PageHeader
-        left={<Text sx={{ fontSize: '20px' }}>{messages.getAndroidApp}</Text>}
+        left={<Text sx={{ fontSize: '20px' }}>{messages.androidApp}</Text>}
         rightIcon={Arrow}
         onRightClick={goBackPage}
       />

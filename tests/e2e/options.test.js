@@ -109,7 +109,7 @@ test.describe('the menu', () => {
       'Login',
       'Sign Up',
       'Settings',
-      'Try Android App',
+      'Android App',
     ])
     expect(
       await popup
@@ -432,7 +432,7 @@ test.describe('Bypass Local Network', () => {
   })
 })
 
-test.describe('Try Android App', () => {
+test.describe('Android App', () => {
   test('shows a QR code that opens the app in the Play Store', async ({
     popup,
     context,
@@ -440,7 +440,7 @@ test.describe('Try Android App', () => {
     await openOptions(popup)
     await popup.locator('#tryAndroidApp').click()
 
-    await expect(popup.getByText('Get Android App')).toBeVisible()
+    await expect(popup.getByText('Android App', { exact: true })).toBeVisible()
     await expect(popup.getByText('Scan or click the QR code')).toBeVisible()
     const code = popup.locator('svg[width="180"]')
     await expect(code).toBeVisible()

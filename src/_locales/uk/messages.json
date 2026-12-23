@@ -116,9 +116,6 @@
   "scanOrClickQRCode": {
     "message": "Скануйте або натисніть на QR-код"
   },
-  "getAndroidApp": {
-    "message": "Для Android"
-  },
   "installAndroidToUnlock": {
     "message": "Встановіть додаток Android для розблокування"
   },
@@ -128,8 +125,8 @@
   "moreLocationsAndFasterSpeeds": {
     "message": "Більше локацій та вища швидкість"
   },
-  "tryAndroidApp": {
-    "message": "Спробувати додаток для Android"
+  "androidApp": {
+    "message": "Додаток для Android"
   },
   "continueFree": {
     "message": "Продовжити безкоштовно"
