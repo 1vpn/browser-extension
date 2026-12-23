@@ -47,7 +47,10 @@ const test = base.extend({
     await server.close()
   },
 
-  context: async ({ server, language, headless, otherVpn }, use) => {
+  context: async (
+    { server, language, headless, otherVpn, timezoneId },
+    use
+  ) => {
     if (!fs.existsSync(path.join(extensionPath, 'manifest.json'))) {
       throw new Error(
         `No build of the extension in ${extensionPath}. The "build" tests ` +
@@ -63,6 +66,8 @@ const test = base.extend({
       channel: 'chromium',
       headless,
       locale: language,
+      // The time zone of the machine, unless a test sets `timezoneId`.
+      timezoneId,
       viewport: { width: 375, height: 600 },
       permissions: ['geolocation'],
       geolocation: { latitude: 1, longitude: 1 },

@@ -152,3 +152,65 @@ test.describe('addresses per browser', () => {
     expect([mainUrl, ...backupUrls]).not.toContain(proxyAuthUrl)
   })
 })
+
+test.describe('isRestrictedRegion', () => {
+  const region = () => load('utils/restrictedRegion', fakeChrome())
+
+  test('knows the time zones of Russia, Iran and mainland China', () => {
+    const { isRestrictedTimeZone } = region()
+
+    for (const timeZone of [
+      'Europe/Moscow',
+      'Europe/Kaliningrad',
+      'Europe/Simferopol',
+      'Asia/Yekaterinburg',
+      'Asia/Novosibirsk',
+      'Asia/Vladivostok',
+      'Asia/Kamchatka',
+      'Asia/Tehran',
+      'Asia/Shanghai',
+      'Asia/Urumqi',
+      // Older names some systems still report.
+      'W-SU',
+      'Iran',
+      'PRC',
+      'Asia/Chongqing',
+    ]) {
+      expect(isRestrictedTimeZone(timeZone), timeZone).toBe(true)
+    }
+  })
+
+  test('leaves out their neighbours on the same clock, and everything else', () => {
+    const { isRestrictedTimeZone } = region()
+
+    for (const timeZone of [
+      'Asia/Hong_Kong',
+      'Asia/Macau',
+      'Asia/Taipei',
+      'Asia/Singapore',
+      'Europe/Minsk',
+      'Europe/Kyiv',
+      'Europe/Istanbul',
+      'Asia/Almaty',
+      'Asia/Dubai',
+      'Europe/Amsterdam',
+      'America/New_York',
+      'UTC',
+      '',
+      undefined,
+    ]) {
+      expect(isRestrictedTimeZone(timeZone), String(timeZone)).toBe(false)
+    }
+  })
+
+  test('knows the languages by their start, whatever the region', () => {
+    const { isRestrictedLanguage } = region()
+
+    for (const language of ['ru', 'ru-RU', 'fa', 'fa-IR', 'zh-CN', 'zh-TW']) {
+      expect(isRestrictedLanguage(language), language).toBe(true)
+    }
+    for (const language of ['en-US', 'de', 'uk', 'tr', '', undefined]) {
+      expect(isRestrictedLanguage(language), String(language)).toBe(false)
+    }
+  })
+})

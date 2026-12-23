@@ -1,19 +1,13 @@
 import { useState, useEffect } from 'react'
 import { Box, Button } from 'theme-ui'
 import Modal from './Modal'
-
-const RESTRICTED_LANG_PREFIXES = ['ru', 'zh', 'fa']
-
-const isRestrictedLanguage = () => {
-  const lang = chrome.i18n.getUILanguage()
-  return RESTRICTED_LANG_PREFIXES.some((prefix) => lang.startsWith(prefix))
-}
+import isRestrictedRegion from 'utils/restrictedRegion'
 
 const BlockedServersWarningModal = ({ isConnected, messages }) => {
   const [isOpen, setIsOpen] = useState(false)
 
   useEffect(() => {
-    if (!isConnected || !isRestrictedLanguage()) return
+    if (!isConnected || !isRestrictedRegion()) return
     chrome.storage.local.get(['shownBlockedServersWarningModal'], (storage) => {
       if (!storage.shownBlockedServersWarningModal) {
         setIsOpen(true)

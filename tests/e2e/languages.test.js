@@ -156,13 +156,64 @@ for (const [language, locale] of [
 }
 
 test.describe('the notice about blocked servers', () => {
-  test('is not shown in English', async ({ popup }) => {
-    await connect(popup)
+  test.describe('in English, in a time zone of no blocked country', () => {
+    test.use({ timezoneId: 'Europe/Amsterdam' })
 
-    await expect(
-      popup.getByText(text('en', 'blockedServersModalTitle'))
-    ).toHaveCount(0)
+    test('is not shown', async ({ popup }) => {
+      await connect(popup)
+
+      await expect(
+        popup.getByText(text('en', 'blockedServersModalTitle'))
+      ).toHaveCount(0)
+    })
   })
+
+  // The time zone of the device tells too, whatever the language.
+  for (const timezoneId of ['Europe/Moscow', 'Asia/Tehran', 'Asia/Shanghai']) {
+    test.describe(`in English, in the time zone ${timezoneId}`, () => {
+      test.use({ timezoneId })
+
+      test('is shown to a free user who connects', async ({
+        popup,
+        extension,
+      }) => {
+        expect(
+          await popup.evaluate(
+            () => Intl.DateTimeFormat().resolvedOptions().timeZone
+          )
+        ).toBe(timezoneId)
+
+        await popup.locator('#proxyToggle').click()
+
+        await expect(
+          popup.getByText(text('en', 'blockedServersModalTitle'))
+        ).toBeVisible()
+        await popup
+          .getByRole('button', {
+            name: text('en', 'blockedServersModalButton'),
+          })
+          .click()
+        expect(await extension.stored('shownBlockedServersWarningModal')).toBe(
+          true
+        )
+      })
+    })
+  }
+
+  // Hong Kong and Taiwan are not mainland China.
+  for (const timezoneId of ['Asia/Hong_Kong', 'Asia/Taipei']) {
+    test.describe(`in English, in the time zone ${timezoneId}`, () => {
+      test.use({ timezoneId })
+
+      test('is not shown', async ({ popup }) => {
+        await connect(popup)
+
+        await expect(
+          popup.getByText(text('en', 'blockedServersModalTitle'))
+        ).toHaveCount(0)
+      })
+    })
+  }
 
   test.describe('for a user with a paid plan', () => {
     test.use({ language: 'ru', user: paidUser })
