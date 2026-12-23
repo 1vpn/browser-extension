@@ -246,9 +246,20 @@ test.describe('a logged-in user without a paid plan', () => {
     await popup.locator('#optionsPageButton').click()
 
     await expect(popup.locator('#upgradeButton')).toBeVisible()
+    await expect(popup.locator('#accountButton')).toHaveText('Account')
+    await expect(popup.locator('#accountButton')).toHaveAttribute(
+      'href',
+      'https://1vpn.org/account'
+    )
     await expect(popup.locator('#logoutButton')).toBeVisible()
     await expect(popup.locator('#loginButton')).toHaveCount(0)
-    await expect(popup.locator('#accountButton')).toHaveCount(0)
+    await expect(popup.locator('#signUpButton')).toHaveCount(0)
+    // Upgrade stays the first row, Account is under it.
+    expect(
+      await popup
+        .getByRole('menuitem')
+        .evaluateAll((rows) => rows.slice(0, 2).map((row) => row.id))
+    ).toEqual(['upgradeButton', 'accountButton'])
   })
 
   test('keeps the free list and the upgrade link', async ({ popup }) => {

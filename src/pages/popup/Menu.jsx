@@ -124,15 +124,7 @@ const Menu = ({
           onRightClick={onClose}
         />
         <Flex role="menu" sx={{ flexDirection: 'column', py: '8px' }}>
-          {isPremium ? (
-            <MenuItem
-              id="accountButton"
-              icon={User}
-              title={messages.account}
-              href={`https://${activeUrl}/account`}
-              onClick={onClose}
-            />
-          ) : (
+          {!isPremium && (
             <MenuItem
               id="upgradeButton"
               icon={Star}
@@ -148,6 +140,15 @@ const Menu = ({
                   `https://${activeUrl}/select_plan/`
                 )}`
               }
+              onClick={onClose}
+            />
+          )}
+          {(isPremium || sessionAuthToken) && (
+            <MenuItem
+              id="accountButton"
+              icon={User}
+              title={messages.account}
+              href={`https://${activeUrl}/account`}
               onClick={onClose}
             />
           )}
