@@ -11,6 +11,9 @@
   "login": {
     "message": "로그인"
   },
+  "signUp": {
+    "message": "회원가입"
+  },
   "primaryApiBlockedPart1": {
     "message": "기본 도메인이 차단되었습니다. 백업으로 "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "계정"
   },
-  "options": {
-    "message": "옵션"
+  "menu": {
+    "message": "메뉴"
+  },
+  "settings": {
+    "message": "설정"
   },
   "premium": {
     "message": "프리미엄"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "실제 IP 주소가 누출되지 않도록 WebRTC를 비활성화합니다."
+  },
+  "bypassLocalNetwork": {
+    "message": "로컬 네트워크 우회"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "로컬 IP 주소에는 VPN 없이 연결합니다."
   },
   "language": {
     "message": "언어"

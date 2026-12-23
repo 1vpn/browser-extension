@@ -9,6 +9,7 @@ import Star from 'assets/star.svg'
 import ChevronRight from 'assets/chevronRight.svg'
 import { mirrorInRtl } from 'utils/direction'
 import PageHeader from './PageHeader'
+import Menu from './Menu'
 import RatingModal from './RatingModal'
 import BlockedServersWarningModal from './BlockedServersWarningModal'
 import ProxyConflictModal from './ProxyConflictModal'
@@ -28,6 +29,9 @@ const MainPage = ({
   proxyControlledByOtherExtension,
   handleProxyConflictDismiss,
   installDate,
+  sessionAuthToken,
+  language,
+  setLanguage,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
   // The toggle has four states. A failed check keeps the proxy on and shows red.
@@ -47,9 +51,9 @@ const MainPage = ({
     failed: messages.connectionFailed,
   }[status]
   const currentLocation = currentCityCode && locations[currentCityCode]
-  // Automatic names the location it picked only while connected.
   const showAutomatic = automaticLocation && !(isConnected && currentLocation)
   const [isRatingModalOpen, setIsRatingModalOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   useEffect(() => {
     if (!installDate) return
@@ -123,7 +127,18 @@ const MainPage = ({
         }
         rightIcon={MenuIcon}
         rightButtonId="optionsPageButton"
-        onRightClick={() => setCurrentPage('options')}
+        rightButtonLabel={messages.menu}
+        onRightClick={() => setIsMenuOpen(true)}
+      />
+      <Menu
+        isOpen={isMenuOpen}
+        onClose={() => setIsMenuOpen(false)}
+        activeUrl={activeUrl}
+        sessionAuthToken={sessionAuthToken}
+        isPremium={isPremium}
+        language={language}
+        setLanguage={setLanguage}
+        messages={messages}
       />
       <Flex
         sx={{

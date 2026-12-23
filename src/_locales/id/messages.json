@@ -11,6 +11,9 @@
   "login": {
     "message": "Masuk"
   },
+  "signUp": {
+    "message": "Daftar"
+  },
   "primaryApiBlockedPart1": {
     "message": "Domain utama diblokir. Menggunakan "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Akun"
   },
-  "options": {
-    "message": "Opsi"
+  "menu": {
+    "message": "Menu"
+  },
+  "settings": {
+    "message": "Pengaturan"
   },
   "premium": {
     "message": "Premium"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Nonaktifkan WebRTC untuk mencegah alamat IP asli Anda bocor."
+  },
+  "bypassLocalNetwork": {
+    "message": "Lewati jaringan lokal"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Hubungkan ke alamat IP lokal tanpa VPN"
   },
   "language": {
     "message": "Bahasa"

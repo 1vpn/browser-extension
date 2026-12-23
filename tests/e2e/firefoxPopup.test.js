@@ -196,6 +196,7 @@ test('disconnecting clears the state, again without proxy settings', async ({
 test('Disable WebRTC sets the policy Firefox knows', async ({ page }) => {
   await openPopup(page, choseFree)
   await page.locator('#optionsPageButton').click()
+  await page.locator('#settingsPageButton').click()
 
   await page.locator('#disableWebRtcToggle').click()
   await page.locator('#disableWebRtcToggle').click()

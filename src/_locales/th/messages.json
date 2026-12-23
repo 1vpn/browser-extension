@@ -11,6 +11,9 @@
   "login": {
     "message": "เข้าสู่ระบบ"
   },
+  "signUp": {
+    "message": "สมัครสมาชิก"
+  },
   "primaryApiBlockedPart1": {
     "message": "โดเมนหลักถูกบล็อก กำลังใช้ "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "บัญชี"
   },
-  "options": {
-    "message": "ตัวเลือก"
+  "menu": {
+    "message": "เมนู"
+  },
+  "settings": {
+    "message": "การตั้งค่า"
   },
   "premium": {
     "message": "พรีเมียม"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "ปิดใช้งาน WebRTC เพื่อป้องกันไม่ให้ที่อยู่ IP จริงของคุณรั่วไหล"
+  },
+  "bypassLocalNetwork": {
+    "message": "ข้ามเครือข่ายภายใน"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "เชื่อมต่อกับที่อยู่ IP ภายในโดยไม่ผ่าน VPN"
   },
   "language": {
     "message": "ภาษา"

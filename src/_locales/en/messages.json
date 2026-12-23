@@ -11,6 +11,9 @@
   "login": {
     "message": "Login"
   },
+  "signUp": {
+    "message": "Sign Up"
+  },
   "primaryApiBlockedPart1": {
     "message": "Main domain is blocked. Using "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Account"
   },
-  "options": {
-    "message": "Options"
+  "menu": {
+    "message": "Menu"
+  },
+  "settings": {
+    "message": "Settings"
   },
   "premium": {
     "message": "Premium"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Prevent IP address leaks through WebRTC"
+  },
+  "bypassLocalNetwork": {
+    "message": "Bypass Local Network"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Local IP addresses skip the VPN"
   },
   "language": {
     "message": "Language"

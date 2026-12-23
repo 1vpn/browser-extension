@@ -45,10 +45,14 @@ for (const [language, locale, direction] of [
       await expect(popup.locator('html')).toHaveAttribute('dir', direction)
       await expect(popup.locator('html')).toHaveAttribute('lang', language)
 
+      await expect(popup.locator('#optionsPageButton')).toHaveAttribute(
+        'title',
+        text(locale, 'menu')
+      )
       await popup.locator('#optionsPageButton').click()
-      await expect(
-        popup.getByText(text(locale, 'options'), { exact: true })
-      ).toBeVisible()
+      await expect(popup.locator('#settingsPageButton')).toHaveText(
+        text(locale, 'settings')
+      )
       await expect(popup.locator('#loginButton')).toHaveText(
         text(locale, 'login')
       )

@@ -11,6 +11,9 @@
   "login": {
     "message": "Zaloguj"
   },
+  "signUp": {
+    "message": "Zarejestruj się"
+  },
   "primaryApiBlockedPart1": {
     "message": "Domena główna jest zablokowana. Jako zapasowa działa "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Konto"
   },
-  "options": {
-    "message": "Opcje"
+  "menu": {
+    "message": "Menu"
+  },
+  "settings": {
+    "message": "Ustawienia"
   },
   "premium": {
     "message": "Premium"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Wyłącz WebRTC, aby zapobiec wyciekowi Twojego prawdziwego adresu IP."
+  },
+  "bypassLocalNetwork": {
+    "message": "Pomiń sieć lokalną"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Łącz się z lokalnymi adresami IP bez VPN"
   },
   "language": {
     "message": "Język"

@@ -11,6 +11,9 @@
   "login": {
     "message": "Daxil ol"
   },
+  "signUp": {
+    "message": "Qeydiyyatdan keçin"
+  },
   "primaryApiBlockedPart1": {
     "message": "Əsas domen bloklanıb. Ehtiyat olaraq "
   },
@@ -47,7 +50,10 @@
   "account": {
     "message": "Hesab"
   },
-  "options": {
+  "menu": {
+    "message": "Menyu"
+  },
+  "settings": {
     "message": "Parametrlər"
   },
   "premium": {
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "WebRTC vasitəsilə IP ünvanı sızmasının qarşısını al"
+  },
+  "bypassLocalNetwork": {
+    "message": "Lokal şəbəkəni yan keç"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Lokal IP ünvanlarına VPN olmadan qoşul"
   },
   "language": {
     "message": "Dil"

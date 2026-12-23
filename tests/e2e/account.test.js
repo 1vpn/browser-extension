@@ -87,7 +87,7 @@ test.describe('a user with a paid plan', () => {
     }
   })
 
-  test('has Account and Logout on the options page', async ({ popup }) => {
+  test('has Account and Logout in the menu', async ({ popup }) => {
     await popup.locator('#optionsPageButton').click()
 
     await expect(popup.locator('#accountButton')).toHaveText('Account')
@@ -98,6 +98,7 @@ test.describe('a user with a paid plan', () => {
     await expect(popup.locator('#logoutButton')).toHaveText('Logout')
     await expect(popup.locator('#upgradeButton')).toHaveCount(0)
     await expect(popup.locator('#loginButton')).toHaveCount(0)
+    await expect(popup.locator('#signUpButton')).toHaveCount(0)
   })
 
   test('Logout disconnects, forgets the account and ends the session on the site', async ({
@@ -113,8 +114,11 @@ test.describe('a user with a paid plan', () => {
     await popup.locator('#optionsPageButton').click()
     await popup.locator('#logoutButton').click()
 
-    // The options page is that of a visitor again.
+    // The menu closes, and is that of a visitor when it is opened again.
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+    await popup.locator('#optionsPageButton').click()
     await expect(popup.locator('#loginButton')).toBeVisible()
+    await expect(popup.locator('#signUpButton')).toBeVisible()
     await expect(popup.locator('#upgradeButton')).toBeVisible()
     await expect(popup.locator('#logoutButton')).toHaveCount(0)
 
@@ -136,7 +140,8 @@ test.describe('a user with a paid plan', () => {
 
     // And the main page is that of a free user.
     await popup.bringToFront()
-    await popup.getByRole('button').first().click()
+    await popup.keyboard.press('Escape')
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
     await expect(label(popup, 'Disconnected')).toBeVisible()
     await expect(popup.locator('#upgradeLink')).toBeVisible()
     await expect(popup.locator('#locationsPageButton')).toContainText(

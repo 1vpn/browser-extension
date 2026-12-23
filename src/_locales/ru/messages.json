@@ -11,6 +11,9 @@
   "login": {
     "message": "Войти"
   },
+  "signUp": {
+    "message": "Зарегистрироваться"
+  },
   "primaryApiBlockedPart1": {
     "message": "Основной домен заблокирован. Используется "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Учетная запись"
   },
-  "options": {
-    "message": "Опции"
+  "menu": {
+    "message": "Меню"
+  },
+  "settings": {
+    "message": "Настройки"
   },
   "premium": {
     "message": "Премиум"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Предотвратите утечку IP-адреса через WebRTC"
+  },
+  "bypassLocalNetwork": {
+    "message": "Обход локальной сети"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Подключаться к локальным IP-адресам без VPN"
   },
   "language": {
     "message": "Язык"

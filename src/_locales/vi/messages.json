@@ -11,6 +11,9 @@
   "login": {
     "message": "Đăng nhập"
   },
+  "signUp": {
+    "message": "Đăng ký"
+  },
   "primaryApiBlockedPart1": {
     "message": "Tên miền chính bị chặn. Đang dùng "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Tài khoản"
   },
-  "options": {
-    "message": "Tùy chọn"
+  "menu": {
+    "message": "Trình đơn"
+  },
+  "settings": {
+    "message": "Cài đặt"
   },
   "premium": {
     "message": "Cao cấp"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Tắt WebRTC để ngăn địa chỉ IP thực của bạn bị rò rỉ."
+  },
+  "bypassLocalNetwork": {
+    "message": "Bỏ qua mạng nội bộ"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Kết nối tới địa chỉ IP nội bộ mà không qua VPN"
   },
   "language": {
     "message": "Ngôn ngữ"

@@ -11,6 +11,9 @@
   "login": {
     "message": "登入"
   },
+  "signUp": {
+    "message": "註冊"
+  },
   "primaryApiBlockedPart1": {
     "message": "主網域已被屏蔽，正在使用 "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "帳號"
   },
-  "options": {
-    "message": "選項"
+  "menu": {
+    "message": "選單"
+  },
+  "settings": {
+    "message": "設定"
   },
   "premium": {
     "message": "進階版"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "禁用WebRTC以防止洩露您的真實IP地址。"
+  },
+  "bypassLocalNetwork": {
+    "message": "略過區域網路"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "不透過VPN連線至區域IP位址。"
   },
   "language": {
     "message": "語言"

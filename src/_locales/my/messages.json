@@ -11,6 +11,9 @@
   "login": {
     "message": "ဝင်ရောက်ရန်"
   },
+  "signUp": {
+    "message": "စာရင်းသွင်းရန်"
+  },
   "primaryApiBlockedPart1": {
     "message": "ပင်မဒိုမိန်းကို ပိတ်ဆို့ထားသည်။ အရန်အဖြစ် "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "အကောင့်"
   },
-  "options": {
-    "message": "ရွေးချယ်စရာများ"
+  "menu": {
+    "message": "မီနူး"
+  },
+  "settings": {
+    "message": "ဆက်တင်များ"
   },
   "premium": {
     "message": "ပရီမီယံ"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "WebRTC မှတစ်ဆင့် IP လိပ်စာ ပေါက်ကြားခြင်းကို ကာကွယ်ရန်"
+  },
+  "bypassLocalNetwork": {
+    "message": "ဒေသတွင်း ကွန်ရက်ကို ကျော်ရန်"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "ဒေသတွင်း IP လိပ်စာများသို့ VPN မပါဘဲ ချိတ်ဆက်ရန်"
   },
   "language": {
     "message": "ဘာသာစကား"

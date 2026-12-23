@@ -11,6 +11,9 @@
   "login": {
     "message": "Увійти"
   },
+  "signUp": {
+    "message": "Зареєструватися"
+  },
   "primaryApiBlockedPart1": {
     "message": "Основний домен заблоковано. Використовується "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Акаунт"
   },
-  "options": {
-    "message": "Опції"
+  "menu": {
+    "message": "Меню"
+  },
+  "settings": {
+    "message": "Налаштування"
   },
   "premium": {
     "message": "Преміум"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Вимкніть WebRTC, щоб запобігти витоку вашої реальної IP-адреси."
+  },
+  "bypassLocalNetwork": {
+    "message": "Обхід локальної мережі"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Підключатися до локальних IP-адрес без VPN"
   },
   "language": {
     "message": "Мова"

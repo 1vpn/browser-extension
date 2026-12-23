@@ -11,6 +11,9 @@
   "login": {
     "message": "تسجيل الدخول"
   },
+  "signUp": {
+    "message": "تسجيل"
+  },
   "primaryApiBlockedPart1": {
     "message": "النطاق الرئيسي محظور. يُستخدم "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "الحساب"
   },
-  "options": {
-    "message": "الخيارات"
+  "menu": {
+    "message": "القائمة"
+  },
+  "settings": {
+    "message": "الإعدادات"
   },
   "premium": {
     "message": "المميزة"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "تعطيل WebRTC لمنع تسرب عنوان IP الحقيقي الخاص بك."
+  },
+  "bypassLocalNetwork": {
+    "message": "تجاوز الشبكة المحلية"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "الاتصال بعناوين IP المحلية بدون VPN"
   },
   "language": {
     "message": "اللغة"

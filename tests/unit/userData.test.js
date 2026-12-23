@@ -212,6 +212,7 @@ test.describe('logout', () => {
     upgradeOptionPickedAt: 1700000001000,
     spoofGeolocation: true,
     disableWebRtc: true,
+    bypassLocalNetwork: true,
     automaticLocation: true,
     language: 'de',
     rated: true,

@@ -11,6 +11,9 @@
   "login": {
     "message": "Connexion"
   },
+  "signUp": {
+    "message": "S'inscrire"
+  },
   "primaryApiBlockedPart1": {
     "message": "Le domaine principal est bloqué. Nous utilisons "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Compte"
   },
-  "options": {
-    "message": "Options"
+  "menu": {
+    "message": "Menu"
+  },
+  "settings": {
+    "message": "Paramètres"
   },
   "premium": {
     "message": "Premium"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Empêcher les fuites d'IP via WebRTC"
+  },
+  "bypassLocalNetwork": {
+    "message": "Contourner le réseau local"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Accéder aux adresses IP locales sans le VPN"
   },
   "language": {
     "message": "Langue"

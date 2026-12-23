@@ -74,6 +74,7 @@ test.describe('VPN Browser Extension - Free Account Features', () => {
     await toggleProxyAndCheckIP(page)
 
     await page.locator('#optionsPageButton').click()
+    await page.locator('#settingsPageButton').click()
     await page.locator('#spoofGeolocationToggle').click()
 
     await website.goto('https://1vpn.org')
@@ -87,6 +88,7 @@ test.describe('VPN Browser Extension - Free Account Features', () => {
 
   test('should disable WebRTC and prevent IP leaks', async ({ page }) => {
     await page.locator('#optionsPageButton').click()
+    await page.locator('#settingsPageButton').click()
     await page.locator('#disableWebRtcToggle').click()
 
     await page.goto('https://1vpn.org')

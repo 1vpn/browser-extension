@@ -26,6 +26,33 @@ const FALLBACKS = [
   'https://cp.cloudflare.com/generate_204',
 ]
 
+// Addresses of this machine or of the network it is on, and ones that are
+// not: public addresses next to the local ranges, and names.
+const LOCAL = [
+  '10.0.0.5',
+  '172.16.0.1',
+  '172.31.255.254',
+  '192.168.1.1',
+  '169.254.10.20',
+  '127.0.0.2',
+  '::1',
+  'fd12:3456::1',
+  'fe80::1',
+]
+const NOT_LOCAL = [
+  '8.8.8.8',
+  '11.0.0.1',
+  '172.15.0.1',
+  '172.32.0.1',
+  '192.169.1.1',
+  '2001:db8::1',
+  '192.168.1.1.example.com',
+  '10.example.com',
+  'fd00.example.com',
+  'nas.local',
+]
+const inUrl = (host) => `http://${host.includes(':') ? `[${host}]` : host}/`
+
 // The network as the extension sees it once the proxy is set.
 //   answering  the check addresses that answer through the VPN
 //   fastest    the location whose servers answer the Automatic timing
@@ -159,6 +186,63 @@ test.describe('connect', () => {
         serversOf(locations.ams)
       )
     }
+  })
+
+  test('in Chrome a local address goes through the VPN like any other', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams' })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect()
+    await status(chrome).toBe('connected')
+
+    for (const host of [...LOCAL, ...NOT_LOCAL]) {
+      expect(pacServers(chrome, host).sort(), host).toEqual(
+        serversOf(locations.ams)
+      )
+    }
+  })
+
+  test('in Chrome, with Bypass Local Network on, local addresses stay outside the VPN and nothing else does', async () => {
+    const chrome = fakeChrome({
+      currentLocation: 'ams',
+      bypassLocalNetwork: true,
+    })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect()
+    await status(chrome).toBe('connected')
+
+    for (const host of LOCAL) {
+      expect(pacServers(chrome, host), host).toEqual(['DIRECT'])
+    }
+    for (const host of [...NOT_LOCAL, 'example.com']) {
+      expect(pacServers(chrome, host).sort(), host).toEqual(
+        serversOf(locations.ams)
+      )
+    }
+  })
+
+  test('in Chrome a refresh writes a change of Bypass Local Network into the script', async () => {
+    const chrome = fakeChrome({ currentLocation: 'ams' })
+    const { connect } = load('utils/manageProxy', chrome)
+    network()
+
+    connect()
+    await status(chrome).toBe('connected')
+    const order = pacServers(chrome)
+
+    await chrome.storage.local.set({ bypassLocalNetwork: true })
+    connect({ refresh: true })
+    await eventually(() => pacServers(chrome, '192.168.1.1')).toEqual([
+      'DIRECT',
+    ])
+    expect(pacServers(chrome)).toEqual(order)
+
+    await chrome.storage.local.set({ bypassLocalNetwork: false })
+    connect({ refresh: true })
+    await eventually(() => pacServers(chrome, '192.168.1.1')).toEqual(order)
   })
 
   test('uses the servers the API sent a paying user', async () => {
@@ -1093,6 +1177,31 @@ test.describe('the Firefox request handler', () => {
       'https://notlocalhost/',
     ]) {
       expect(await route(handleProxyRequest, url), url).toEqual(amsHostnames)
+    }
+  })
+
+  test('a local address goes through the VPN like any other', async () => {
+    const handleProxyRequest = handlerFor(connected())
+
+    for (const host of [...LOCAL, ...NOT_LOCAL]) {
+      expect(await route(handleProxyRequest, inUrl(host)), host).toEqual(
+        amsHostnames
+      )
+    }
+  })
+
+  test('with Bypass Local Network on, local addresses stay outside the VPN and nothing else does', async () => {
+    const handleProxyRequest = handlerFor(
+      connected({ bypassLocalNetwork: true })
+    )
+
+    for (const host of LOCAL) {
+      expect(await route(handleProxyRequest, inUrl(host)), host).toBe('direct')
+    }
+    for (const host of [...NOT_LOCAL, 'example.com']) {
+      expect(await route(handleProxyRequest, inUrl(host)), host).toEqual(
+        amsHostnames
+      )
     }
   })
 

@@ -11,6 +11,9 @@
   "login": {
     "message": "ログイン"
   },
+  "signUp": {
+    "message": "サインアップ"
+  },
   "primaryApiBlockedPart1": {
     "message": "メインドメインがブロックされています。バックアップとして "
   },
@@ -47,7 +50,10 @@
   "account": {
     "message": "アカウント"
   },
-  "options": {
+  "menu": {
+    "message": "メニュー"
+  },
+  "settings": {
     "message": "設定"
   },
   "premium": {
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "実際のIPアドレスの漏洩を防ぐためにWebRTCを無効にします。"
+  },
+  "bypassLocalNetwork": {
+    "message": "ローカルネットワークを除外"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "ローカルIPアドレスにはVPNを使わずに接続します。"
   },
   "language": {
     "message": "言語"

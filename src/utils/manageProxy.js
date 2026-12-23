@@ -29,6 +29,31 @@ const inConnectOrder = (hosts, hostOrder, cityCode) => {
   return [...hosts].sort((a, b) => rank(a) - rank(b))
 }
 
+// Whether a host is an IP address of this machine or of the network it is
+// on: the loopback, private and link-local ranges. Names are not looked up.
+// Chrome's PAC script gets this function as text, so it uses nothing from
+// outside itself.
+const isLocalAddress = (host) => {
+  const address = host.replace(/^\[|\]$/g, '').toLowerCase()
+  const ipv4 = /^(\d{1,3})\.(\d{1,3})\.\d{1,3}\.\d{1,3}$/.exec(address)
+  if (ipv4) {
+    const first = Number(ipv4[1])
+    const second = Number(ipv4[2])
+    return (
+      first === 10 ||
+      first === 127 ||
+      (first === 172 && second >= 16 && second <= 31) ||
+      (first === 192 && second === 168) ||
+      (first === 169 && second === 254)
+    )
+  }
+  return (
+    address === '::1' ||
+    /^f[cd][0-9a-f]{2}:/.test(address) ||
+    /^fe[89ab][0-9a-f]:/.test(address)
+  )
+}
+
 const handleProxyRequest = (details) => {
   return new Promise((resolve, reject) => {
     const url = new URL(details.url)
@@ -40,10 +65,21 @@ const handleProxyRequest = (details) => {
     }
 
     chrome.storage.local.get(
-      ['isConnected', 'currentLocation', 'locations', 'proxyHostOrder'],
+      [
+        'isConnected',
+        'currentLocation',
+        'locations',
+        'proxyHostOrder',
+        'bypassLocalNetwork',
+      ],
       (storage) => {
         // Automatic times the servers themselves, outside the tunnel.
         if (isOwnProxyHost(hostname, storage.locations)) {
+          resolve({ type: 'direct' })
+          return
+        }
+
+        if (storage.bypassLocalNetwork && isLocalAddress(hostname)) {
           resolve({ type: 'direct' })
           return
         }
@@ -87,7 +123,7 @@ const isOwnProxyHost = (hostname, storedLocations) => {
   )
 }
 
-const getPacScript = (hosts, directHosts = []) => {
+const getPacScript = (hosts, directHosts = [], bypassLocalNetwork = false) => {
   const hostNamesString = hosts.reduce(
     (hostsString, host) =>
       (hostsString += `HTTPS ${host.hostname}:${host.port || 443};`),
@@ -103,11 +139,18 @@ const getPacScript = (hosts, directHosts = []) => {
     ),
   ].join(' || ')
 
+  const localNetworkCheck = bypassLocalNetwork
+    ? `
+      if ((${isLocalAddress})(host)) {
+        return "DIRECT";
+      }`
+    : ''
+
   return `
     function FindProxyForURL(url, host) {
       if (${whitelistChecks}) {
         return "DIRECT";
-      }
+      }${localNetworkCheck}
       return "${hostNamesString}";
     }
   `
@@ -130,17 +173,22 @@ const syncProxyControl = () => {
   )
 }
 
-const setPacScript = (hosts, directHosts) =>
-  chrome.proxy.settings.set({
+const setPacScript = async (hosts, directHosts) => {
+  const { bypassLocalNetwork } = await chrome.storage.local.get([
+    'bypassLocalNetwork',
+  ])
+
+  return chrome.proxy.settings.set({
     value: {
       mode: 'pac_script',
       pacScript: {
-        data: getPacScript(hosts, directHosts),
+        data: getPacScript(hosts, directHosts, bypassLocalNetwork),
         mandatory: true,
       },
     },
     scope: 'regular',
   })
+}
 
 const connectStorageKeys = [
   'currentLocation',

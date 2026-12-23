@@ -11,6 +11,9 @@
   "login": {
     "message": "Giriş Yap"
   },
+  "signUp": {
+    "message": "Kayıt Ol"
+  },
   "primaryApiBlockedPart1": {
     "message": "Ana alan adı engellendi. Yedek olarak "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "Hesap"
   },
-  "options": {
-    "message": "Seçenekler"
+  "menu": {
+    "message": "Menü"
+  },
+  "settings": {
+    "message": "Ayarlar"
   },
   "premium": {
     "message": "Premium"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Gerçek IP adresinizin sızmasını önlemek için WebRTC'yi devre dışı bırakın."
+  },
+  "bypassLocalNetwork": {
+    "message": "Yerel ağı atla"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Yerel IP adreslerine VPN olmadan bağlanın"
   },
   "language": {
     "message": "Dil"

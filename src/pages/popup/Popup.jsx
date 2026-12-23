@@ -13,7 +13,7 @@ import {
 import { localeMessageKeys, mainUrl } from 'utils/constants'
 import { fetchUserData } from 'utils/userData'
 import MainPage from './MainPage'
-import OptionsPage from './OptionsPage'
+import SettingsPage from './SettingsPage'
 import LocationsPage from './LocationsPage'
 import UpgradePage from './UpgradePage'
 import AndroidPage from './AndroidPage'
@@ -49,6 +49,10 @@ const Popup = () => {
   )
   const [disableWebRtc, setDisableWebRtc] = useChromeStorage(
     'disableWebRtc',
+    false
+  )
+  const [bypassLocalNetwork, setBypassLocalNetwork] = useChromeStorage(
+    'bypassLocalNetwork',
     false
   )
   const [primaryApiUnreachable] = useChromeStorage(
@@ -134,18 +138,15 @@ const Popup = () => {
             isPremium={isPremium}
           />
         )
-      case 'options':
+      case 'settings':
         return (
-          <OptionsPage
-            activeUrl={activeUrl}
-            sessionAuthToken={sessionAuthToken}
-            isPremium={isPremium}
+          <SettingsPage
             spoofGeolocation={spoofGeolocation}
             setSpoofGeolocation={setSpoofGeolocation}
             disableWebRtc={disableWebRtc}
             setDisableWebRtc={setDisableWebRtc}
-            language={language}
-            setLanguage={setLanguage}
+            bypassLocalNetwork={bypassLocalNetwork}
+            setBypassLocalNetwork={setBypassLocalNetwork}
             messages={messages}
           />
         )
@@ -172,6 +173,9 @@ const Popup = () => {
             primaryApiUnreachable={primaryApiUnreachable}
             proxyControlledByOtherExtension={proxyControlledByOtherExtension}
             handleProxyConflictDismiss={handleProxyConflictDismiss}
+            sessionAuthToken={sessionAuthToken}
+            language={language}
+            setLanguage={setLanguage}
           />
         )
     }

@@ -11,6 +11,9 @@
   "login": {
     "message": "Anmelden"
   },
+  "signUp": {
+    "message": "Registrieren"
+  },
   "primaryApiBlockedPart1": {
     "message": "Die Hauptdomain ist blockiert. Es wird "
   },
@@ -47,7 +50,10 @@
   "account": {
     "message": "Konto"
   },
-  "options": {
+  "menu": {
+    "message": "Menü"
+  },
+  "settings": {
     "message": "Einstellungen"
   },
   "premium": {
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "Deaktiviere WebRTC, um das Lecken deiner realen IP-Adresse zu verhindern."
+  },
+  "bypassLocalNetwork": {
+    "message": "Lokales Netzwerk umgehen"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "Lokale IP-Adressen ohne VPN erreichen"
   },
   "language": {
     "message": "Sprache"

@@ -11,6 +11,9 @@
   "login": {
     "message": "ورود"
   },
+  "signUp": {
+    "message": "ثبت‌نام"
+  },
   "primaryApiBlockedPart1": {
     "message": "دامنه اصلی مسدود است. از "
   },
@@ -47,7 +50,10 @@
   "account": {
     "message": "حساب کاربری"
   },
-  "options": {
+  "menu": {
+    "message": "منو"
+  },
+  "settings": {
     "message": "تنظیمات"
   },
   "premium": {
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "WebRTC را غیرفعال کنید تا از نشت آدرس IP واقعی خود جلوگیری کنید."
+  },
+  "bypassLocalNetwork": {
+    "message": "دور زدن شبکه محلی"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "اتصال به آدرس‌های IP محلی بدون VPN"
   },
   "language": {
     "message": "زبان"

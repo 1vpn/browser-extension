@@ -3,14 +3,21 @@ const path = require('path')
 const { test, expect, manualLocation, connect } = require('./fixtures')
 const locations = require('./locations').default
 
-// The options page of a visitor: account links, the two privacy settings and
-// the Android page.
+// The menu that drops down from the header of the main page: account links,
+// the Settings page with its three toggles, the Android page, the version.
 
 test.use({ stored: manualLocation })
 
 const openOptions = async (popup) => {
   await popup.locator('#optionsPageButton').click()
-  await expect(popup.getByText('Options', { exact: true })).toBeVisible()
+  await expect(popup.locator('#optionsMenu')).toBeVisible()
+}
+
+// The page with the three toggles, behind the Settings row of the menu.
+const openSettings = async (popup) => {
+  await openOptions(popup)
+  await popup.locator('#settingsPageButton').click()
+  await expect(popup.getByText('Settings', { exact: true })).toBeVisible()
 }
 
 // The arrow in the header: the first button of the page.
@@ -36,7 +43,7 @@ const position = (page) =>
 // The place the browser of the tests says it is at.
 const realPlace = { latitude: 1, longitude: 1 }
 
-test('a visitor can upgrade or log in', async ({ popup, context }) => {
+test('a visitor can upgrade, log in or sign up', async ({ popup, context }) => {
   await openOptions(popup)
 
   await expect(popup.locator('#upgradeButton')).toHaveText('Upgrade')
@@ -45,6 +52,11 @@ test('a visitor can upgrade or log in', async ({ popup, context }) => {
     'https://1vpn.org/referral_redirect?from=options_page&url=https%3A%2F%2F1vpn.org%2Fselect_plan%2F'
   )
   await expect(popup.locator('#loginButton')).toHaveText('Login')
+  await expect(popup.locator('#signUpButton')).toHaveText('Sign Up')
+  await expect(popup.locator('#signUpButton')).toHaveAttribute(
+    'href',
+    'https://1vpn.org/signup/'
+  )
   await expect(popup.locator('#accountButton')).toHaveCount(0)
   await expect(popup.locator('#logoutButton')).toHaveCount(0)
 
@@ -67,12 +79,152 @@ test('shows the version of the manifest', async ({ popup }) => {
   await expect(popup.getByText(`v${version}`, { exact: true })).toBeVisible()
 })
 
-test('the arrow goes back to the main page', async ({ popup }) => {
-  await openOptions(popup)
+test.describe('the menu', () => {
+  test('drops down from the top over the whole width, with the page dimmed behind it', async ({
+    popup,
+  }) => {
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+    await expect(popup.getByRole('button', { name: 'Menu' })).toHaveAttribute(
+      'id',
+      'optionsPageButton'
+    )
 
-  await back(popup).click()
+    await openOptions(popup)
+    const menu = popup.locator('#optionsMenu')
 
-  await expect(popup.locator('#proxyToggle')).toBeVisible()
+    // Once it has slid in, it hangs from the top edge and is as tall as its
+    // rows: the lower part of the main page shows below it.
+    await expect.poll(async () => (await menu.boundingBox()).y).toBe(0)
+    const box = await menu.boundingBox()
+    expect(box.x).toBe(0)
+    expect(box.width).toBe(375)
+    const card = await popup.locator('#upgradeLink').boundingBox()
+    expect(box.height).toBeLessThan(card.y)
+
+    await expect(menu.getByText('Menu', { exact: true })).toBeVisible()
+    await expect(popup.locator('#optionsMenuClose')).toBeVisible()
+    // It is no native dropdown: its rows are links and buttons of the page.
+    await expect(popup.getByRole('menuitem')).toHaveText([
+      'Upgrade',
+      'Login',
+      'Sign Up',
+      'Settings',
+      'Try Android App',
+    ])
+    expect(
+      await popup
+        .getByRole('menuitem')
+        .evaluateAll((rows) => rows.map((row) => row.tagName))
+    ).toEqual(['A', 'A', 'A', 'BUTTON', 'BUTTON'])
+    // Each row has its icon.
+    await expect(popup.getByRole('menuitem').locator('svg')).toHaveCount(5)
+    // Upgrade stands out on a light blue bar, the other rows are plain.
+    await expect(popup.locator('#upgradeButton')).toHaveCSS(
+      'background-color',
+      'rgba(16, 108, 213, 0.1)'
+    )
+    await expect(popup.locator('#loginButton')).toHaveCSS(
+      'background-color',
+      'rgba(0, 0, 0, 0)'
+    )
+    // Under the pointer a plain row shows a grey bar of the same shape.
+    const upgrade = await popup.locator('#upgradeButton').boundingBox()
+    const login = await popup.locator('#loginButton').boundingBox()
+    expect([login.x, login.width, login.height]).toEqual([
+      upgrade.x,
+      upgrade.width,
+      upgrade.height,
+    ])
+    await expect(popup.locator('#loginButton')).toHaveCSS(
+      'border-radius',
+      '8px'
+    )
+    await popup.locator('#loginButton').hover()
+    await expect(popup.locator('#loginButton')).toHaveCSS(
+      'background-color',
+      'rgba(229, 229, 229, 0.5)'
+    )
+  })
+
+  test('the close button closes it', async ({ popup }) => {
+    await openOptions(popup)
+
+    await popup.locator('#optionsMenuClose').click()
+
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+    await expect(popup.locator('#proxyToggle')).toBeVisible()
+  })
+
+  test('closes on a click on the dimmed page, without that click doing anything else', async ({
+    popup,
+    context,
+    extension,
+  }) => {
+    await openOptions(popup)
+    const pages = context.pages().length
+
+    // The dimmed page shows the pointer of something that can be clicked.
+    await expect(popup.locator('#optionsMenuScrim')).toHaveCSS(
+      'cursor',
+      'pointer'
+    )
+
+    // On the upgrade card of the main page, which is below the menu.
+    const card = await popup.locator('#upgradeLink').boundingBox()
+    await popup.mouse.click(card.x + card.width / 2, card.y + card.height / 2)
+
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+    await expect(popup.locator('#proxyToggle')).toBeVisible()
+    expect(context.pages()).toHaveLength(pages)
+    expect(await extension.stored('isConnected')).toBeFalsy()
+
+    // The main page works again once the menu is gone.
+    await connect(popup)
+  })
+
+  test('closes on Escape, and opens again', async ({ popup }) => {
+    await openOptions(popup)
+
+    await popup.keyboard.press('Escape')
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+
+    await openOptions(popup)
+  })
+})
+
+test.describe('Settings', () => {
+  const toggles = [
+    '#spoofGeolocationToggle',
+    '#disableWebRtcToggle',
+    '#bypassLocalNetworkToggle',
+  ]
+
+  test('is a row of the menu that opens the page with the three toggles', async ({
+    popup,
+  }) => {
+    await openOptions(popup)
+    for (const toggle of toggles) {
+      await expect(popup.locator(toggle)).toHaveCount(0)
+    }
+
+    await popup.locator('#settingsPageButton').click()
+
+    await expect(popup.getByText('Settings', { exact: true })).toBeVisible()
+    for (const toggle of toggles) {
+      await expect(popup.locator(toggle)).toBeVisible()
+    }
+  })
+
+  test('the arrow goes back to the main page, with the menu closed', async ({
+    popup,
+  }) => {
+    await openSettings(popup)
+
+    await back(popup).click()
+
+    await expect(popup.locator('#proxyToggle')).toBeVisible()
+    await expect(popup.locator('#optionsMenu')).toHaveCount(0)
+  })
 })
 
 test.describe('Spoof Geolocation', () => {
@@ -105,7 +257,7 @@ test.describe('Spoof Geolocation', () => {
     website,
   }) => {
     await connect(popup)
-    await openOptions(popup)
+    await openSettings(popup)
     await popup.locator('#spoofGeolocationToggle').click()
     await expect.poll(() => extension.stored('spoofGeolocation')).toBe(true)
 
@@ -144,7 +296,7 @@ test.describe('Spoof Geolocation', () => {
     extension,
     website,
   }) => {
-    await openOptions(popup)
+    await openSettings(popup)
     await popup.locator('#spoofGeolocationToggle').click()
     await expect.poll(() => extension.stored('spoofGeolocation')).toBe(true)
 
@@ -161,7 +313,7 @@ test.describe('Spoof Geolocation', () => {
     )
 
     await popup.bringToFront()
-    await openOptions(popup)
+    await openSettings(popup)
     await popup.locator('#spoofGeolocationToggle').click()
     await expect.poll(() => extension.stored('spoofGeolocation')).toBe(false)
 
@@ -183,7 +335,7 @@ test.describe('Disable WebRTC', () => {
     extension,
   }) => {
     expect(await policy(extension)).toBe('default')
-    await openOptions(popup)
+    await openSettings(popup)
 
     await popup.locator('#disableWebRtcToggle').click()
     await expect.poll(() => policy(extension)).toBe('disable_non_proxied_udp')
@@ -199,17 +351,84 @@ test.describe('Disable WebRTC', () => {
     openPopup,
     extension,
   }) => {
-    await openOptions(popup)
+    await openSettings(popup)
     await popup.locator('#disableWebRtcToggle').click()
     await expect.poll(() => policy(extension)).toBe('disable_non_proxied_udp')
     await popup.close()
 
     // The next click switches it off: the popup knew that it was on.
     const later = await openPopup()
-    await openOptions(later)
+    await openSettings(later)
     await later.locator('#disableWebRtcToggle').click()
 
     await expect.poll(() => policy(extension)).toBe('default')
+  })
+})
+
+test.describe('Bypass Local Network', () => {
+  const AMSTERDAM = /^ams-\d\.vpn\.test$/
+  const local = [
+    'https://192.168.1.10/',
+    'https://10.0.0.5/',
+    'https://172.20.0.1/',
+    'https://[fd12:3456::1]/',
+  ]
+
+  test('is off at first: a local address goes through the VPN like any other', async ({
+    popup,
+    extension,
+    visit,
+  }) => {
+    expect(await extension.stored('bypassLocalNetwork')).toBeUndefined()
+    await connect(popup)
+
+    for (const url of local) {
+      expect(await visit(url), url).toMatch(AMSTERDAM)
+    }
+  })
+
+  test('takes local addresses out of a connection that is up, and puts them back', async ({
+    popup,
+    extension,
+    visit,
+  }) => {
+    await connect(popup)
+    await openSettings(popup)
+
+    await popup.locator('#bypassLocalNetworkToggle').click()
+    await expect.poll(() => extension.stored('bypassLocalNetwork')).toBe(true)
+    for (const url of local) {
+      await expect.poll(() => visit(url), url).toBe('direct')
+    }
+    // Everything else stays in the VPN, also a public address.
+    expect(await visit('https://8.8.8.8/')).toMatch(AMSTERDAM)
+    expect(await visit('https://192.169.1.10/')).toMatch(AMSTERDAM)
+    expect(await visit('https://example.com/')).toMatch(AMSTERDAM)
+
+    await popup.bringToFront()
+    await popup.locator('#bypassLocalNetworkToggle').click()
+    await expect.poll(() => extension.stored('bypassLocalNetwork')).toBe(false)
+    for (const url of local) {
+      await expect.poll(() => visit(url), url).toMatch(AMSTERDAM)
+    }
+  })
+
+  test('holds for a connection that is made after it was switched on', async ({
+    popup,
+    openPopup,
+    visit,
+  }) => {
+    await openSettings(popup)
+    await popup.locator('#bypassLocalNetworkToggle').click()
+    await popup.close()
+
+    const later = await openPopup()
+    await connect(later)
+
+    for (const url of local) {
+      expect(await visit(url), url).toBe('direct')
+    }
+    expect(await visit('https://example.com/')).toMatch(AMSTERDAM)
   })
 })
 
@@ -239,13 +458,13 @@ test.describe('Try Android App', () => {
     )
   })
 
-  test('the arrow goes back to the options', async ({ popup }) => {
+  test('the arrow goes back to the main page', async ({ popup }) => {
     await openOptions(popup)
     await popup.locator('#tryAndroidApp').click()
     await expect(popup.getByText('Scan or click the QR code')).toBeVisible()
 
     await back(popup).click()
 
-    await expect(popup.locator('#spoofGeolocationToggle')).toBeVisible()
+    await expect(popup.locator('#proxyToggle')).toBeVisible()
   })
 })

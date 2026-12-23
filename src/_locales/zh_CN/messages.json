@@ -11,6 +11,9 @@
   "login": {
     "message": "登录"
   },
+  "signUp": {
+    "message": "注册"
+  },
   "primaryApiBlockedPart1": {
     "message": "主域名已被屏蔽，正在使用 "
   },
@@ -47,8 +50,11 @@
   "account": {
     "message": "账号"
   },
-  "options": {
-    "message": "选项"
+  "menu": {
+    "message": "菜单"
+  },
+  "settings": {
+    "message": "设置"
   },
   "premium": {
     "message": "高级版"
@@ -70,6 +76,12 @@
   },
   "disableWebRtcSubTitle": {
     "message": "禁用WebRTC以防止泄露您的真实IP地址。"
+  },
+  "bypassLocalNetwork": {
+    "message": "绕过本地网络"
+  },
+  "bypassLocalNetworkSubTitle": {
+    "message": "不通过VPN连接本地IP地址。"
   },
   "language": {
     "message": "语言"

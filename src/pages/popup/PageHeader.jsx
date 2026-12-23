@@ -1,7 +1,14 @@
 import { Box, Flex, Button } from 'theme-ui'
 import { mirrorInRtl } from 'utils/direction'
 
-const PageHeader = ({ left, rightIcon, rightButtonId, onRightClick, sx }) => {
+const PageHeader = ({
+  left,
+  rightIcon,
+  rightButtonId,
+  rightButtonLabel,
+  onRightClick,
+  sx,
+}) => {
   return (
     <Flex
       sx={{
@@ -18,6 +25,8 @@ const PageHeader = ({ left, rightIcon, rightButtonId, onRightClick, sx }) => {
       {rightIcon && (
         <Button
           id={rightButtonId}
+          aria-label={rightButtonLabel}
+          title={rightButtonLabel}
           onClick={onRightClick}
           sx={{
             all: 'unset',
