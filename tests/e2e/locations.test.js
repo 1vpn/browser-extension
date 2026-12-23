@@ -5,6 +5,7 @@ const {
   manualLocation,
   connect,
 } = require('./fixtures')
+const { proxyAuthUrl } = require('../constants')
 
 // The locations page of a free user. The list is the one of locations.js:
 // Amsterdam, Singapore and Los Angeles are free, Sydney and Tokyo are not.
@@ -113,6 +114,39 @@ test.describe('with Automatic off, on Amsterdam', () => {
     await expect(label(popup, 'Connected')).toBeVisible()
     await expect.poll(() => extension.badge()).toBe('US')
     expect(await visit('https://example.com/')).toMatch(/^lax-/)
+  })
+
+  test('the main page then never shows Connected before Connecting…', async ({
+    popup,
+    server,
+  }) => {
+    await connect(popup)
+    await openLocations(popup)
+    // The check after connecting takes a moment, as it does over a real VPN.
+    server.delay = (host) => (host === proxyAuthUrl ? 500 : 0)
+    // Every state the toggle is drawn in from here on, also one that only
+    // shows for a moment.
+    await popup.evaluate(() => {
+      window.toggleStates = []
+      new MutationObserver(() => {
+        const state = document.querySelector('#proxyToggle')?.title
+        if (state && state !== window.toggleStates.at(-1)) {
+          window.toggleStates.push(state)
+        }
+      }).observe(document.body, {
+        subtree: true,
+        childList: true,
+        attributes: true,
+      })
+    })
+
+    await popup.locator('#lax').click()
+
+    await expect(label(popup, 'Connected')).toBeVisible()
+    expect(await popup.evaluate(() => window.toggleStates)).toEqual([
+      'Connecting…',
+      'Connected',
+    ])
   })
 
   test('a location that needs a paid plan opens the plans on the site instead', async ({

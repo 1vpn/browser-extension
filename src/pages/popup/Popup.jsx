@@ -35,7 +35,10 @@ const Popup = () => {
   const [locations] = useChromeStorage('locations', freeLocations)
   const [isPremium] = useChromeStorage('isPremium', false)
   const [isConnected, setIsConnected] = useChromeStorage('isConnected', false)
-  const [connectionStatus] = useChromeStorage('connectionStatus', '')
+  const [connectionStatus, setConnectionStatus] = useChromeStorage(
+    'connectionStatus',
+    ''
+  )
   const [currentCityCode, setCurrentCityCode] = useChromeStorage(
     'currentLocation',
     ''
@@ -108,6 +111,7 @@ const Popup = () => {
   }
 
   const handleLocationToggle = (location) => {
+    setConnectionStatus('connecting')
     setCurrentPage('main')
     setAutomaticLocation(false)
     setCurrentCityCode(location.cityCode)
@@ -115,6 +119,7 @@ const Popup = () => {
   }
 
   const handleAutomaticToggle = () => {
+    setConnectionStatus('connecting')
     setCurrentPage('main')
     setAutomaticLocation(true)
     connect({ repick: true })
