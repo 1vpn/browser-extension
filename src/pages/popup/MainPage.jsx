@@ -30,8 +30,6 @@ const MainPage = ({
   handleProxyConflictDismiss,
   installDate,
   sessionAuthToken,
-  language,
-  setLanguage,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
   // The toggle has four states. A failed check keeps the proxy on and shows red.
@@ -98,7 +96,12 @@ const MainPage = ({
         onRate={closeRatingModal}
         messages={messages}
       />
-      {!isPremium && <BlockedServersWarningModal isConnected={isConnected} messages={messages} />}
+      {!isPremium && (
+        <BlockedServersWarningModal
+          isConnected={isConnected}
+          messages={messages}
+        />
+      )}
       <ProxyConflictModal
         isOpen={proxyControlledByOtherExtension}
         onClose={handleProxyConflictDismiss}
@@ -136,8 +139,6 @@ const MainPage = ({
         activeUrl={activeUrl}
         sessionAuthToken={sessionAuthToken}
         isPremium={isPremium}
-        language={language}
-        setLanguage={setLanguage}
         messages={messages}
       />
       <Flex
@@ -257,7 +258,9 @@ const MainPage = ({
                   {showAutomatic
                     ? messages.automatic
                     : automaticLocation
-                    ? `${messages.automatic} · ${messages[currentLocation.cityCode]}`
+                    ? `${messages.automatic} · ${
+                        messages[currentLocation.cityCode]
+                      }`
                     : messages[currentLocation.cityCode]}
                 </Text>
                 <Text sx={{ fontSize: '13px', color: 'grey', fontWeight: 300 }}>

@@ -5,7 +5,6 @@ import logout from 'utils/logout'
 import { PageContext } from 'context/PageContext'
 import PageHeader from './PageHeader'
 import MenuItem from './MenuItem'
-import LanguageSelect from './LanguageSelect'
 import Close from 'assets/close.svg'
 import User from 'assets/user.svg'
 import Star from 'assets/star.svg'
@@ -43,8 +42,6 @@ const Menu = ({
   activeUrl,
   sessionAuthToken,
   isPremium,
-  language,
-  setLanguage,
   messages,
 }) => {
   const { setCurrentPage } = useContext(PageContext)
@@ -207,32 +204,6 @@ const Menu = ({
               }}
             />
           )}
-        </Flex>
-        <Flex
-          sx={{
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            gap: '16px',
-            p: '18px 22px',
-            borderTop: '1px solid',
-            borderColor: 'borderGrey',
-          }}
-        >
-          <LanguageSelect
-            language={language}
-            setLanguage={setLanguage}
-            messages={messages}
-          />
-          <Text
-            sx={{
-              fontSize: '12px',
-              color: 'grey',
-              fontWeight: 300,
-              flexShrink: 0,
-            }}
-          >
-            v{chrome.runtime.getManifest().version}
-          </Text>
         </Flex>
       </Box>
     </>

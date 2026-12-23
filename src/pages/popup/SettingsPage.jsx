@@ -1,10 +1,11 @@
 import { useContext } from 'react'
-import { Flex, Text } from 'theme-ui'
+import { Flex, Box, Text } from 'theme-ui'
 import { isFirefox } from 'utils/constants'
 import { connect } from 'utils/manageProxy'
 import { PageContext } from 'context/PageContext'
 import PageHeader from './PageHeader'
 import Option from './Option'
+import LanguageSelect from './LanguageSelect'
 import Arrow from 'assets/arrow.svg'
 
 const SettingsPage = ({
@@ -14,6 +15,8 @@ const SettingsPage = ({
   setDisableWebRtc,
   bypassLocalNetwork,
   setBypassLocalNetwork,
+  language,
+  setLanguage,
   messages,
 }) => {
   const { goBackPage } = useContext(PageContext)
@@ -91,6 +94,27 @@ const SettingsPage = ({
           checked={bypassLocalNetwork}
           onToggle={() => handleBypassLocalNetworkToggle()}
         />
+        <Flex
+          sx={{
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: '18px',
+            p: '16px 20px',
+            border: '1px solid',
+            borderColor: 'borderGrey',
+            borderRadius: '8px',
+            bg: 'white',
+          }}
+        >
+          <Box sx={{ fontSize: '14px', flexShrink: 0 }}>
+            {messages.language}
+          </Box>
+          <LanguageSelect
+            language={language}
+            setLanguage={setLanguage}
+            messages={messages}
+          />
+        </Flex>
       </Flex>
     </>
   )

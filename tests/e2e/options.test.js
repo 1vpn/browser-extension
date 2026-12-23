@@ -4,7 +4,8 @@ const { test, expect, manualLocation, connect } = require('./fixtures')
 const locations = require('./locations').default
 
 // The menu that drops down from the header of the main page: account links,
-// the Settings page with its three toggles, the Android page, the version.
+// the Settings page with its three toggles, the Android page, the Support
+// page with its links and the version.
 
 test.use({ stored: manualLocation })
 
@@ -67,7 +68,9 @@ test('a visitor can upgrade, log in or sign up', async ({ popup, context }) => {
   await expect(site).toHaveURL('https://1vpn.org/login/')
 })
 
-test('shows the version of the manifest', async ({ popup }) => {
+test('the Support page shows the version of the manifest', async ({
+  popup,
+}) => {
   const { version } = JSON.parse(
     fs.readFileSync(
       path.join(__dirname, '../../src/manifest/base.json'),
@@ -75,6 +78,10 @@ test('shows the version of the manifest', async ({ popup }) => {
     )
   )
   await openOptions(popup)
+  // The menu itself has no footer: its last row is its end.
+  await expect(popup.getByText(`v${version}`, { exact: true })).toHaveCount(0)
+
+  await popup.locator('#supportPageButton').click()
 
   await expect(popup.getByText(`v${version}`, { exact: true })).toBeVisible()
 })

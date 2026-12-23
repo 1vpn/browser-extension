@@ -209,6 +209,7 @@ test('a language picked from the dropdown changes the texts', async ({
 }) => {
   await openPopup(page, choseFree)
   await page.locator('#optionsPageButton').click()
+  await page.locator('#settingsPageButton').click()
 
   await page.locator('#languageSelect').selectOption('de')
 

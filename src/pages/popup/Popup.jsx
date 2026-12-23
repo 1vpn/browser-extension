@@ -148,6 +148,8 @@ const Popup = () => {
             setDisableWebRtc={setDisableWebRtc}
             bypassLocalNetwork={bypassLocalNetwork}
             setBypassLocalNetwork={setBypassLocalNetwork}
+            language={language}
+            setLanguage={setLanguage}
             messages={messages}
           />
         )
@@ -175,8 +177,6 @@ const Popup = () => {
             proxyControlledByOtherExtension={proxyControlledByOtherExtension}
             handleProxyConflictDismiss={handleProxyConflictDismiss}
             sessionAuthToken={sessionAuthToken}
-            language={language}
-            setLanguage={setLanguage}
           />
         )
     }

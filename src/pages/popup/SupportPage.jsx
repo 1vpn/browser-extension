@@ -10,7 +10,8 @@ import FileText from 'assets/fileText.svg'
 import CreditCard from 'assets/creditCard.svg'
 
 // The links of the app's Support page: each opens its page of the site in a
-// new tab, on the address the extension reaches the site at.
+// new tab, on the address the extension reaches the site at. The version of
+// the extension is below them, as in the app.
 const links = [
   { id: 'faqLink', icon: CircleHelp, text: 'faq', path: '/#faq' },
   { id: 'contactUsLink', icon: Mail, text: 'contactUs', path: '/contact-us/' },
@@ -89,6 +90,17 @@ const SupportPage = ({ activeUrl, messages }) => {
             <Box sx={{ flex: 1, minWidth: 0 }}>{messages[text]}</Box>
           </Flex>
         ))}
+        <Text
+          sx={{
+            mt: '4px',
+            fontSize: '12px',
+            color: 'grey',
+            fontWeight: 300,
+            textAlign: 'center',
+          }}
+        >
+          v{chrome.runtime.getManifest().version}
+        </Text>
       </Flex>
     </>
   )

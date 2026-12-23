@@ -2,8 +2,8 @@ const fs = require('fs')
 const path = require('path')
 const { test, expect, manualLocation } = require('./fixtures')
 
-// The language dropdown at the bottom of the menu: the popup in a
-// language picked there, whatever language the browser is in.
+// The language dropdown on the Settings page: the popup in a language picked
+// there, whatever language the browser is in.
 
 const messages = (locale) =>
   JSON.parse(
@@ -29,9 +29,14 @@ const offered = fs
 
 test.use({ stored: manualLocation })
 
-// Opens the menu and gives the dropdown.
+// The heading of the Settings page in a language.
+const heading = (popup, locale) =>
+  popup.getByText(text(locale, 'settings'), { exact: true })
+
+// Opens the Settings page and gives the dropdown.
 const languageSelect = async (popup) => {
   await popup.locator('#optionsPageButton').click()
+  await popup.locator('#settingsPageButton').click()
   const select = popup.locator('#languageSelect')
   await expect(select).toBeVisible()
   return select
@@ -74,23 +79,28 @@ test.describe('in a browser in English', () => {
     expect(options.filter(([, name]) => !name.trim())).toEqual([])
   })
 
-  test('the dropdown is small and sits in the footer, on the line of the version', async ({
+  test('the dropdown is small and sits under the toggles, on the line of its name', async ({
     popup,
   }) => {
     const select = await languageSelect(popup)
 
     const dropdown = await select.boundingBox()
-    const lastRow = await popup.locator('#tryAndroidApp').boundingBox()
-    const version = await popup.getByText(/^v\d+\.\d+/).boundingBox()
+    const lastToggle = await popup
+      .locator('#bypassLocalNetworkToggle')
+      .boundingBox()
+    const name = await popup
+      .getByText('Language', { exact: true })
+      .boundingBox()
 
-    expect(dropdown.y).toBeGreaterThanOrEqual(lastRow.y + lastRow.height)
-    expect(dropdown.y).toBeLessThan(version.y + version.height)
-    expect(version.y).toBeLessThan(dropdown.y + dropdown.height)
+    expect(dropdown.y).toBeGreaterThanOrEqual(lastToggle.y + lastToggle.height)
+    expect(dropdown.y).toBeLessThan(name.y + name.height)
+    expect(name.y).toBeLessThan(dropdown.y + dropdown.height)
+    expect(name.x + name.width).toBeLessThan(dropdown.x)
     expect(dropdown.height).toBeLessThan(30)
     expect(dropdown.width).toBeLessThanOrEqual(180)
   })
 
-  test('picking a language changes the texts at once, and the menu stays open', async ({
+  test('picking a language changes the texts at once, and the page stays open', async ({
     popup,
     extension,
   }) => {
@@ -98,18 +108,18 @@ test.describe('in a browser in English', () => {
 
     await select.selectOption('de')
 
-    await expect(popup.locator('#settingsPageButton')).toHaveText(
-      text('de', 'settings')
-    )
+    await expect(heading(popup, 'de')).toBeVisible()
     await expect(popup.getByLabel(text('de', 'language'))).toBeVisible()
-    await expect(popup.locator('#loginButton')).toHaveText(text('de', 'login'))
+    await expect(popup.locator('#bypassLocalNetworkToggle')).toContainText(
+      text('de', 'bypassLocalNetwork')
+    )
     await expect(popup.locator('html')).toHaveAttribute('lang', 'de')
     await expect(select).toHaveValue('de')
     expect(await shown(select)).toBe('Deutsch')
     expect(await extension.stored('language')).toBe('de')
 
     // The main page is in it too.
-    await popup.keyboard.press('Escape')
+    await popup.getByRole('button').first().click()
     await expect(
       popup.getByText(text('de', 'disconnected'), { exact: true })
     ).toBeVisible()
@@ -126,16 +136,12 @@ test.describe('in a browser in English', () => {
     await select.selectOption('ar')
     await expect(popup.locator('html')).toHaveAttribute('dir', 'rtl')
     await expect(popup.locator('html')).toHaveAttribute('lang', 'ar')
-    await expect(popup.locator('#settingsPageButton')).toHaveText(
-      text('ar', 'settings')
-    )
+    await expect(heading(popup, 'ar')).toBeVisible()
 
     await select.selectOption('pt_PT')
     await expect(popup.locator('html')).toHaveAttribute('dir', 'ltr')
     await expect(popup.locator('html')).toHaveAttribute('lang', 'pt-PT')
-    await expect(popup.locator('#settingsPageButton')).toHaveText(
-      text('pt_PT', 'settings')
-    )
+    await expect(heading(popup, 'pt_PT')).toBeVisible()
   })
 
   test('the dropdown stays inside the popup, whatever the language', async ({
@@ -251,9 +257,7 @@ test.describe('in a browser in German, with French picked', () => {
     await expect(select).toHaveValue('fr')
     await select.selectOption('de')
 
-    await expect(popup.locator('#settingsPageButton')).toHaveText(
-      text('de', 'settings')
-    )
+    await expect(heading(popup, 'de')).toBeVisible()
     await expect(popup.locator('html')).toHaveAttribute('lang', 'de')
     await expect(select).toHaveValue('de')
     expect(await extension.stored('language')).toBe('de')
