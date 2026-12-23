@@ -66,6 +66,8 @@ const SettingsPage = ({
         sx={{
           flexDirection: 'column',
           flex: 1,
+          gap: '16px',
+          p: '16px 22px',
         }}
       >
         <Option

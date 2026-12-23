@@ -81,7 +81,7 @@
     "message": "Bypass Local Network"
   },
   "bypassLocalNetworkSubTitle": {
-    "message": "Local IP addresses skip the VPN"
+    "message": "Connect to local IP addresses without the VPN"
   },
   "language": {
     "message": "Language"
