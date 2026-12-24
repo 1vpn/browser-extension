@@ -14,20 +14,20 @@ export const getProbeTargets = (locations) =>
       }))
   )
 
-// Requests every target at once and resolves with the city code of the first
-// one to answer, or null when none answers in time.
-export const pickFastestLocation = (targets) =>
+// Requests every target at once and resolves with the first one to answer,
+// or null when none answers in time.
+export const firstToAnswer = (targets) =>
   new Promise((resolve) => {
     const controller = new AbortController()
     let pending = targets.length
     let settled = false
 
-    const finish = (cityCode) => {
+    const finish = (target) => {
       if (settled) return
       settled = true
       clearTimeout(timer)
       controller.abort()
-      resolve(cityCode)
+      resolve(target)
     }
 
     const timer = setTimeout(() => finish(null), PROBE_TIMEOUT)
@@ -41,10 +41,15 @@ export const pickFastestLocation = (targets) =>
         credentials: 'omit',
         signal: controller.signal,
       })
-        .then(() => finish(target.cityCode))
+        .then(() => finish(target))
         .catch(() => {
           pending -= 1
           if (!pending) finish(null)
         })
     })
   })
+
+// The city code of the location whose server answers first, or null when no
+// server answers in time.
+export const pickFastestLocation = (targets) =>
+  firstToAnswer(targets).then((target) => (target ? target.cityCode : null))

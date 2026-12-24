@@ -1,7 +1,11 @@
 import setBadge from './setBadge'
 import { isFirefox, mainUrl, backupUrls, proxyAuthUrl } from './constants'
 import freeLocations from './freeLocations'
-import { getProbeTargets, pickFastestLocation } from './automaticLocation'
+import {
+  getProbeTargets,
+  pickFastestLocation,
+  firstToAnswer,
+} from './automaticLocation'
 
 const whitelistDomains = ['localhost', '127.0.0.1', mainUrl, ...backupUrls]
 
@@ -244,10 +248,11 @@ let attempt = 0
 // 'failed'. The proxy stays set either way.
 //
 // The server in use is asked. With `moveOn`, as at a connect, a server that
-// does not answer goes to the end of the order and the next server of the
-// location is asked, until one answers or all were asked: the browser does
-// not move on by itself from a server that takes the connection and then
-// stays silent.
+// does not answer is not kept: the browser does not move on by itself from a
+// server that takes the connection and then stays silent. The other servers
+// of the location are then all asked at the same time, outside the tunnel.
+// The first one to answer goes in front and is asked through the tunnel; the
+// silent one goes to the end of the order.
 const checkConnection = async ({ moveOn = false } = {}) => {
   const thisAttempt = attempt
   const stillOn = async () => {
@@ -270,29 +275,43 @@ const checkConnection = async ({ moveOn = false } = {}) => {
     cityCode
   )
 
-  // Puts the next server of the location first. After the last one the order
-  // is the one it started with.
-  const moveToNextServer = async () => {
-    hosts = [...hosts.slice(1), hosts[0]]
+  let works = await vpnAnswers()
+  if (!(await stillOn())) return
+  if (works || !moveOn || hosts.length < 2) {
+    return store(works ? 'connected' : 'failed')
+  }
+
+  const [silent, ...others] = hosts
+
+  // Chrome would send the requests to the other servers through the silent
+  // one, so for the moment they are reached directly.
+  if (!isFirefox) {
+    await setPacScript(
+      hosts,
+      others.map((host) => host.hostname)
+    )
+  }
+  const answering = await firstToAnswer(
+    others.map((host) => ({ hostname: host.hostname, port: host.port || 443 }))
+  )
+  if (!(await stillOn())) return
+
+  if (answering) {
+    const next = others.find((host) => host.hostname === answering.hostname)
+    hosts = [next, ...others.filter((host) => host !== next), silent]
     await chrome.storage.local.set({
       proxyHostOrder: {
         cityCode,
         hostnames: hosts.map((host) => host.hostname),
       },
     })
-    if (!isFirefox) await setPacScript(hosts)
   }
+  if (!isFirefox) await setPacScript(hosts)
+  if (!answering) return store('failed')
 
-  const servers = moveOn && hosts.length > 1 ? hosts.length : 1
-  for (let asked = 1; asked <= servers; asked += 1) {
-    const works = await vpnAnswers()
-    if (!(await stillOn())) return
-    if (works) return store('connected')
-
-    if (servers > 1) await moveToNextServer()
-  }
-
-  store('failed')
+  works = await vpnAnswers()
+  if (!(await stillOn())) return
+  store(works ? 'connected' : 'failed')
 }
 
 // With Automatic on, a connect from disconnected picks the fastest location

@@ -91,10 +91,12 @@ const serversOf = (location) =>
 
 const status = (chrome) => eventually(() => chrome.store.connectionStatus)
 
+const isCheck = (url) => url === PING || FALLBACKS.includes(url)
+
 // The check asks a server two addresses at the same time: our own and one of
-// the neutral ones. How many times a server was asked.
+// the neutral ones. How many times a server was asked through the tunnel.
 const timesAsked = (requests) => {
-  const asked = requests.map((request) => request.url)
+  const asked = requests.map((request) => request.url).filter(isCheck)
   for (let index = 0; index < asked.length; index += 2) {
     expect(asked[index]).toBe(PING)
     expect(FALLBACKS).toContain(asked[index + 1])
@@ -102,15 +104,24 @@ const timesAsked = (requests) => {
   return asked.length / 2
 }
 
+// The servers that were asked themselves, outside the tunnel.
+const askedDirectly = (requests) =>
+  requests
+    .map((request) => request.url)
+    .filter((url) => !isCheck(url))
+    .map((url) => new URL(url).hostname)
+
 // A network in which the servers in `silent` take the connection and say
-// nothing: a request gets an answer only when the server that is tried first
-// is another one.
+// nothing: a request through the tunnel gets an answer only when the server
+// that is tried first is another one, and a request to a server itself only
+// when it is another one.
 const silentServers = (chrome, silent) =>
-  stubFetch(() =>
-    silent.includes(chrome.store.proxyHostOrder?.hostnames[0])
-      ? unreachable()
-      : {}
-  )
+  stubFetch((url) => {
+    const server = isCheck(url)
+      ? chrome.store.proxyHostOrder?.hostnames[0]
+      : new URL(url).hostname
+    return silent.includes(server) ? unreachable() : {}
+  })
 
 test.describe('connect', () => {
   test('goes from connecting to connected and shows the country on the badge', async () => {
@@ -270,19 +281,24 @@ test.describe('connect', () => {
 
     expect(chrome.store.isConnected).toBe(true)
     expect(chrome.proxySettings.at(-1).value.mode).toBe('pac_script')
-    // Each of the five servers was asked once.
-    expect(timesAsked(requests)).toBe(5)
+    // The server in front was asked through the tunnel, once. The other
+    // four were then asked themselves, and none answered.
+    expect(timesAsked(requests)).toBe(1)
+    const { hostnames } = chrome.store.proxyHostOrder
+    expect(askedDirectly(requests).sort()).toEqual(
+      amsHostnames.filter((hostname) => hostname !== hostnames[0]).sort()
+    )
+    // The servers stay in the order the connect picked.
     const triedFirst = chrome.proxySettings.map(
       (details) =>
         findProxy(details.value.pacScript.data, 'example.com').split(';')[0]
     )
-    expect(new Set(triedFirst).size).toBe(5)
-    // In the end the servers are in the order the connect picked.
-    expect(triedFirst.at(-1)).toBe(triedFirst[0])
+    expect(new Set(triedFirst).size).toBe(1)
+    expect(pacServers(chrome, hostnames[1])).not.toEqual(['DIRECT'])
   })
 
   for (const browser of ['chrome', 'firefox']) {
-    test(`in ${browser} moves on from a silent server to the next one of the location`, async () => {
+    test(`in ${browser} moves on from a silent server to one of the location that answers`, async () => {
       const silent = ['ams-1.example', 'ams-3.example']
       const chrome = fakeChrome({ currentLocation: 'ams' })
       const { connect, disconnect } = load('utils/manageProxy', chrome, browser)
@@ -296,8 +312,9 @@ test.describe('connect', () => {
         const { hostnames } = chrome.store.proxyHostOrder
         expect(silent).not.toContain(hostnames[0])
         expect([...hostnames].sort()).toEqual(amsHostnames)
-        // At most the two silent servers, then one that answers.
-        expect(timesAsked(requests)).toBeLessThanOrEqual(3)
+        // At most a silent server, then one that answered when all the
+        // others were asked.
+        expect(timesAsked(requests)).toBeLessThanOrEqual(2)
         if (browser === 'chrome') {
           expect(pacServers(chrome)).toEqual(
             hostnames.map(
@@ -849,12 +866,32 @@ test.describe('checkConnection', () => {
     expect(timesAsked(requests)).toBe(1)
   })
 
-  test('when told to move on, leaves a silent server for the next one', async () => {
+  test('when told to move on, asks the other servers at the same time and takes the first to answer', async () => {
     const chrome = onSilentServer()
     const { checkConnection } = load('utils/manageProxy', chrome)
     const requests = silentServers(chrome, ['ams-2.example'])
 
     await checkConnection({ moveOn: true })
+
+    // The four others were asked themselves, without cookies or cache, and
+    // Chrome reached them outside the tunnel for that.
+    const others = amsHostnames.filter((name) => name !== 'ams-2.example')
+    expect(askedDirectly(requests).sort()).toEqual(others)
+    const probes = requests.filter((request) => !isCheck(request.url))
+    for (const probe of probes) {
+      expect(probe).toMatchObject({ mode: 'no-cors', credentials: 'omit' })
+    }
+    const [whileAsking, afterwards] = chrome.proxySettings.map(
+      (details) => details.value.pacScript.data
+    )
+    expect(chrome.proxySettings).toHaveLength(2)
+    for (const hostname of others) {
+      expect(findProxy(whileAsking, hostname), hostname).toBe('DIRECT')
+      expect(findProxy(afterwards, hostname), hostname).not.toBe('DIRECT')
+    }
+    expect(findProxy(whileAsking, 'example.com')).toMatch(
+      /^HTTPS ams-2\.example:443;/
+    )
 
     expect(chrome.store.connectionStatus).toBe('connected')
     expect(chrome.store.proxyHostOrder).toEqual({
@@ -869,6 +906,57 @@ test.describe('checkConnection', () => {
     })
     expect(pacServers(chrome)[0]).toBe('HTTPS ams-4.example:443')
     expect(timesAsked(requests)).toBe(2)
+  })
+
+  test('passes over the other servers that are silent too', async () => {
+    const chrome = onSilentServer()
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    const requests = silentServers(chrome, ['ams-2.example', 'ams-4.example'])
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('connected')
+    expect(chrome.store.proxyHostOrder.hostnames).toEqual([
+      'ams-1.example',
+      'ams-4.example',
+      'ams-3.example',
+      'ams-5.example',
+      'ams-2.example',
+    ])
+    expect(timesAsked(requests)).toBe(2)
+  })
+
+  test('says failed when the server that answered does not work through the tunnel either', async () => {
+    const chrome = onSilentServer()
+    const { checkConnection } = load('utils/manageProxy', chrome)
+    // Every server answers a request to itself, and nothing gets through.
+    const requests = network({ answering: [], fastest: 'ams' })
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('failed')
+    expect(chrome.store.proxyHostOrder.hostnames[0]).toBe('ams-4.example')
+    expect(chrome.store.proxyHostOrder.hostnames.at(-1)).toBe('ams-2.example')
+    // Two servers were asked through the tunnel, however many there are.
+    expect(timesAsked(requests)).toBe(2)
+  })
+
+  test('in Firefox moves on without proxy settings', async () => {
+    const chrome = onSilentServer()
+    const { checkConnection, handleProxyRequest } = load(
+      'utils/manageProxy',
+      chrome,
+      'firefox'
+    )
+    silentServers(chrome, ['ams-2.example'])
+
+    await checkConnection({ moveOn: true })
+
+    expect(chrome.store.connectionStatus).toBe('connected')
+    expect(chrome.proxySettings).toEqual([])
+    expect((await route(handleProxyRequest, 'https://example.com/'))[0]).toBe(
+      'ams-4.example'
+    )
   })
 
   test('leaves the servers as they are while the VPN answers', async () => {

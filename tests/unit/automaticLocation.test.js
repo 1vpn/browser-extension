@@ -115,6 +115,15 @@ test.describe('pickFastestLocation', () => {
     expect(await pickFastestLocation(targets)).toBe('sgp')
   })
 
+  test('firstToAnswer gives the server itself, or nothing', async () => {
+    const { firstToAnswer } = loadAutomatic()
+    servers({ ams: 60, sgp: 5 })
+    expect(await firstToAnswer(targets)).toEqual(targets[2])
+
+    servers({})
+    expect(await firstToAnswer(targets)).toBeNull()
+  })
+
   test('asks every server at once, without cookies or cache', async () => {
     const { pickFastestLocation } = loadAutomatic()
     const requests = servers({ ams: 5, sgp: 5 })
