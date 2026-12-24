@@ -291,6 +291,19 @@ test.describe('manifests', () => {
     expect(firefox.browser_specific_settings.gecko.id).toBeTruthy()
   })
 
+  test('the Firefox build declares that it collects no data', () => {
+    // Shown to the user at install. The privacy policy of the site says the
+    // same: no traffic, addresses or browsing history are collected.
+    expect(
+      firefox.browser_specific_settings.gecko.data_collection_permissions
+    ).toEqual({ required: ['none'] })
+  })
+
+  test('the Firefox build is offered on Android too', () => {
+    // Without this key an add-on is only made available on desktop Firefox.
+    expect(firefox.browser_specific_settings.gecko_android).toEqual({})
+  })
+
   test('the Firefox build asks for a Firefox that can run it', () => {
     // 127 gives a Manifest V3 extension its site access at install, and 128
     // lets location spoofing run in the page's own world.
