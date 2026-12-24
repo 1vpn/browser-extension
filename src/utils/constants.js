@@ -19,8 +19,9 @@ export const freeCredentials = {
 export const ONE_HOUR = 60 * 60 * 1000
 export const TWELVE_HOURS = 12 * 60 * 60 * 1000
 export const TWENTY_FOUR_HOURS = 24 * 60 * 60 * 1000
-export const freeMonthlyPrice = '$0.00'
 export const premiumMonthlyPrice = '$1.99'
+// The monthly plan, which the price above is compared with.
+export const premiumRegularMonthlyPrice = '$6.99'
 // What the yearly plan saves, in percent, as the site's plan page says it.
 export const upgradeSavingPercent = 70
 

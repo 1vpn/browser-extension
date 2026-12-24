@@ -1,4 +1,9 @@
 const { test, expect, paidUser } = require('./fixtures')
+const {
+  premiumMonthlyPrice,
+  premiumRegularMonthlyPrice,
+  upgradeSavingPercent,
+} = require('../constants')
 
 // Right after installing: the welcome page, and the plan page the popup opens
 // on until the user has chosen.
@@ -38,7 +43,6 @@ test('the popup first asks to choose a plan', async ({ popup }) => {
   await expect(popup.getByText('Choose Your Plan')).toBeVisible()
 
   await expect(popup.getByText('Premium', { exact: true })).toBeVisible()
-  await expect(popup.getByText('$1.99 / month')).toBeVisible()
   for (const feature of [
     'More Server Locations',
     'Faster Speeds',
@@ -47,12 +51,30 @@ test('the popup first asks to choose a plan', async ({ popup }) => {
   ]) {
     await expect(popup.getByText(feature)).toBeVisible()
   }
+  // The price, the monthly price crossed out and what that saves.
+  await expect(popup.locator('#premiumPrice')).toHaveText(
+    `${premiumMonthlyPrice} / month`
+  )
+  await expect(popup.locator('#premiumRegularPrice')).toHaveText(
+    premiumRegularMonthlyPrice
+  )
+  await expect(popup.locator('#premiumRegularPrice')).toHaveCSS(
+    'text-decoration-line',
+    'line-through'
+  )
+  await expect(popup.locator('#premiumSaving')).toHaveText(
+    `Save ${upgradeSavingPercent}%`
+  )
   await expect(popup.locator('#upgradeButton')).toHaveText('Get Premium')
   await expect(popup.locator('#paymentMethods')).toHaveCount(0)
 
-  await expect(popup.getByText('Free', { exact: true })).toBeVisible()
-  await expect(popup.getByText('$0.00 / month')).toBeVisible()
+  // Free is no card of its own: one button under the card of the paid plan.
+  await expect(popup.getByText('Free', { exact: true })).toHaveCount(0)
   await expect(popup.locator('#continueFreeButton')).toHaveText('Continue Free')
+  const premium = await popup.locator('#upgradeButton').boundingBox()
+  const free = await popup.locator('#continueFreeButton').boundingBox()
+  expect(free.y).toBeGreaterThan(premium.y + premium.height)
+  expect(free.width).toBeGreaterThan(premium.width)
 
   await expect(popup.locator('#proxyToggle')).toHaveCount(0)
 })

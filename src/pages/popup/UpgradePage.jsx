@@ -1,12 +1,13 @@
 import { useContext } from 'react'
 import { Flex, Text, Button, Link } from 'theme-ui'
 import { PageContext } from 'context/PageContext'
-import { freeMonthlyPrice, premiumMonthlyPrice } from 'utils/constants'
+import {
+  premiumMonthlyPrice,
+  premiumRegularMonthlyPrice,
+  upgradeSavingPercent,
+} from 'utils/constants'
 import PageHeader from './PageHeader'
 import PlanCard from './PlanCard'
-
-const withPrice = (message = '', price) =>
-  message.replace('{price}', () => price)
 
 const UpgradePage = ({ activeUrl, messages }) => {
   const { setCurrentPage } = useContext(PageContext)
@@ -45,15 +46,20 @@ const UpgradePage = ({ activeUrl, messages }) => {
       <Flex
         sx={{
           flexDirection: 'column',
-          p: '24px',
-          gap: '24px',
+          p: '24px 24px 22px',
+          gap: '20px',
         }}
       >
         <PlanCard
-          highlighted
           title={messages.premium}
-          price={withPrice(messages.pricePerMonth, premiumMonthlyPrice)}
           features={premiumFeatures}
+          price={premiumMonthlyPrice}
+          priceText={messages.pricePerMonth}
+          regularPrice={premiumRegularMonthlyPrice}
+          saving={(messages.upgradeSaving || '').replace(
+            '{percent}',
+            upgradeSavingPercent
+          )}
           button={
             <Link
               id="upgradeButton"
@@ -71,19 +77,13 @@ const UpgradePage = ({ activeUrl, messages }) => {
             </Link>
           }
         />
-        <PlanCard
-          title={messages.free}
-          price={withPrice(messages.pricePerMonth, freeMonthlyPrice)}
-          button={
-            <Button
-              id="continueFreeButton"
-              onClick={handleContinueFree}
-              variant="styles.outlineButton"
-            >
-              {messages.continueFree}
-            </Button>
-          }
-        />
+        <Button
+          id="continueFreeButton"
+          onClick={handleContinueFree}
+          variant="styles.outlineButton"
+        >
+          {messages.continueFree}
+        </Button>
       </Flex>
     </Flex>
   )
