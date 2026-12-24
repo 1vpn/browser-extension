@@ -102,7 +102,7 @@ const event = () => {
 //   levelOfControl   who controls the proxy, as chrome.proxy.settings.get says
 //   badge            the badge on the toolbar icon
 //   browserTexts     what chrome.i18n.getMessage answers, by key
-//   openedTabs, createdAlarms, uninstallUrl, injectedScripts
+//   openedTabs, createdAlarms, keptAlarms, uninstallUrl, injectedScripts
 const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
   const store = structuredClone(stored)
   const onChanged = event()
@@ -121,6 +121,8 @@ const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
     browserTexts: {},
     openedTabs: [],
     createdAlarms: {},
+    // Alarms the browser still has from an earlier start of the background.
+    keptAlarms: {},
     uninstallUrl: undefined,
     injectedScripts: [],
 
@@ -186,6 +188,15 @@ const fakeChrome = (stored = {}, { language = 'en' } = {}) => {
     alarms: {
       onAlarm: event(),
       create: (name, info) => void (chrome.createdAlarms[name] = info),
+      get: (name, callback) =>
+        answer(
+          chrome.keptAlarms[name] ||
+            (chrome.createdAlarms[name] && {
+              name,
+              ...chrome.createdAlarms[name],
+            }),
+          callback
+        ),
     },
     webRequest: { onAuthRequired: event() },
     webNavigation: { onCommitted: event() },

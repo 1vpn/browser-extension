@@ -112,7 +112,13 @@ if (isFirefox) {
   })
 }
 
-chrome.alarms.create('fetchUserData', { periodInMinutes: 6 * 60 })
+// The browser keeps the alarm while the worker is stopped. Creating it again
+// at every start would move its time further away.
+chrome.alarms.get('fetchUserData', (alarm) => {
+  if (!alarm) {
+    chrome.alarms.create('fetchUserData', { periodInMinutes: 6 * 60 })
+  }
+})
 
 chrome.alarms.onAlarm.addListener((alarm) => {
   chrome.storage.local.get(['sessionAuthToken'], (storage) => {

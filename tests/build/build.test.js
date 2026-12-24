@@ -127,7 +127,7 @@ for (const [browser, its] of Object.entries(expected)) {
       expect(changed).toEqual([])
     })
 
-    test('the background script starts, and answers proxies the way this browser wants', () => {
+    test('the background script starts, and answers proxies the way this browser wants', async () => {
       const chrome = fakeChrome()
 
       vm.runInNewContext(read('background.bundle.js'), {
@@ -142,9 +142,9 @@ for (const [browser, its] of Object.entries(expected)) {
         AbortSignal,
       })
 
-      expect(chrome.createdAlarms).toEqual({
-        fetchUserData: { periodInMinutes: 360 },
-      })
+      await expect
+        .poll(() => chrome.createdAlarms)
+        .toEqual({ fetchUserData: { periodInMinutes: 360 } })
       expect(chrome.runtime.onInstalled.listeners).toHaveLength(1)
       expect(chrome.webRequest.onAuthRequired.options).toEqual([
         { urls: ['<all_urls>'] },

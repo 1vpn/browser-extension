@@ -58,12 +58,28 @@ test.describe('when it starts', () => {
     expect(chrome.uninstallUrl).toBe(uninstallPage('1vpn.org'))
   })
 
-  test('schedules the user data refresh for every six hours', () => {
+  test('schedules the user data refresh for every six hours', async () => {
     const chrome = start()
 
-    expect(chrome.createdAlarms).toEqual({
+    await eventually(() => chrome.createdAlarms).toEqual({
       fetchUserData: { periodInMinutes: 360 },
     })
+  })
+
+  test('leaves a refresh that is already scheduled as it is', async () => {
+    // The browser stops the background after half a minute without work and
+    // starts it again later. A new alarm each time would never go off.
+    const chrome = fakeChrome()
+    chrome.keptAlarms.fetchUserData = {
+      name: 'fetchUserData',
+      periodInMinutes: 360,
+      scheduledTime: Date.now() + 60 * 60 * 1000,
+    }
+
+    load('pages/background/index', chrome)
+    await settled()
+
+    expect(chrome.createdAlarms).toEqual({})
   })
 })
 
