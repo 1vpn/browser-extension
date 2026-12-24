@@ -6,7 +6,7 @@
     "message": "Kostenloser VPN, unbegrenzte Daten, schnelle Geschwindigkeiten, sichere Verschlüsselung, keine Protokollierung."
   },
   "upgrade": {
-    "message": "Aktualisieren"
+    "message": "Upgrade"
   },
   "upgradeSaving": {
     "message": "{percent} % sparen"
